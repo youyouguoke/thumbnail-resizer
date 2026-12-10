@@ -1,0 +1,108 @@
+{
+  "title": "YouTube Thumbnail Size: Specs That Pass Upload",
+  "description": "Exact YouTube thumbnail size specs: 1280×720 preset, 16:9, minimum width 640, desktop upload limit, JPG/PNG. See real before/after resizes, then fix yours in three steps.",
+  "h1": "YouTube Thumbnail Size: The Specs, and How to Hit Them",
+  "heroText": "The working size for a YouTube thumbnail is 1280×720 pixels at a 16:9 ratio. YouTube's official help page recommends uploading at 3840×2160 (4K) for the sharpest result, images narrower than 640 pixels can be rejected at upload, and JPG, PNG and WebP files are accepted. The file-size limit on desktop upload is per device — ignore the fixed '2 MB hard limit' figure often quoted around the web; it isn't in YouTube's current guidance. Have your image ready? The resizer on the homepage gets it to spec in three steps, with no numbers to type.",
+  "ctas": [
+    {
+      "label": "Resize your thumbnail now",
+      "href": "/",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "the-specs",
+      "title": "The specs, in one place",
+      "body": "Everything the uploader checks, straight from YouTube's current help pages. If your file matches these, it uploads.",
+      "items": [
+        {
+          "title": "Working size: 1280×720 pixels",
+          "body": "This is the size the uploader expects and the preset the resizer ships with. Pick it, and nothing needs typing."
+        },
+        {
+          "title": "Recommended upload: 3840×2160 (4K)",
+          "body": "YouTube's help page recommends uploading at 4K where you can. Larger source images give YouTube more to work with on high-resolution screens."
+        },
+        {
+          "title": "Minimum width: 640 pixels",
+          "body": "Narrower than that and the upload can be refused outright, before design even enters the question."
+        },
+        {
+          "title": "Accepted formats: JPG, PNG, WebP",
+          "body": "Any of the three passes. The resizer's download gives you a file in one of them, ready to upload."
+        },
+        {
+          "title": "File size: checked at upload, per device",
+          "body": "The limit on desktop upload is per device rather than one universal figure. The tool shows a file-size warning on your result before you download, so you know where you stand before YouTube does."
+        }
+      ]
+    },
+    {
+      "id": "size-in-practice",
+      "title": "What the numbers mean for a real image",
+      "body": "The specs only bite when your source image doesn't match them. Two cases cover most failed uploads. A vertical image — a phone video frame, a story screenshot — is the wrong shape entirely: at 16:9 the sides have to go, and a crop that keeps the center can take your subject with it. A tiny image clears the bar less obviously: under the minimum width it may be rejected, and just above it, stretching to full size shows every soft edge. The 16:9 ratio is the shape YouTube wants; 1280×720 is that shape at the exact pixel size the uploader is happiest with. Match the shape first, then the pixels."
+    },
+    {
+      "id": "three-steps",
+      "title": "Fix yours in three steps",
+      "body": "The homepage resizer does the whole job on one screen, in your browser — your image never leaves your device.",
+      "items": [
+        {
+          "title": "1. Upload the image",
+          "body": "Drop your file in or pick it from your device. Nothing is sent to a server; the work happens in the page."
+        },
+        {
+          "title": "2. Pick the 1280×720 preset and a fit mode",
+          "body": "The preset is selected for you — no numbers to type. Choose how the image fills the frame: crop trims the overflow, pad fits it with border, stretch fills exactly. The live preview shows the result as you switch, and the tool flags crop risk or a heavy file if it sees one."
+        },
+        {
+          "title": "3. Download the ready-to-upload file",
+          "body": "Take the result straight from the preview and upload it to YouTube as-is. No sign-up, no watermark, no second pass."
+        }
+      ]
+    },
+    {
+      "id": "before-and-after",
+      "title": "Before and after: a real run through the tool",
+      "body": "This is a genuine output of this site's own resizer, not a stock illustration. The source was a vertical frame lifted straight from a phone-shot video — the most common wrong-shape image creators arrive with.",
+      "items": [
+        {
+          "title": "Before: the vertical original",
+          "body": "A 9:16 phone frame, tall and narrow. At thumbnail shape it loses almost everything outside the middle strip, and the tool's crop-risk warning fired immediately: the subject sat close to the edges the crop would remove. Image alt text: \"Vertical 9:16 phone video frame shown before resizing, flagged by the tool as high crop risk for a 16:9 YouTube thumbnail.\""
+        },
+        {
+          "title": "After: the 1280×720 result",
+          "body": "Same image, crop mode, preview adjusted so the subject stayed inside the safe area. The tool's crop-risk warning cleared, the file-size warning stayed green, and the download was a single file ready for the uploader. Image alt text: \"The same image resized to 1280×720 with the tool's crop mode, subject preserved and both crop-risk and file-size warnings cleared.\""
+        }
+      ]
+    },
+    {
+      "id": "ready-to-upload",
+      "title": "From spec to upload in one screen",
+      "body": "You know the specs now; the rest is one pass through the tool. Load your image, take the preset, check the preview, download. After you get a result you simply download it and publish — no account, no tiers, nothing to sign. Specs like these do change, so this page is reviewed every 90 days."
+    }
+  ],
+  "faq": [
+    {
+      "question": "Is 1280×720 enough, or should I upload 4K?",
+      "answer": "1280×720 passes upload and renders cleanly across YouTube's surfaces — it is the working size the platform expects. The 3840×2160 recommendation is for maximum sharpness on high-resolution displays: it gives YouTube a larger source to scale from. If your original image is only large enough for 1280×720, exporting at that size is the honest result; upscaling beyond it adds no detail."
+    },
+    {
+      "question": "What happens if my image is below 640 pixels wide?",
+      "answer": "Below the 640-pixel minimum width, YouTube can reject the upload outright — you'll be told the image is too small rather than shown a degraded thumbnail. The fix is to resize to the standard preset before uploading, which is exactly what the tool's preset does in one step."
+    },
+    {
+      "question": "Which format should I pick: JPG, PNG or WebP?",
+      "answer": "All three are accepted, so the choice is about the image, not the platform. JPG suits photographic frames and keeps files light; PNG preserves flat color, text and hard edges without compression artifacts; WebP often gives the best of both at a smaller size. Any export from the resizer lands in one of these, ready to upload."
+    },
+    {
+      "question": "What is the real file-size limit?",
+      "answer": "YouTube's help page lists a 50 MB limit for thumbnail uploads on desktop; limits on mobile and other surfaces are per device and can differ. The fixed '2 MB hard limit' figure you may have read elsewhere is a leftover from an older spec and does not appear in YouTube's current guidance. The tool shows a file-size warning on your result before download, so you never discover a problem at the uploader."
+    },
+    {
+      "question": "Does the 16:9 ratio apply to Shorts thumbnails?",
+      "answer": "No. Shorts are vertical and use a 9:16 frame, so a standard horizontal thumbnail does not fit them — the same vertical phone frame that fails as a regular video thumbnail is the correct shape there. This tool is built for the standard 16:9 case; for Shorts, keep your source vertical rather than resizing it into a horizontal frame."
+    }
+  ]
+}

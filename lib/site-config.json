@@ -155,12 +155,27 @@
       "verdict": "not_applicable",
       "publicExposure": true,
       "lastModified": "2026-12-10"
+    },
+    {
+      "path": "/youtube-thumbnail-size/",
+      "contentKey": "youtube-thumbnail-size",
+      "role": "guide",
+      "title": "YouTube Thumbnail Size: Specs That Pass Upload",
+      "description": "Exact YouTube thumbnail size specs: 1280×720 preset, 16:9, minimum width 640, desktop upload limit, JPG/PNG. See real before/after resizes, then fix yours in three steps.",
+      "index": true,
+      "navLabel": "Thumbnail Size",
+      "lastModified": "2026-12-10",
+      "canonical": "/youtube-thumbnail-size/"
     }
   ],
   "nav": [
     {
       "label": "Thumbnail Resizer",
       "href": "/"
+    },
+    {
+      "label": "Thumbnail Size",
+      "href": "/youtube-thumbnail-size/"
     }
   ],
   "navGroups": [],
@@ -774,6 +789,10 @@
         {
           "label": "Resize a thumbnail",
           "href": "/"
+        },
+        {
+          "label": "Thumbnail size guide",
+          "href": "/youtube-thumbnail-size/"
         }
       ]
     },

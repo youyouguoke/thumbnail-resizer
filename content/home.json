@@ -33,7 +33,7 @@
     {
       "id": "official-thumbnail-specs",
       "title": "YouTube thumbnail size at a glance",
-      "body": "YouTube states its thumbnail rules on its official help page, and the numbers below come straight from there. Every video thumbnail you export here satisfies them.",
+      "body": "YouTube states its thumbnail rules on its official help page, and the numbers below come straight from there. Every video thumbnail you export here satisfies them. For the full spec rundown, with a real before-and-after run through the tool, see the [YouTube thumbnail size guide](/youtube-thumbnail-size/).",
       "table": {
         "caption": "Official YouTube thumbnail requirements, checked 2026-12-10",
         "columns": [
