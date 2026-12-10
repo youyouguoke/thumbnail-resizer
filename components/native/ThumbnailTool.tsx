@@ -134,6 +134,7 @@ export default function ThumbnailTool({ strings: t }: { strings: UiStrings }) {
           id="thumb-file"
           name="image"
           accept="image/jpeg,image/png,image/webp,image/*"
+          aria-label={t.dropTitle}
           onChange={(e) => pick(e.target.files?.[0] ?? null)}
         />
         <button type="button" className="drop-choose" onClick={() => inputRef.current?.click()}>
