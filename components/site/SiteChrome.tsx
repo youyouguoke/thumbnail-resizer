@@ -1,5 +1,8 @@
+"use client";
+
 import Link from "next/link";
-import { siteConfig, normalizeRoutePath } from "@/lib/site-config";
+import { usePathname } from "next/navigation";
+import { normalizeRoutePath, type SiteConfig } from "@/lib/site-config";
 
 // The brand mark, drawn in code (public/brand/logo.svg is the same drawing).
 function BrandMark() {
@@ -15,17 +18,29 @@ function BrandMark() {
   );
 }
 
-export function SiteHeader({ route }: { route: string }) {
-  const current = normalizeRoutePath(route);
+export function SiteHeader({
+  config,
+  currentPath,
+}: {
+  config: SiteConfig;
+  /** Optional override; when absent the live route names the current page. */
+  currentPath?: string;
+}) {
+  const pathname = usePathname();
+  const current = normalizeRoutePath(currentPath ?? pathname ?? "/");
   return (
     <header className="site">
       <div className="container ss-bar">
-        <Link href="/" className="wordmark" aria-label={siteConfig.brandName}>
-          <BrandMark />
-          <span>{siteConfig.brandName}</span>
+        <Link href="/" className="wordmark" aria-label={config.brandName}>
+          {config.brandLogo ? (
+            <img src={config.brandLogo} alt="" width={28} height={28} className="brand-logo" />
+          ) : (
+            <BrandMark />
+          )}
+          <span>{config.brandName}</span>
         </Link>
         <nav className="main" aria-label="Main">
-          {siteConfig.nav.map((item) => {
+          {config.nav.map((item) => {
             const active = normalizeRoutePath(item.href) === current;
             return (
               <Link key={item.href} href={item.href} aria-current={active ? "page" : undefined}>
@@ -39,12 +54,12 @@ export function SiteHeader({ route }: { route: string }) {
   );
 }
 
-export function SiteFooter() {
+export function SiteFooter({ config }: { config: SiteConfig }) {
   return (
     <footer className="site">
       <div className="container">
         <div className="ss-footer-cols">
-          {(siteConfig.footerGroups ?? []).map((group) => (
+          {(config.footerGroups ?? []).map((group) => (
             <div key={group.title}>
               <h3>{group.title}</h3>
               <ul>
@@ -57,7 +72,7 @@ export function SiteFooter() {
             </div>
           ))}
         </div>
-        {siteConfig.footerNote ? <p className="ss-footer-small">{siteConfig.footerNote}</p> : null}
+        {config.footerNote ? <p className="ss-footer-small">{config.footerNote}</p> : null}
       </div>
     </footer>
   );

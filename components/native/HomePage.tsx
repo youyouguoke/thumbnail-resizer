@@ -115,7 +115,7 @@ export default function HomePage({ route, content }: { route: unknown; content: 
   const faqSection = content.sections.find((s) => s.id === "faq");
   return (
     <>
-      <SiteHeader route="/" />
+      <SiteHeader config={siteConfig} currentPath="/" />
       <main id="main">
         <div className="container">
           <div className="first" id="tool">
@@ -169,7 +169,7 @@ export default function HomePage({ route, content }: { route: unknown; content: 
           ) : null}
         </div>
       </main>
-      <SiteFooter />
+      <SiteFooter config={siteConfig} />
     </>
   );
 }

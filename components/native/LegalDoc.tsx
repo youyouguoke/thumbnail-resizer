@@ -1,3 +1,4 @@
+import { siteConfig } from "@/lib/site-config";
 import type { PageContent } from "@/lib/content";
 import { SiteHeader, SiteFooter } from "@/components/site/SiteChrome";
 import { mdLinks } from "./HomePage";
@@ -6,7 +7,7 @@ import { mdLinks } from "./HomePage";
 export default function LegalDoc({ route, content }: { route: string; content: PageContent }) {
   return (
     <>
-      <SiteHeader route={route} />
+      <SiteHeader config={siteConfig} currentPath={route} />
       <main id="main">
         <div className="container">
           <div className="page-head">
@@ -29,7 +30,7 @@ export default function LegalDoc({ route, content }: { route: string; content: P
           </div>
         </div>
       </main>
-      <SiteFooter />
+      <SiteFooter config={siteConfig} />
     </>
   );
 }

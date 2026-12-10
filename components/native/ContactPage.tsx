@@ -10,7 +10,7 @@ export default function ContactPage({ content }: { content: PageContent }) {
   const t = uiStringsFor(siteConfig.language);
   return (
     <>
-      <SiteHeader route="/contact/" />
+      <SiteHeader config={siteConfig} currentPath="/contact/" />
       <main id="main">
         <div className="container">
           <div className="page-head">
@@ -45,7 +45,7 @@ export default function ContactPage({ content }: { content: PageContent }) {
           ))}
         </div>
       </main>
-      <SiteFooter />
+      <SiteFooter config={siteConfig} />
     </>
   );
 }
