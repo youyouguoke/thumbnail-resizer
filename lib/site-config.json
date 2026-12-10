@@ -825,7 +825,9 @@
   ],
   "footerNote": "Thumbnail Resizer is an independent tool and is not affiliated with, endorsed by, or connected to YouTube or Google. It is free, runs in your browser, and shows no tracking cookies.",
   "analyticsTags": {
+    "ga4": "G-BGGRKK2GT6",
     "clarity": "zqv8dvyay1",
+    "gtm": "GTM-KQMX3NZ4",
     "plausible": {
       "src": "https://plausible.shipsolo.io/js/script.js",
       "domain": "thumbnailresizer.app"
