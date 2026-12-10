@@ -1,0 +1,29 @@
+{
+  "title": "Privacy Policy – Thumbnail Resizer",
+  "description": "How Thumbnail Resizer handles your images: resizing happens in your browser, nothing is uploaded, and only contact-form messages are kept.",
+  "h1": "Privacy Policy",
+  "heroText": "This policy explains what Thumbnail Resizer collects when you resize image online here. The short version: your images stay on your device, and the only personal information this site holds is what you type into the contact form.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "images",
+      "title": "Your images",
+      "body": "The tool reads your image, resizes it to 1280x720 or another size you choose, and hands you the finished file. All of that happens inside your browser. No image, original or resized, is uploaded to this site's server, so there is no stored copy of your work and nothing to leak, sell or hand over. Closing the tab discards everything."
+    },
+    {
+      "id": "information-we-keep",
+      "title": "Information we keep",
+      "body": "When you send a message through the contact form, the site keeps what you wrote, including any return address you gave, so the owner can read and answer it. Messages are kept only as long as needed to handle them, and you can ask for one to be deleted at any time through the same form."
+    },
+    {
+      "id": "third-party-links",
+      "title": "Other websites",
+      "body": "This site links to other pages, such as YouTube's support documentation. Once you follow a link, that site's own privacy policy applies, and this site cannot see or control what it does."
+    },
+    {
+      "id": "changes",
+      "title": "Changes to this policy",
+      "body": "If the way the tool works ever changes what is collected, this page will say so before the change goes live. The current facts are always the ones on this page."
+    }
+  ]
+}

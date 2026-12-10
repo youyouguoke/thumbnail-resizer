@@ -1,0 +1,29 @@
+{
+  "title": "Terms of Service – Thumbnail Resizer",
+  "description": "The terms for using Thumbnail Resizer: the free tool is provided as is, you keep the rights to your images, and the site is independent of YouTube.",
+  "h1": "Terms of Service",
+  "heroText": "These terms cover your use of Thumbnail Resizer, a free, no-sign-up tool that resizes images to YouTube's thumbnail size in your browser. By using the site you agree to them.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "the-service",
+      "title": "The service",
+      "body": "Thumbnail Resizer converts the image you supply into a file at the size and aspect ratio you pick, including YouTube's 1280x720 thumbnail format. The tool is free, requires no account, and runs on your own device. Features may change or improve over time."
+    },
+    {
+      "id": "your-rights",
+      "title": "Your images stay yours",
+      "body": "You keep every right to the images you process here. The site claims no license over them and publishes nothing you make. You are responsible for holding the rights to the images you resize and for following YouTube's own rules when you upload the result."
+    },
+    {
+      "id": "acceptable-use",
+      "title": "Acceptable use",
+      "body": "Use the tool for lawful purposes only. Do not attempt to break, overload or automate access to the site, and do not use it to prepare material that infringes someone else's rights."
+    },
+    {
+      "id": "no-warranty",
+      "title": "No warranty",
+      "body": "The service is provided as is, without any promise of fitness for a particular purpose or uninterrupted availability. Nothing here is affiliated with, endorsed by, or connected to YouTube or Google; the names are used only to describe the sizes the tool produces. If a result is wrong, telling the owner through the contact page is the way to get it looked at."
+    }
+  ]
+}

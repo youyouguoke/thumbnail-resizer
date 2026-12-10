@@ -1,0 +1,49 @@
+{
+  "title": "Contact Thumbnail Resizer",
+  "description": "Write to Thumbnail Resizer through the message form on this page: a result that looks wrong, a missing size or format, or a privacy request.",
+  "h1": "Contact Thumbnail Resizer",
+  "heroText": "Thumbnail Resizer is a free tool to resize image online for YouTube thumbnails, and it is run by its owner. The message form on this page goes straight to that owner, and every message is read. If something in the tool did not work for you, this is the fastest way to get it fixed.",
+  "ctas": [
+    {
+      "label": "Resize a thumbnail now",
+      "href": "/",
+      "primary": true
+    },
+    {
+      "label": "Read the privacy policy",
+      "href": "/privacy/",
+      "primary": false
+    }
+  ],
+  "sections": [
+    {
+      "id": "what-to-write",
+      "title": "What to write about",
+      "body": "Pick the kind of message below and include what is listed, so the problem can be acted on without a follow-up round.",
+      "items": [
+        {
+          "title": "A result that looks wrong",
+          "body": "Include the original image's resolution, the size you asked for (for example 1280x720), whether you chose crop and pad or stretch, and what you expected instead. A screenshot of the result helps."
+        },
+        {
+          "title": "A missing size or feature",
+          "body": "Say what you were trying to make: a custom thumbnail, a Shorts cover, another aspect ratio. Name the output format and the exact dimensions you needed."
+        },
+        {
+          "title": "A privacy or deletion request",
+          "body": "Say what you want removed or explained. Note that images are processed on your device and are never sent to this site's server, so there is no uploaded copy to delete."
+        }
+      ]
+    },
+    {
+      "id": "what-to-expect",
+      "title": "What to expect",
+      "body": "Messages are read personally and answered in the order they arrive. Most replies go out within a few days. Include a return address in the form so an answer can reach you."
+    },
+    {
+      "id": "what-we-cannot-help-with",
+      "title": "What this site cannot help with",
+      "body": "Thumbnail Resizer makes image files to YouTube's specification; it is not part of YouTube. Questions about your YouTube account, a removed thumbnail, or a copyright claim belong to [YouTube's own support](https://support.google.com/youtube/answer/72431). The tool also does not design artwork for you, so requests to draw or pick a cover image cannot be answered. For anything about the tool itself, use the form below."
+    }
+  ]
+}

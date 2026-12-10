@@ -1,0 +1,12 @@
+{
+  "available": [
+    "/images/entities/yt-spec-resolution.svg",
+    "/images/entities/yt-spec-min-width.svg",
+    "/images/entities/yt-spec-aspect.svg",
+    "/images/entities/yt-spec-shorts.svg",
+    "/images/entities/yt-spec-formats.svg",
+    "/images/entities/yt-spec-filesize.svg",
+    "/images/entities/yt-spec-default-preset.svg"
+  ],
+  "missing": []
+}

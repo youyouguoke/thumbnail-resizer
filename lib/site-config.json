@@ -1,0 +1,796 @@
+{
+  "title": "YouTube Thumbnail Resizer – Resize Images to 1280×720 Online",
+  "description": "Resize any image to a YouTube thumbnail in your browser for free. Pick 1280×720, preview the crop, and download in JPG, PNG or WebP — no sign-up, no watermark.",
+  "brandName": "Thumbnail Resizer",
+  "domain": "thumbnail-resizer.shipsite-preview.dev",
+  "language": "en",
+  "locales": [],
+  "routes": [
+  {
+    "path": "/",
+    "contentKey": "home",
+    "title": "Thumbnail Resizer – Free YouTube Thumbnail Resizer to 1280×720",
+    "description": "Resize any image to a publish-ready YouTube thumbnail: 1280×720, 16:9, crop or pad fit, JPG, PNG or WebP. Free, no sign-up, and your picture never leaves your device.",
+    "index": true,
+    "canonical": "/",
+    "navLabel": "Thumbnail Resizer",
+    "role": "tool",
+    "routeArchetype": "home_tool",
+    "indexPolicy": "index",
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/",
+    "coverageMode": "direct_screen",
+    "representativeScreenId": null,
+    "designIrHash": "5d57a066e617ad617a5b9d96b14bb9a595738f1372ee61d49925b4aa14a8297d",
+    "requiredStates": [
+      "empty",
+      "selected_or_uploaded",
+      "processing",
+      "success",
+      "validation_error",
+      "runtime_error",
+      "reset"
+    ],
+    "requiredActions": [
+      "select_or_upload",
+      "preview_source",
+      "start_or_confirm_processing",
+      "preview_result",
+      "download",
+      "replace_or_reset"
+    ],
+    "copyContractRef": "copy:94cedb74e3503c61d1abedeb7ef74ed19274c6d17921c5edfc4fcca6fed4c3b6",
+    "verdict": "not_applicable",
+    "publicExposure": true,
+    "lastModified": "2026-12-10"
+  },
+  {
+    "path": "/contact/",
+    "contentKey": "contact",
+    "title": "Contact Thumbnail Resizer",
+    "description": "Write to Thumbnail Resizer through the message form on this page: a result that looks wrong, a missing size or format, or a privacy request.",
+    "index": true,
+    "canonical": "/contact/",
+    "navLabel": "Contact",
+    "role": "contact",
+    "routeArchetype": "article_guide",
+    "indexPolicy": "index",
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/contact/",
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": "c8a19d121ae666c2df3d2d60ca7bb4b472af0a6e6437c8ff252d9d18f1550100",
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_context",
+      "follow_contextual_cta"
+    ],
+    "copyContractRef": "copy:8443d61fe6f94825977f66ccfda42271e16f0f7c231ca1eeae1ec85e3884b981",
+    "verdict": "not_applicable",
+    "publicExposure": true,
+    "lastModified": "2026-12-10"
+  },
+  {
+    "path": "/privacy/",
+    "contentKey": "privacy",
+    "title": "Privacy Policy – Thumbnail Resizer",
+    "description": "How Thumbnail Resizer handles your images: resizing happens in your browser, nothing is uploaded, and only contact-form messages are kept.",
+    "index": false,
+    "canonical": "/privacy/",
+    "navLabel": "Privacy",
+    "role": "legal",
+    "routeArchetype": "legal",
+    "indexPolicy": "noindex",
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": null,
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": null,
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_document",
+      "return_to_product"
+    ],
+    "copyContractRef": "copy:6d98bae4fc55ec47293205b302a81e4df6ee05a9fb7ea3dcb365163d159fec18",
+    "verdict": "not_applicable",
+    "publicExposure": true,
+    "lastModified": "2026-12-10"
+  },
+  {
+    "path": "/terms/",
+    "contentKey": "terms",
+    "title": "Terms of Service – Thumbnail Resizer",
+    "description": "The terms for using Thumbnail Resizer: the free tool is provided as is, you keep the rights to your images, and the site is independent of YouTube.",
+    "index": false,
+    "canonical": "/terms/",
+    "navLabel": "Terms",
+    "role": "legal",
+    "routeArchetype": "legal",
+    "indexPolicy": "noindex",
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": null,
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": null,
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_document",
+      "return_to_product"
+    ],
+    "copyContractRef": "copy:2ad1d1accedd9585118460e151b4105ce72947cecaf10da6988b5dc91d0b438f",
+    "verdict": "not_applicable",
+    "publicExposure": true,
+    "lastModified": "2026-12-10"
+  },
+  {
+    "path": "/cookies/",
+    "contentKey": "cookies",
+    "title": "Cookie Notice – Thumbnail Resizer",
+    "description": "Thumbnail Resizer sets no advertising or tracking cookies. This notice explains what that means and what the contact form stores instead.",
+    "index": false,
+    "canonical": "/cookies/",
+    "navLabel": "Cookies",
+    "role": "legal",
+    "routeArchetype": "legal",
+    "indexPolicy": "noindex",
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": null,
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": null,
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_document",
+      "return_to_product"
+    ],
+    "copyContractRef": "copy:2d5bbd53d7ff4d93d054d7dfeac9e5c6e4ef70d632dea30742edf7a5d2e74fb5",
+    "verdict": "not_applicable",
+    "publicExposure": true,
+    "lastModified": "2026-12-10"
+  }
+],
+  "nav": [
+  {
+    "label": "Thumbnail Resizer",
+    "href": "/"
+  }
+],
+  "navGroups": [],
+  "navMore": [],
+  "design": {
+  "background": "#0f1613",
+  "surface": "#1a241f",
+  "text": "#eef4ef",
+  "accent": "#ff5346",
+  "font": "system-ui, sans-serif"
+},
+  "visual": {
+  "layoutArchetype": "one container, edit-bay bench: the tool card is the bench to",
+  "navigationModel": "compact header: mark and wordmark left, Contact and the lega",
+  "heroComposition": "left column carries the headline, one sentence and the frame",
+  "radiusFamily": "one 10px radius on cards, inputs and buttons; crop-frame car",
+  "buttonGeometry": "flat fills, 44px minimum height, one red primary, outlined g",
+  "surfaceTreatment": "surfaces are two fill steps of one pine family (#1a241f, #23",
+  "backgroundTexture": "none: the ground stays clean so the visitor's picture is the",
+  "dataDisplay": "spec numbers in tabular numerals in a two-column table; dime",
+  "iconLanguage": "no decorative icon set: the only marks are the crop-corner b",
+  "sectionSequence": [
+    "tool-first-screen",
+    "how-it-works",
+    "official-specs-table",
+    "fit-options-diagrams",
+    "why-1280x720",
+    "closing-back-to-tool",
+    "faq"
+  ],
+  "density": "comfortable",
+  "motion": "subtle",
+  "motionMotifs": [
+    "corner crop marks draw in once, 0.4s, then hold",
+    "preview image fades into the frame as soon as the file decod",
+    "control presses at 0.15s ease; a single success settle on th"
+  ],
+  "typeScale": 1.35,
+  "headingWeight": 600,
+  "headingCase": "none",
+  "contentMeasure": 78,
+  "maxWidth": 1180,
+  "colors": {
+    "background": "#0f1613",
+    "surface": "#1a241f",
+    "text": "#eef4ef",
+    "accent": "#ff5346",
+    "secondary": "#f5c544",
+    "gradient": {
+      "angle": 180,
+      "from": "#2c1d19",
+      "to": "#572822"
+    },
+    "font": "'Instrument Sans','Segoe UI',sans-serif",
+    "headingFont": "'Bricolage Grotesque','Trebuchet MS',sans-serif"
+  },
+  "variantDefaults": {
+    "hero": "left column: display headline, one line of lede at most, the",
+    "tool": "one bounded surface card; the preview frame is the card's la",
+    "nav": "mark and wordmark left, links grouped right, no divider rule"
+  },
+  "aestheticDirection": "crop-frame edit bay",
+  "customDialect": {
+    "space": {
+      "related": 1,
+      "group": 1.15,
+      "section": 1.2
+    },
+    "displayFloorBoost": 1.1,
+    "textureOpacity": 0,
+    "motion": {
+      "duration": 0.9,
+      "distance": 1,
+      "ease": "cubic-bezier(0.3,0,0.2,1)"
+    }
+  },
+  "firstScreenBrief": "",
+  "brandVoice": {
+    "headline": "Your picture, YouTube-shaped.",
+    "lede": "Drop any image and download a 1280 x 720 thumbnail in seconds — it never leaves your device."
+  },
+  "signatureObject": "",
+  "subjectInventory": []
+},
+  "composition": {
+  "root": {
+    "type": "shell",
+    "children": [
+      {
+        "type": "nav"
+      },
+      {
+        "type": "row",
+        "children": [
+          {
+            "type": "group",
+            "span": 5,
+            "children": [
+              {
+                "type": "hero",
+                "variant": "headline and one-sentence lede over a 16:9 sample picture dr",
+                "emphasis": "lead"
+              },
+              {
+                "type": "media",
+                "variant": "16:9 crop-frame card with corner marks, sample thumbnail pic",
+                "source": "how-it-works",
+                "motion": "corner marks draw in once on load, 0.4s, static after"
+              }
+            ]
+          },
+          {
+            "type": "group",
+            "span": 7,
+            "children": [
+              {
+                "type": "tool",
+                "variant": "one bounded edit-bay card: drop zone, fit crop/pad toggle be",
+                "capability": "resize-thumbnail",
+                "motion": "preview fills the frame as soon as the file is read"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "row",
+        "children": [
+          {
+            "type": "group",
+            "span": 5,
+            "children": [
+              {
+                "type": "steps",
+                "variant": "three numbered steps set as plain rows, no cards",
+                "source": "how-it-works"
+              }
+            ]
+          },
+          {
+            "type": "group",
+            "span": 7,
+            "children": [
+              {
+                "type": "table",
+                "variant": "two-column spec table with header row, tabular numerals",
+                "source": "official-thumbnail-specs",
+                "mobilePresentation": "cards"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "row",
+        "children": [
+          {
+            "type": "group",
+            "span": 6,
+            "children": [
+              {
+                "type": "cards",
+                "variant": "three tiles, each drawn as a small 16:9 diagram: cropped fil",
+                "source": "fit-options"
+              }
+            ]
+          },
+          {
+            "type": "group",
+            "span": 6,
+            "children": [
+              {
+                "type": "prose",
+                "variant": "reading column with a 16:9 section-media figure under it",
+                "source": "why-1280x720"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "media",
+        "source": "start-now"
+      },
+      {
+        "type": "actions",
+        "variant": "one quiet closing band, single action anchoring back to the",
+        "source": "start-now"
+      },
+      {
+        "type": "faq",
+        "variant": "plain question rows, one answer each",
+        "source": "faq"
+      },
+      {
+        "type": "footer"
+      }
+    ]
+  }
+},
+  "routeCompositions": {
+  "/contact/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "hero",
+          "emphasis": "lead"
+        },
+        {
+          "type": "row",
+          "children": [
+            {
+              "type": "group",
+              "span": 5,
+              "children": [
+                {
+                  "type": "prose",
+                  "source": "what-to-write"
+                },
+                {
+                  "type": "cards",
+                  "variant": "three quiet rows naming the three kinds of message",
+                  "source": "what-to-write"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "row",
+          "children": [
+            {
+              "type": "group",
+              "span": 6,
+              "children": [
+                {
+                  "type": "prose",
+                  "source": "what-to-expect"
+                }
+              ]
+            },
+            {
+              "type": "group",
+              "span": 6,
+              "children": [
+                {
+                  "type": "prose",
+                  "source": "what-we-cannot-help-with"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "actions",
+          "variant": "one quiet band returning to the tool"
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  },
+  "/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "row",
+          "children": [
+            {
+              "type": "group",
+              "span": 5,
+              "children": [
+                {
+                  "type": "hero",
+                  "variant": "headline and one-sentence lede over a 16:9 sample picture dr",
+                  "emphasis": "lead"
+                },
+                {
+                  "type": "media",
+                  "variant": "16:9 crop-frame card with corner marks, sample thumbnail pic",
+                  "source": "how-it-works",
+                  "motion": "corner marks draw in once on load, 0.4s, static after"
+                }
+              ]
+            },
+            {
+              "type": "group",
+              "span": 7,
+              "children": [
+                {
+                  "type": "tool",
+                  "variant": "one bounded edit-bay card: drop zone, fit crop/pad toggle be",
+                  "capability": "resize-thumbnail",
+                  "motion": "preview fills the frame as soon as the file is read"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "row",
+          "children": [
+            {
+              "type": "group",
+              "span": 5,
+              "children": [
+                {
+                  "type": "steps",
+                  "variant": "three numbered steps set as plain rows, no cards",
+                  "source": "how-it-works"
+                }
+              ]
+            },
+            {
+              "type": "group",
+              "span": 7,
+              "children": [
+                {
+                  "type": "table",
+                  "variant": "two-column spec table with header row, tabular numerals",
+                  "source": "official-thumbnail-specs",
+                  "mobilePresentation": "cards"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "row",
+          "children": [
+            {
+              "type": "group",
+              "span": 6,
+              "children": [
+                {
+                  "type": "cards",
+                  "variant": "three tiles, each drawn as a small 16:9 diagram: cropped fil",
+                  "source": "fit-options"
+                }
+              ]
+            },
+            {
+              "type": "group",
+              "span": 6,
+              "children": [
+                {
+                  "type": "prose",
+                  "variant": "reading column with a 16:9 section-media figure under it",
+                  "source": "why-1280x720"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "media",
+          "source": "start-now"
+        },
+        {
+          "type": "actions",
+          "variant": "one quiet closing band, single action anchoring back to the",
+          "source": "start-now"
+        },
+        {
+          "type": "faq",
+          "variant": "plain question rows, one answer each",
+          "source": "faq"
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  }
+},
+  "capabilities": [
+  {
+    "id": "resize-thumbnail",
+    "title": "Resize my thumbnail",
+    "summary": "Resizes the visitor's image to 1280x720 (or a chosen size) with crop or pad fit, entirely in the browser, and hands back a JPG, PNG or WebP download.",
+    "operation": "file-transform",
+    "params": {
+      "targetMimeType": "image/jpeg",
+      "targetExtension": "jpeg",
+      "maxInputBytes": 26214400
+    },
+    "execution": "client",
+    "privacy": "in-browser",
+    "privacyNote": "Everything runs in your browser. Your image is never uploaded to a server.",
+    "inputs": [
+      {
+        "id": "source",
+        "kind": "file",
+        "label": "Drop your image here or choose a file",
+        "required": true,
+        "accept": [
+          "image/jpeg",
+          "image/png",
+          "image/webp"
+        ]
+      }
+    ],
+    "outputs": [
+      {
+        "kind": "file",
+        "label": "Your 1280 x 720 thumbnail",
+        "downloadName": "thumbnail-1280x720.{ext}",
+        "mimeType": "image/jpeg"
+      }
+    ],
+    "states": {
+      "idle": "empty 16:9 preview frame with corner crop marks and a large drop zone; 1280x720",
+      "working": "the frame shows 'Reading your image…' for well under a second; no fake progress",
+      "success": "the resized picture fills the frame; a line beside it shows the new dimensions a",
+      "error": "an inline message names the problem (unsupported or unreadable file) and the drop zone stays usable",
+      "empty": "no result stands in before input; the frame is the tool's own empty state, not a fake result"
+    },
+    "validation": [
+      {
+        "id": "file-type",
+        "rule": "file must be image/jpeg, image/png or image/webp",
+        "message": "That file type does not work here — use a JPG, PNG or WebP image."
+      },
+      {
+        "id": "file-readable",
+        "rule": "the browser must be able to decode the file",
+        "message": "This image could not be read. Try the original file."
+      }
+    ],
+    "limits": {
+      "maxInputBytes": 52428800,
+      "notes": "any resolution in; output fixed at the chosen preset"
+    },
+    "telemetry": [
+      "resize-thumbnail-run"
+    ]
+  }
+],
+  "toolSpecs": [],
+  "runtimeRequirements": {"requiresCapability":true,"requiredCapabilityOperations":["file-transform"],"requiresAuth":false,"requiresBilling":false},
+  "publicSalesAllowed": false,
+  "freeFirstLaunch": null,
+  "runtimePrivacy": {"analytics":"aggregate","requiresConsent":false},
+  "demandSelectionHash": "5006f4dd8718fe9b7e2c42819eab769da30db88e53ff677e723bd107dccf6129",
+  "assetPlan": [
+  {
+    "path": "/images/entities/yt-spec-resolution.svg",
+    "subject": "Recommended resolution, videos",
+    "purpose": "",
+    "alt": "Recommended resolution, videos",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "yt-spec-resolution",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/yt-spec-min-width.svg",
+    "subject": "Minimum size, videos",
+    "purpose": "",
+    "alt": "Minimum size, videos",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "yt-spec-min-width",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/yt-spec-aspect.svg",
+    "subject": "Aspect ratio, videos",
+    "purpose": "",
+    "alt": "Aspect ratio, videos",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "yt-spec-aspect",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/yt-spec-shorts.svg",
+    "subject": "Shorts thumbnail",
+    "purpose": "",
+    "alt": "Shorts thumbnail",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "yt-spec-shorts",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/yt-spec-formats.svg",
+    "subject": "Accepted formats",
+    "purpose": "",
+    "alt": "Accepted formats",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "yt-spec-formats",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/yt-spec-filesize.svg",
+    "subject": "File size limit",
+    "purpose": "",
+    "alt": "File size limit",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "yt-spec-filesize",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/yt-spec-default-preset.svg",
+    "subject": "Default preset on this page",
+    "purpose": "",
+    "alt": "Default preset on this page",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "yt-spec-default-preset",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  }
+],
+  "recipeCss": ":root{--background:#0f1613;--surface:#1a241f;--surface-2:#232f29;--text:#eef4ef;--text-dim:#a7b5ac;--accent:#ff5346;--accent-ink:#2a0b08;--secondary:#f5c544;--radius:10px;--container:1180px;}html{background:var(--background);color:var(--text);font-family:'Instrument Sans','Segoe UI',sans-serif;font-size:17px;line-height:1.55;}h1,h2,h3{font-family:'Bricolage Grotesque','Trebuchet MS',sans-serif;font-weight:600;letter-spacing:-0.015em;text-wrap:balance;}p,li,figcaption{text-wrap:pretty;}img{display:block;max-width:100%;}a{color:var(--secondary);}h1{font-size:44px;}h2{font-size:30px;}h3{font-size:22px;}.small{font-size:14px;}.container{max-width:var(--container);margin:0 auto;padding:0 24px;}.bar{background:#151f1a;}.bar .container{display:flex;align-items:center;justify-content:space-between;min-height:64px;gap:24px;}.wordmark{display:flex;align-items:center;gap:10px;color:var(--text);text-decoration:none;font-family:'Bricolage Grotesque',sans-serif;font-weight:600;font-size:22px;}.wordmark svg{width:30px;height:30px;}nav.main{display:flex;align-items:center;gap:20px;}nav.main a{color:var(--text-dim);text-decoration:none;font-size:17px;padding:8px 2px;}nav.main a:hover{color:var(--text);}a:focus-visible,nav.main a:focus-visible{outline:2px solid var(--secondary);outline-offset:2px;}.first{display:grid;grid-template-columns:5fr 7fr;gap:40px;padding:48px 0 56px;align-items:start;}.first>*{min-width:0;}.hero h1{line-height:1.12;}.hero .lede{color:var(--text-dim);margin:14px 0 28px;max-width:34ch;}.sample figure{position:relative;border-radius:var(--radius);overflow:hidden;aspect-ratio:16/9;background:var(--surface);}.sample img{width:100%;height:100%;object-fit:cover;}.corner{position:absolute;width:18px;height:18px;border:2px solid var(--accent);}.c-tl{top:10px;left:10px;border-right:0;border-bottom:0;}.c-tr{top:10px;right:10px;border-left:0;border-bottom:0;}.c-bl{bottom:10px;left:10px;border-right:0;border-top:0;}.c-br{bottom:10px;right:10px;border-left:0;border-top:0;}.sample figcaption{font-size:14px;color:var(--text-dim);margin-top:8px;}.tool{background:var(--surface);border-radius:var(--radius);padding:24px;display:flex;flex-direction:column;gap:16px;}.drop{position:relative;border:2px dashed #6a7d72;border-radius:var(--radius);background:var(--surface-2);min-height:120px;display:flex;align-items:center;justify-content:center;gap:12px;cursor:pointer;transition:border-color .15s ease,background-color .15s ease;}.drop:hover,.drop:focus-within,.drop.dragover{border-color:var(--accent);background:#2a3730;}.drop input{position:absolute;inset:0;opacity:0;cursor:pointer;width:100%;height:100%;}.drop .pick{pointer-events:none;display:inline-flex;align-items:center;gap:10px;font-weight:600;color:var(--text);}.drop .pick svg{width:22px;height:22px;}.drop small{pointer-events:none;color:var(--text-dim);}.preview{position:relative;border-radius:var(--radius);overflow:hidden;aspect-ratio:16/9;background:var(--surface-2);display:flex;align-items:center;justify-content:center;}.preview img{width:100%;height:100%;object-fit:contain;opacity:0;transition:opacity .25s ease;}.preview .placeholder{color:var(--text-dim);font-size:17px;display:flex;flex-direction:column;align-items:center;gap:8px;text-align:center;padding:16px;}.preview .placeholder .dims{font-variant-numeric:tabular-nums;color:var(--text);font-weight:600;font-size:22px;}[data-state=\"result\"] .preview img{opacity:1;}[data-state=\"result\"] .preview .placeholder{display:none;}.opts{display:grid;grid-template-columns:1fr 1fr;gap:16px;}fieldset.fit{border:0;display:flex;gap:8px;}fieldset.fit legend{font-size:14px;color:var(--text-dim);margin-bottom:6px;}.fit label{flex:1;display:flex;align-items:center;justify-content:center;min-height:44px;border:1px solid #6a7d72;border-radius:var(--radius);cursor:pointer;color:var(--text-dim);font-weight:500;transition:background-color .15s ease,border-color .15s ease,color .15s ease;}.fit input{position:absolute;opacity:0;}.fit label:hover{background:#2a3730;color:var(--text);}.fit input:checked+span{color:var(--text);}.fit label:has(input:checked){border:2px solid var(--accent);color:var(--text);background:#2a3730;}.fit label:focus-within{outline:2px solid var(--secondary);outline-offset:2px;}.field label{display:block;font-size:14px;color:var(--text-dim);margin-bottom:6px;}.select-wrap{position:relative;}.select-wrap select{width:100%;appearance:none;-webkit-appearance:none;background:var(--surface-2);color:var(--text);border:1px solid #6a7d72;border-radius:var(--radius);min-height:44px;padding:0 36px 0 12px;font:inherit;cursor:pointer;}.select-wrap::after{content:'';position:absolute;right:14px;top:50%;width:8px;height:8px;border-right:2px solid var(--text-dim);border-bottom:2px solid var(--text-dim);transform:translateY(-70%) rotate(45deg);pointer-events:none;}.select-wrap select:hover{background:#2a3730;border-color:var(--text-dim);}.select-wrap select:focus-visible{outline:2px solid var(--secondary);outline-offset:1px;}.err{display:none;gap:10px;align-items:center;background:#3a2320;border-radius:var(--radius);padding:10px 14px;font-size:17px;}[data-state=\"error\"] .err{display:flex;}.err .retry{color:var(--secondary);background:none;border:0;font:inherit;font-size:17px;text-decoration:underline;cursor:pointer;padding:8px;min-height:24px;}.err .retry:hover{color:#ffd66b;}.err .retry:focus-visible{outline:2px solid var(--secondary);outline-offset:2px;}.primary{min-height:48px;border-radius:var(--radius);font:inherit;font-weight:600;font-size:17px;background:var(--accent);color:var(--accent-ink);cursor:pointer;transition:background-color .15s ease;border:1px solid transparent;}.primary:hover{background:#ff6b5e;}.primary:active{background:#c22f22;}.primary:focus-visible{outline:2px solid var(--secondary);outline-offset:2px;}[data-state=\"ready\"] .primary{background:#6e4a46;color:#f4dbd7;border-color:#8f5f5a;cursor:not-allowed;}[data-state=\"ready\"] .primary:hover{background:#6e4a46;}[data-state=\"working\"] .primary{background:#c22f22;color:#ffe3df;}[data-state=\"result\"] .primary{background:var(--accent);}.primary .not-ready{display:none;}[data-state=\"ready\"] .primary .not-ready{display:inline;}.primary .working,.primary .result{display:none;}[data-state=\"working\"] .primary .working{display:inline;}[data-state=\"result\"] .primary .result{display:inline;}.status{display:none;align-items:center;gap:10px;font-size:17px;}[data-state=\"working\"] .status,[data-state=\"result\"] .status{display:flex;}.status .filesize{font-variant-numeric:tabular-nums;color:var(--secondary);}.spin{width:16px;height:16px;border:2px solid #6a7d72;border-top-color:var(--accent);border-radius:50%;animation:sp .8s linear infinite;display:none;}[data-state=\"working\"] .spin{display:block;}@keyframes sp{to{transform:rotate(360deg);}}.section{padding:56px 0;}.section h2{margin-bottom:20px;}.two{display:grid;grid-template-columns:5fr 7fr;gap:40px;align-items:start;}.two>*{min-width:0;}.steps{list-style:none;display:flex;flex-direction:column;gap:16px;}.steps li{display:flex;gap:14px;}.steps .n{color:var(--accent);font-weight:600;font-variant-numeric:tabular-nums;}.steps p{color:var(--text-dim);}table{width:100%;border-collapse:collapse;background:var(--surface);border-radius:var(--radius);overflow:hidden;}th,td{padding:12px 16px;text-align:left;font-variant-numeric:tabular-nums;font-size:17px;}thead th{border-bottom:2px solid #6a7d72;color:var(--text-dim);font-weight:500;font-size:14px;}tbody tr+tr td{border-top:1px solid #243029;}.closing{background:var(--surface);border-radius:var(--radius);padding:40px;display:flex;flex-direction:column;gap:18px;align-items:flex-start;}.closing .btn{display:inline-flex;align-items:center;min-height:48px;padding:0 28px;border-radius:var(--radius);background:var(--accent);color:var(--accent-ink);font-weight:600;text-decoration:none;transition:background-color .15s ease;}.closing .btn:hover{background:#ff6b5e;}.closing .btn:active{background:#c22f22;}.closing .btn:focus-visible{outline:2px solid var(--secondary);outline-offset:2px;}footer.site{background:#151f1a;padding:36px 0;margin-top:24px;}footer .cols{display:flex;gap:64px;flex-wrap:wrap;}footer h3{font-size:17px;color:var(--text-dim);font-weight:500;margin-bottom:10px;}footer ul{list-style:none;display:flex;flex-direction:column;gap:8px;}footer a{color:var(--text-dim);text-decoration:none;font-size:17px;}footer a:hover{color:var(--text);}footer .note{margin-top:28px;font-size:14px;color:var(--text-dim);max-width:70ch;}@media (max-width:900px){.first{display:flex;flex-direction:column;gap:24px;padding:28px 0 40px;}.tool{order:-1;}.two{grid-template-columns:1fr;gap:24px;}footer .cols{gap:32px;}}@media (max-width:520px){.opts{grid-template-columns:1fr;}.tool{padding:16px;}}@media (prefers-reduced-motion:reduce){*{animation-duration:.01ms!important;transition-duration:.01ms!important;}}",
+  "qualityContractVersion": "site-factory-v2.1@2.1.0",
+  "runtimeCapabilityTruth": {
+  "executableCapabilityIds": [
+    "resize-thumbnail"
+  ],
+  "authE2E": false,
+  "billingE2E": false,
+  "backendMode": "WORKER_REQUIRED"
+},
+  "fontLinks": ["https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;700&display=swap","https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;700&display=swap"],
+  "ogImage": null,
+  "brandLogo": "/brand/logo.svg",
+  "footerGroups": [
+  {
+    "title": "Tool",
+    "links": [
+      {
+        "label": "Resize a thumbnail",
+        "href": "/"
+      }
+    ]
+  },
+  {
+    "title": "Support",
+    "links": [
+      {
+        "label": "Contact",
+        "href": "/contact/"
+      }
+    ]
+  },
+  {
+    "title": "Legal",
+    "links": [
+      {
+        "label": "Privacy",
+        "href": "/privacy/"
+      },
+      {
+        "label": "Terms",
+        "href": "/terms/"
+      },
+      {
+        "label": "Cookies",
+        "href": "/cookies/"
+      }
+    ]
+  }
+],
+  "footerNote": "Thumbnail Resizer is an independent tool and is not affiliated with, endorsed by, or connected to YouTube or Google. It is free, runs in your browser, and shows no tracking cookies."
+}
