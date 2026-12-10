@@ -26,6 +26,11 @@ SHIPSITE_ENVIRONMENT = "production"
 name = "thumbnail-resizer-preview"
 workers_dev = true
 
+[[env.preview.d1_databases]]
+binding = "DB"
+database_name = "thumbnail-resizer-preview"
+database_id = "799a648f-b94f-478e-af6d-adcc14bdfb80"
+
 [env.preview.assets]
 directory = "dist"
 binding = "ASSETS"
@@ -45,6 +50,11 @@ SHIPSITE_ENVIRONMENT = "preview"
 [env.production]
 name = "thumbnail-resizer"
 workers_dev = true
+
+[[env.production.d1_databases]]
+binding = "DB"
+database_name = "thumbnail-resizer-production"
+database_id = "bd2e18f5-d95f-4d1b-8a90-2874c9c783ae"
 
 [env.production.assets]
 directory = "dist"

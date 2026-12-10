@@ -10,15 +10,40 @@
 // `uiStringsFor(language)` to its "use client" tool as a prop; the tool
 // renders `t.someKey`. This module imports nothing, so a client component
 // that does import it ships only these strings, never lib/site-config.json.
-// A new language is then a data change: add its entry below and its pages
-// under /{code}/, and no component changes.
-//
-// The site's to write and extend: the starter ships it empty.
 
 /** Every string the site's code uses, in the primary language. */
 const primary = {
-  // toolStart: "Start",
-  // toolErrorTooLarge: "This file is over {limit}. Trim it or pick a smaller one.",
+  skipToTool: "Skip to the resizer",
+  menuOpen: "Menu",
+  toolLabel: "Thumbnail resizer",
+  dropTitle: "Drop your image here or choose a file",
+  dropHint: "JPG, PNG or WebP · stays on your device",
+  fileChosen: "Chosen file",
+  previewDims: "1280 × 720",
+  previewEmpty: "Your thumbnail appears here",
+  fitLabel: "Fit",
+  fitCrop: "Crop",
+  fitPad: "Pad",
+  formatLabel: "Format",
+  formatJpg: "JPG",
+  formatPng: "PNG",
+  formatWebp: "WebP",
+  goNotReady: "Add an image first",
+  goWorking: "Reading your image…",
+  goReady: "Resize to 1280 × 720",
+  goResult: "Download thumbnail",
+  statusDone: "Done",
+  statusReading: "Reading your image…",
+  statusError: "That file type does not work here — use a JPG, PNG or WebP image.",
+  hint: "Everything runs in your browser. Your image is never uploaded.",
+  contactFormTitle: "Send a message",
+  contactEmailLabel: "Your email (for the reply)",
+  contactMessageLabel: "Message",
+  contactSend: "Send message",
+  contactSending: "Sending…",
+  contactOk: "Message stored — we will reply to your email.",
+  contactFail: "Something went wrong storing your message. Please try again.",
+  contactStatusIdle: "",
 } satisfies Record<string, string>;
 
 export type UiStringKey = keyof typeof primary;

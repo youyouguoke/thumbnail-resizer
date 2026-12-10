@@ -110,10 +110,69 @@ export function cacheControlFor(pathname, status) {
   return (status === 200 || status === 304) && (pathname.startsWith("/_next/static/") || pathname.startsWith("/__shipsite/static/")) ? "public, max-age=31536000, immutable" : null;
 }
 
+// Contact form. Each message lands in the D1 table shipsite_contact_messages
+// (owner-accounts.md): id "msg_" + 16 lowercase hex chars, path the page it
+// was sent from, payload a JSON object with name, email, message and any
+// other field the form has, created_at an ISO time. Rate-limited per visitor
+// (a sliding window on the visitor's IP, in this isolate's memory: enough to
+// stop a form-spam loop without a second store).
+const contactRecent = new Map(); // ip -> [timestamps]
+
+function contactRateLimited(ip, now) {
+  const hits = (contactRecent.get(ip) ?? []).filter((t) => now - t < 10 * 60 * 1000);
+  if (hits.length >= 5) {
+    contactRecent.set(ip, hits);
+    return true;
+  }
+  hits.push(now);
+  contactRecent.set(ip, hits);
+  if (contactRecent.size > 5000) for (const [key, list] of contactRecent) if (list.every((t) => now - t >= 10 * 60 * 1000)) contactRecent.delete(key);
+  return false;
+}
+
+function contactId() {
+  const hex = "0123456789abcdef";
+  let id = "msg_";
+  for (let i = 0; i < 16; i++) id += hex[Math.floor(Math.random() * 16)];
+  return id;
+}
+
+async function handleContact(request, env) {
+  const json = (body, status) => new Response(JSON.stringify(body), { status, headers: { "Content-Type": "application/json", "Cache-Control": "no-store" } });
+  if (request.method !== "POST") return json({ error: "method_not_allowed" }, 405);
+  if (!env.DB) return json({ error: "storage_unavailable" }, 503);
+  const ip = request.headers.get("CF-Connecting-IP") ?? "unknown";
+  if (contactRateLimited(ip, Date.now())) return json({ error: "rate_limited" }, 429);
+  let body;
+  try { body = await request.json(); } catch { return json({ error: "invalid_json" }, 400); }
+  const email = typeof body?.email === "string" ? body.email.trim() : "";
+  const message = typeof body?.message === "string" ? body.message.trim() : "";
+  if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email) || email.length > 200) return json({ error: "invalid_email" }, 400);
+  if (message.length < 1 || message.length > 5000) return json({ error: "invalid_message" }, 400);
+  const rest = body && typeof body === "object" ? body : {};
+  const payload = { email, message };
+  for (const key of Object.keys(body ?? {})) {
+    if (key === "email" || key === "message") continue;
+    if (/^[A-Za-z0-9_-]{1,40}$/.test(key) && typeof body[key] === "string" && body[key].length <= 500) payload[key] = body[key];
+  }
+  const path = typeof body?.path === "string" && body.path.length <= 200 ? body.path : "/";
+  const row = { id: contactId(), path, payload: JSON.stringify(payload), created_at: new Date().toISOString() };
+  try {
+    await env.DB.prepare("INSERT INTO shipsite_contact_messages (id, path, payload, created_at) VALUES (?1, ?2, ?3, ?4)")
+      .bind(row.id, row.path, row.payload, row.created_at).run();
+  } catch (error) {
+    console.warn(`contact-store-failed: ${error?.message ?? error}`);
+    return json({ error: "storage_failed" }, 503);
+  }
+  return json({ ok: true, id: row.id }, 201);
+}
+
 export default {
   async fetch(request, env) {
     const secureUrl = httpsRedirectFor(request.url);
     if (secureUrl) return new Response(null, { status: httpsRedirectStatus(request.method), headers: { Location: secureUrl, "Cache-Control": "public, max-age=3600" } });
+    const { pathname } = new URL(request.url);
+    if (pathname === "/api/_site/contact") return handleContact(request, env);
     const response = await env.ASSETS.fetch(request);
     const headers = new Headers(response.headers);
     const cacheControl = cacheControlFor(new URL(request.url).pathname, response.status);

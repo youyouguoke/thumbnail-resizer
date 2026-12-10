@@ -16,6 +16,11 @@
       "body": "When you send a message through the contact form, the site keeps what you wrote, including any return address you gave, so the owner can read and answer it. Messages are kept only as long as needed to handle them, and you can ask for one to be deleted at any time through the same form."
     },
     {
+      "id": "your-files",
+      "title": "Your Files",
+      "body": "Processing that runs on your device uploads no file. The site records only an anonymous summary of each job (such as its length, format and whether it succeeded), never a file's content or name."
+    },
+    {
       "id": "third-party-links",
       "title": "Other websites",
       "body": "This site links to other pages, such as YouTube's support documentation. Once you follow a link, that site's own privacy policy applies, and this site cannot see or control what it does."

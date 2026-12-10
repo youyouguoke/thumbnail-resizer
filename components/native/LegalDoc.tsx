@@ -1,0 +1,35 @@
+import type { PageContent } from "@/lib/content";
+import { SiteHeader, SiteFooter } from "@/components/site/SiteChrome";
+import { mdLinks } from "./HomePage";
+
+/** The legal pages' shared reader: hero, then each approved section in order. */
+export default function LegalDoc({ route, content }: { route: string; content: PageContent }) {
+  return (
+    <>
+      <SiteHeader route={route} />
+      <main id="main">
+        <div className="container">
+          <div className="page-head">
+            <h1>{content.h1}</h1>
+            <p className="lede">{mdLinks(content.heroText)}</p>
+          </div>
+          <div className="doc">
+            {content.sections.map((section) => (
+              <section key={section.id} id={section.id}>
+                <h2>{section.title}</h2>
+                <p>{mdLinks(section.body)}</p>
+                {section.items?.map((item) => (
+                  <div key={item.title}>
+                    <h3>{item.title}</h3>
+                    <p>{mdLinks(item.body)}</p>
+                  </div>
+                ))}
+              </section>
+            ))}
+          </div>
+        </div>
+      </main>
+      <SiteFooter />
+    </>
+  );
+}
