@@ -17,10 +17,13 @@
   --surface: #1a241f;
   --surface-2: #232f29;
   --line: #2c3a33;
+  --line-mid: #46564d;
+  --line-strong: #7a8f83;
   --text: #eef4ef;
   --text-dim: #a7b5ac;
   --accent: #ff5346;
-  --accent-ink: color-mix(in srgb, var(--accent) 25%, var(--background));
+  /* Solid dark ink on the coral fill: 5.7:1 (the old translucent mix measured 2.08:1). */
+  --accent-ink: #2a0b06;
   --secondary: #f5c544;
   --radius: 10px;
   --container: 1180px;
@@ -114,6 +117,10 @@ footer.site .ss-footer-small { max-width: 74ch; line-height: 1.5; }
 /* ── Hero / first screen ── */
 .first { display: grid; grid-template-columns: 5fr 7fr; gap: clamp(24px, 4vw, 48px); padding: clamp(32px, 6vw, 64px) 0 40px; align-items: start; }
 .lede { color: var(--text-dim); max-width: 44ch; }
+.first h1 { margin: 0; }
+.first .lede { margin: var(--space-group) 0 0; font-size: 18px; line-height: 1.6; }
+.hero-crop { margin-top: var(--space-group); max-width: 540px; }
+.hero-svg { display: block; width: 100%; height: auto; border-radius: 10px; background: var(--surface); border: 1px solid var(--line-mid); }
 figure.sample { position: relative; margin: 0; }
 figure.sample img, figure.sample svg { width: 100%; aspect-ratio: 16 / 9; display: block; border-radius: 8px; object-fit: cover; }
 figure.sample figcaption { color: var(--text-dim); font-size: 14px; margin-top: 10px; }
@@ -121,24 +128,25 @@ figure.sample figcaption { color: var(--text-dim); font-size: 14px; margin-top: 
 /* Crop-corner marks — the site's signature */
 .crop { position: relative; }
 .corner { position: absolute; width: 18px; height: 18px; border: 2.5px solid var(--accent); pointer-events: none; }
-.corner.c-tl { top: -4px; left: -4px; border-right: 0; border-bottom: 0; border-top-left-radius: 4px; }
-.corner.c-tr { top: -4px; right: -4px; border-left: 0; border-bottom: 0; border-top-right-radius: 4px; }
-.corner.c-bl { bottom: -4px; left: -4px; border-right: 0; border-top: 0; border-bottom-left-radius: 4px; }
-.corner.c-br { bottom: -4px; right: -4px; border-left: 0; border-top: 0; border-bottom-right-radius: 4px; }
+.corner.c-tl, .corner.tl { top: -4px; left: -4px; border-right: 0; border-bottom: 0; border-top-left-radius: 4px; }
+.corner.c-tr, .corner.tr { top: -4px; right: -4px; border-left: 0; border-bottom: 0; border-top-right-radius: 4px; }
+.corner.c-bl, .corner.bl { bottom: -4px; left: -4px; border-right: 0; border-top: 0; border-bottom-left-radius: 4px; }
+.corner.c-br, .corner.br { bottom: -4px; right: -4px; border-left: 0; border-top: 0; border-bottom-right-radius: 4px; }
 
 /* ── Tool card ── */
 .tool {
   background: var(--surface);
-  border: 1px solid var(--line);
-  border-radius: var(--radius);
-  padding: 24px;
+  border: 1px solid var(--line-mid);
+  border-radius: 14px;
+  padding: clamp(20px, 2.5vw, 28px);
   display: flex; flex-direction: column; gap: 16px;
   scroll-margin-top: 88px;
+  box-shadow: 0 1px 2px rgb(0 0 0 / 0.28), 0 16px 40px rgb(0 0 0 / 0.22);
 }
 .drop {
   display: flex; flex-direction: column; align-items: center; gap: 6px;
   padding: 28px 20px; text-align: center; cursor: pointer;
-  border: 1.5px dashed var(--line); border-radius: 8px;
+  border: 2px dashed var(--line-strong); border-radius: 10px;
   color: var(--text); background: var(--surface-2);
   transition: border-color 120ms ease, background 120ms ease;
 }
@@ -148,7 +156,16 @@ figure.sample figcaption { color: var(--text-dim); font-size: 14px; margin-top: 
 .drop .pick svg { color: var(--accent); }
 .drop small, .drop .drop-hint { color: var(--text-dim); font-size: 14px; }
 .drop input[type="file"] { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
-.drop .drop-choose { cursor: pointer; }
+.drop .drop-choose {
+  display: inline-flex; align-items: center; justify-content: center; gap: 10px;
+  min-height: 44px; padding: 10px 20px; margin-top: 4px;
+  background: var(--surface); color: var(--text);
+  border: 1px solid var(--line-strong); border-radius: 8px;
+  font: inherit; font-weight: 600; cursor: pointer; text-align: center;
+  transition: border-color 120ms ease, transform 80ms ease;
+}
+.drop .drop-choose:hover { border-color: var(--accent); }
+.drop .drop-choose:active { transform: translateY(1px); }
 .drop .file-name { color: var(--secondary); font-size: 14px; overflow-wrap: anywhere; }
 
 .preview {
@@ -166,32 +183,36 @@ fieldset.fit legend, .field label { font-size: 14px; font-weight: 600; color: va
 fieldset.fit .chips { display: flex; gap: 8px; }
 fieldset.fit label.chip {
   flex: 1; display: inline-flex; align-items: center; justify-content: center; gap: 8px;
-  min-height: 44px; padding: 0 16px; border: 1px solid var(--line); border-radius: 8px;
+  min-height: 44px; padding: 0 16px; border: 1px solid var(--line-strong); border-radius: 8px;
   background: var(--surface-2); color: var(--text-dim); font-weight: 600; cursor: pointer;
   transition: border-color 120ms ease, color 120ms ease;
 }
 fieldset.fit label.chip:has(input:checked) { border-color: var(--accent); color: var(--text); }
 fieldset.fit label.chip:has(input:checked) .dot { background: var(--accent); border-color: var(--accent); }
 fieldset.fit label.chip:hover { border-color: var(--accent); color: var(--text); }
-fieldset.fit input[type="radio"] { appearance: none; margin: 0; width: 16px; height: 16px; border-radius: 50%; border: 1.5px solid var(--line); background: var(--surface); cursor: pointer; }
+fieldset.fit input[type="radio"] { appearance: none; margin: 0; width: 16px; height: 16px; border-radius: 50%; border: 1.5px solid var(--line-strong); background: var(--surface); cursor: pointer; }
 fieldset.fit input[type="radio"]:checked { background: var(--accent); border-color: var(--accent); box-shadow: inset 0 0 0 3px var(--surface-2); }
 .field select {
   appearance: none; width: 100%; min-height: 44px; padding: 0 40px 0 14px;
   background: var(--surface-2) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%23a7b5ac' stroke-width='2'/%3E%3C/svg%3E") no-repeat right 14px center;
-  border: 1px solid var(--line); border-radius: 8px; color: var(--text); font: inherit; cursor: pointer;
+  border: 1px solid var(--line-strong); border-radius: 8px; color: var(--text); font: inherit; cursor: pointer;
 }
 .field select:hover { border-color: var(--accent); }
 
-button.primary, .btn-primary {
+button.primary, a.primary, .btn-primary {
   display: inline-flex; align-items: center; justify-content: center; gap: 10px;
-  min-height: 48px; padding: 12px 24px; width: 100%;
+  min-height: 48px; padding: 12px 24px;
   background: var(--accent); color: var(--accent-ink);
   border: 0; border-radius: 8px; font: inherit; font-weight: 700; cursor: pointer;
+  text-decoration: none;
   transition: filter 120ms ease, transform 80ms ease;
 }
-button.primary:not([aria-disabled="true"]):hover, .btn-primary:hover { filter: brightness(1.08); }
-button.primary:not([aria-disabled="true"]):active, .btn-primary:active { filter: brightness(0.94); transform: translateY(1px); }
-button.primary[aria-disabled="true"] { filter: saturate(0.35) opacity(0.55); cursor: not-allowed; }
+/* Only the tool's run button spans its card; band and page CTAs hug their text. */
+.tool button.primary { width: 100%; }
+.primary:not([aria-disabled="true"]):hover, .btn-primary:hover { filter: brightness(1.08); }
+.primary:not([aria-disabled="true"]):active, .btn-primary:active { filter: brightness(0.94); transform: translateY(1px); }
+/* Dimmed coral from the recipe sheet reads 3.2:1 on the page background; no extra filter needed. */
+button.primary[aria-disabled="true"] { cursor: not-allowed; }
 button.primary[aria-busy="true"] { filter: saturate(0.8); cursor: progress; }
 .btn-secondary {
   display: inline-flex; align-items: center; justify-content: center; gap: 8px;
@@ -201,6 +222,10 @@ button.primary[aria-busy="true"] { filter: saturate(0.8); cursor: progress; }
   text-decoration: none;
 }
 .btn-secondary:hover { border-color: var(--accent); color: var(--text); }
+/* Yellow reads on both the coral fill and the dark surfaces (accent-on-accent does not). */
+button.primary:focus-visible, a.primary:focus-visible, .btn-primary:focus-visible, .btn-secondary:focus-visible,
+.drop .drop-choose:focus-visible, .field select:focus-visible,
+fieldset.fit label.chip:focus-within { outline: 2px solid var(--secondary); outline-offset: 2px; }
 .btn-secondary:active { filter: brightness(0.9); }
 
 .status { display: flex; align-items: center; gap: 8px; min-height: 24px; color: var(--secondary); font-weight: 600; margin: 0; }
@@ -225,21 +250,21 @@ table.spec td { padding: 10px 0; color: var(--text-dim); font-variant-numeric: t
 table.spec tbody tr { border-bottom: 1px solid var(--line); }
 table.spec tbody tr:last-child { border-bottom: 0; }
 
-details.qa { border-bottom: 1px solid var(--line); }
-details.qa summary {
+details.qa, .faq-list details { border-bottom: 1px solid var(--line); }
+details.qa summary, .faq-list summary {
   list-style: none; cursor: pointer; padding: 16px 0; min-height: 44px;
   display: flex; align-items: center; justify-content: space-between; gap: 16px;
-  font-weight: 600; font-family: var(--font-display); font-size: 17px;
+  font-weight: 600; font-family: var(--font-display); font-size: 17px; line-height: 1.45;
 }
-details.qa summary::-webkit-details-marker { display: none; }
-details.qa summary::after { content: "+"; color: var(--accent); font-size: 22px; line-height: 1; }
-details.qa[open] summary::after { content: "–"; }
-details.qa p { margin: 0 0 16px; color: var(--text-dim); max-width: 72ch; }
+details.qa summary::-webkit-details-marker, .faq-list summary::-webkit-details-marker { display: none; }
+details.qa summary::after, .faq-list summary::after { content: "+"; color: var(--accent); font-size: 22px; line-height: 1; }
+details.qa[open] summary::after, .faq-list details[open] summary::after { content: "–"; }
+details.qa p, .faq-list details p { margin: 0 0 16px; color: var(--text-dim); max-width: 72ch; line-height: 1.6; }
 
 /* ── Forms (contact) ── */
 .field input[type="email"], .field input[type="text"], .field textarea {
   width: 100%; min-height: 44px; padding: 10px 14px;
-  background: var(--surface-2); border: 1px solid var(--line); border-radius: 8px;
+  background: var(--surface-2); border: 1px solid var(--line-strong); border-radius: 8px;
   color: var(--text); font: inherit;
 }
 .field textarea { min-height: 140px; resize: vertical; }
@@ -248,9 +273,47 @@ form .field { display: flex; flex-direction: column; gap: 6px; margin-bottom: 16
 form .field label { color: var(--text-dim); font-size: 14px; font-weight: 600; }
 
 /* ── Closing band ── */
-.closing { background: var(--surface); border-block: 1px solid var(--line); }
+.closing {
+  background: var(--surface); border: 1px solid var(--line-mid);
+  border-radius: 14px; padding: clamp(28px, 5vw, 48px);
+  margin-top: var(--space-section);
+  box-shadow: 0 1px 2px rgb(0 0 0 / 0.28), 0 16px 40px rgb(0 0 0 / 0.22);
+}
 .closing h2 { margin: 0; }
 .closing p { color: var(--text-dim); max-width: 60ch; }
+.closing p:last-of-type { margin-bottom: 0; }
+.closing .primary { width: auto; }
+.btn-secondary.closing-cta, .btn-secondary.page-cta { min-height: 48px; }
+
+/* ── Page heads & content sections (guide, contact, legal-adjacent pages) ── */
+.page-head { padding-top: clamp(32px, 6vw, 64px); }
+.page-head h1 { margin: 0; }
+.page-head .lede { margin: var(--space-group) 0 0; font-size: 18px; line-height: 1.6; }
+.page-ctas { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; margin: var(--space-group) 0 0; }
+.doc-section { margin-top: var(--space-section); scroll-margin-top: 88px; }
+.doc-section h2 { margin: 0 0 var(--space-group); }
+.doc-section > p { margin: 0 0 16px; max-width: 72ch; line-height: 1.65; }
+.cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px; margin-top: var(--space-group); }
+.card {
+  background: var(--surface); border: 1px solid var(--line-mid); border-radius: 12px;
+  padding: 20px 22px;
+  box-shadow: 0 1px 2px rgb(0 0 0 / 0.22), 0 8px 24px rgb(0 0 0 / 0.14);
+}
+.card h3 { margin: 0 0 8px; }
+.card p { margin: 0; color: var(--text-dim); font-size: 15px; line-height: 1.6; }
+.faq-list { margin-top: var(--space-group); }
+.faq-list summary:hover { color: var(--text); }
+.table-wrap { margin: var(--space-group) 0 0; }
+.table-wrap .checked { color: var(--text-dim); font-size: 13px; margin: 0 0 10px; }
+.table-wrap table { width: 100%; border-collapse: collapse; font-size: 15px; }
+.table-wrap caption { text-align: left; color: var(--text-dim); font-size: 14px; padding-bottom: 10px; }
+.table-wrap th { text-align: left; font-weight: 600; color: var(--text); padding: 12px 16px 12px 0; }
+.table-wrap thead th { border-bottom: 1px solid var(--line-mid); color: var(--text-dim); font-size: 13.5px; letter-spacing: 0.02em; }
+.table-wrap td { padding: 12px 16px 12px 0; color: var(--text-dim); line-height: 1.55; font-variant-numeric: tabular-nums; }
+.table-wrap tbody tr { border-bottom: 1px solid var(--line); }
+.table-wrap tbody tr:last-child { border-bottom: 0; }
+.table-wrap a { color: var(--text); }
+.related { margin: var(--space-group) 0 0; padding-top: 16px; border-top: 1px solid var(--line); color: var(--text-dim); font-size: 15px; }
 
 /* Reading pages (legal, contact) */
 .doc h2 { margin-top: 0; }
@@ -259,14 +322,25 @@ form .field label { color: var(--text-dim); font-size: 14px; font-weight: 600; }
 
 /* ── Responsive ── */
 @media (max-width: 900px) {
-  .first { grid-template-columns: 1fr; gap: 24px; padding: 24px 0 32px; }
+  .first { grid-template-columns: 1fr; gap: 28px; padding: 24px 0 32px; }
   .two { grid-template-columns: 1fr; }
-  .closing { text-align: left; }
+}
+@media (max-width: 640px) {
+  /* Stack the spec table: item name above its values, column names become labels. */
+  .table-wrap table, .table-wrap tbody, .table-wrap tr, .table-wrap th, .table-wrap td { display: block; }
+  .table-wrap thead { display: none; }
+  .table-wrap tbody tr { padding: 12px 0; border-bottom: 1px solid var(--line); }
+  .table-wrap tbody tr:last-child { border-bottom: 0; }
+  .table-wrap tbody th { padding: 0 0 6px; }
+  .table-wrap td { padding: 4px 0; }
+  .table-wrap td::before { content: attr(data-label); display: block; color: var(--text-dim); font-size: 12.5px; font-weight: 600; margin-bottom: 2px; }
 }
 @media (max-width: 520px) {
   .opts { grid-template-columns: 1fr; }
-  .tool { padding: 16px; }
+  .tool { padding: 16px; gap: 14px; }
   fieldset.fit .chips { flex-wrap: wrap; }
+  .page-ctas .primary, .page-ctas .btn-secondary { width: 100%; }
+  .closing { padding: 24px 20px; }
 }
 
 @media (prefers-reduced-motion: reduce) {

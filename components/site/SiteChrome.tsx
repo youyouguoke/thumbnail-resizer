@@ -40,7 +40,11 @@ export function SiteHeader({
           <span>{config.brandName}</span>
         </Link>
         <nav className="main" aria-label="Main">
-          {config.nav.map((item) => {
+          {/* The wordmark next to the nav already names the site and links
+              home: drop a same-name Home item so it never appears twice. */}
+          {config.nav
+            .filter((item) => normalizeRoutePath(item.href) !== "/")
+            .map((item) => {
             const active = normalizeRoutePath(item.href) === current;
             return (
               <Link key={item.href} href={item.href} aria-current={active ? "page" : undefined}>

@@ -89,7 +89,7 @@ function SectionBlock({ section }: { section: PageSection }) {
                         {cell}
                       </th>
                     ) : (
-                      <td key={j}>
+                      <td key={j} data-label={section.table?.columns[j]}>
                         {row.sourceUrl && j === 1 ? (
                           <a href={row.sourceUrl} target="_blank" rel="noopener noreferrer">
                             {cell}
