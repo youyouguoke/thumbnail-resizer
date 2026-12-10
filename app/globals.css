@@ -22,8 +22,9 @@
   --text: #eef4ef;
   --text-dim: #a7b5ac;
   --accent: #ff5346;
-  /* Solid dark ink on the coral fill: 5.7:1 (the old translucent mix measured 2.08:1). */
-  --accent-ink: #2a0b06;
+  /* Solid dark ink on the coral fill: 5.7:1 (the old translucent mix measured 2.08:1).
+     Named --on-accent: this ink sits on the accent, never on the page background. */
+  --on-accent: #2a0b06;
   --secondary: #f5c544;
   --radius: 10px;
   --container: 1180px;
