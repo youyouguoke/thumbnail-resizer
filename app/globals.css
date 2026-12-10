@@ -148,6 +148,7 @@ figure.sample figcaption { color: var(--text-dim); font-size: 14px; margin-top: 
 .drop .pick svg { color: var(--accent); }
 .drop small, .drop .drop-hint { color: var(--text-dim); font-size: 14px; }
 .drop input[type="file"] { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+.drop .drop-choose { cursor: pointer; }
 .drop .file-name { color: var(--secondary); font-size: 14px; overflow-wrap: anywhere; }
 
 .preview {

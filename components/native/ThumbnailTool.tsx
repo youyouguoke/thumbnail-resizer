@@ -147,7 +147,7 @@ export default function ThumbnailTool({ strings: t }: { strings: UiStrings }) {
         <i className="corner tr" />
         <i className="corner bl" />
         <i className="corner br" />
-        <div className="preview" data-state={state}>
+        <div className="preview" data-state={state} data-tool-output>
           {srcUrl || outUrl ? (
             <img src={outUrl ?? srcUrl ?? ""} alt={hasResult ? "Your image resized to 1280 × 720" : "Your chosen image"} />
           ) : (
@@ -179,7 +179,7 @@ export default function ThumbnailTool({ strings: t }: { strings: UiStrings }) {
         </div>
       </fieldset>
 
-      <button type="button" className="primary" aria-disabled={notReady ? "true" : undefined} aria-busy={state === "working"} onClick={onGo}>
+      <button type="button" className="primary" data-jtbd-action="run" aria-disabled={notReady ? "true" : undefined} aria-busy={state === "working"} onClick={onGo}>
         {goLabel}
       </button>
       <p className="status" role="status" aria-live="polite">
