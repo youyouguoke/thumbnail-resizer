@@ -2,7 +2,7 @@
   "title": "How to Resize an Image for a YouTube Thumbnail (1280×720)",
   "description": "Step-by-step guide to cropping and resizing any image to a 1280×720 YouTube thumbnail online, free, with safe margins for text and faces and fixes for common mistakes.",
   "h1": "How to Resize an Image for a YouTube Thumbnail",
-  "heroText": "You have an image and YouTube needs a thumbnail. The finished file has to be 1280×720 pixels at a 16:9 ratio, in JPG or PNG — the recommended size per YouTube's official help page, which also sets a minimum width of 640 pixels and an upload limit stated per device. Below is the whole process: the finished-file spec, the steps in this site's resizer, and the mistakes that make thumbnails look wrong even when the upload succeeds.",
+  "heroText": "You have an image and YouTube needs a thumbnail. Below is the whole process: the finished-file spec, the five steps in this site's resizer, and the mistakes that make thumbnails look wrong even when the upload succeeds. The numbers behind every step are on our [YouTube thumbnail size](/youtube-thumbnail-size/) page.",
   "ctas": [
     {
       "label": "Resize your thumbnail now",
@@ -41,7 +41,7 @@
       "items": [
         {
           "title": "1. Upload the image",
-          "body": "Drop your file in or pick it from your device. Processing happens in the page itself; nothing is sent to a server."
+          "body": "Drop your file in or pick it from your device."
         },
         {
           "title": "2. Choose the 1280×720 preset",
@@ -49,7 +49,7 @@
         },
         {
           "title": "3. Pick a fit method",
-          "body": "Crop, pad or stretch — each changes how the image fills the frame. The next section explains which to choose and when."
+          "body": "Crop, pad or stretch — pick how the image fills the frame."
         },
         {
           "title": "4. Check the preview",
@@ -111,7 +111,7 @@
         },
         {
           "title": "Blurry upscaling",
-          "body": "Exporting from a too-small source softens the whole image. Fix: start from a photo at least 1280 pixels wide."
+          "body": "Exporting from a too-small source softens the whole image. Fix: start from a larger source, as above."
         },
         {
           "title": "File over the upload limit",
@@ -122,6 +122,11 @@
           "body": "The widely repeated '2MB hard limit' is a myth — it does not appear in YouTube's current guidance. The real limit is per the official help page, stated per device. Unlearn this one; it has no basis."
         }
       ]
+    },
+    {
+      "id": "ready-to-upload",
+      "title": "Ready to resize your thumbnail?",
+      "body": "Pick your image and the 1280×720 preset does the rest, in your browser."
     }
   ],
   "faq": [

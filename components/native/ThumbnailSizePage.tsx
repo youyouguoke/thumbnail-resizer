@@ -3,43 +3,48 @@ import type { PageContent, PageSection } from "@/lib/content";
 import { siteConfig } from "@/lib/site-config";
 import { SiteHeader, SiteFooter } from "@/components/site/SiteChrome";
 import { mdLinks } from "./HomePage";
+import { FitDiagram, SpecTable } from "./GuideBits";
+import { ClosingSection } from "./ResizeForThumbnailPage";
 
-function GuideSection({ section, content }: { section: PageSection; content: PageContent }) {
-  if (section.id === "ready-to-upload") {
-    // The closing section carries the page's one call to action, back to the tool.
-    return (
-      <section className="closing" id={section.id}>
-        <h2>{section.title}</h2>
-        <p>{mdLinks(section.body)}</p>
-        <p>
-          {content.ctas.map((cta) => (
-            <Link key={cta.href} className={cta.primary ? "primary closing-cta" : "btn-secondary closing-cta"} href={cta.href}>
-              {cta.label}
-            </Link>
-          ))}
-        </p>
-      </section>
-    );
-  }
+function GuideSection({ section }: { section: PageSection }) {
+  // The closing section is rendered last, after the FAQ (see the page below).
+  if (section.id === "ready-to-upload") return null;
   return (
     <section className="doc-section" id={section.id}>
       <h2>{section.title}</h2>
       {section.body ? <p>{mdLinks(section.body)}</p> : null}
+      {section.id === "size-in-practice" ? <FitDiagram /> : null}
       {section.items ? (
-        <div className="cards">
-          {section.items.map((item) => (
-            <div className="card" key={item.title}>
-              <h3>{item.title}</h3>
-              <p>{mdLinks(item.body)}</p>
-            </div>
-          ))}
-        </div>
+        section.id === "the-specs" ? (
+          <SpecTable section={section} />
+        ) : section.id === "three-steps" ? (
+          <ol className="steps">
+            {section.items.map((item, index) => (
+              <li key={item.title}>
+                <span className="n" aria-hidden="true">{index + 1}</span>
+                <h3>{item.title.replace(/^\d+\.\s*/, "")}</h3>
+                <p>{mdLinks(item.body)}</p>
+              </li>
+            ))}
+          </ol>
+        ) : (
+          <div className="cards">
+            {section.items.map((item) => (
+              <div className="card" key={item.title}>
+                <h3>{item.title}</h3>
+                <p>{mdLinks(item.body)}</p>
+              </div>
+            ))}
+          </div>
+        )
       ) : null}
     </section>
   );
 }
 
 export default function ThumbnailSizePage({ content }: { content: PageContent }) {
+  const closing = content.sections.find((s) => s.id === "ready-to-upload");
+  const cta = content.ctas[0];
   return (
     <>
       <SiteHeader config={siteConfig} currentPath="/youtube-thumbnail-size/" />
@@ -50,7 +55,7 @@ export default function ThumbnailSizePage({ content }: { content: PageContent })
             <p className="lede">{mdLinks(content.heroText)}</p>
           </div>
           {content.sections.map((section) => (
-            <GuideSection key={section.id} section={section} content={content} />
+            <GuideSection key={section.id} section={section} />
           ))}
           {content.faq && content.faq.length ? (
             <section className="doc-section" id="faq">
@@ -71,6 +76,7 @@ export default function ThumbnailSizePage({ content }: { content: PageContent })
             {" "}·{" "}
             <Link className="btn-secondary" href="/contact/">Contact us</Link>
           </p>
+          {closing && cta ? <ClosingSection section={closing} label={cta.label} href={cta.href} /> : null}
         </div>
       </main>
       <SiteFooter config={siteConfig} />

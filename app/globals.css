@@ -60,7 +60,9 @@
   h1 { font-size: clamp(32px, 4.6vw, 44px); }
   h2 { font-size: clamp(24px, 3vw, 30px); }
   h3 { font-size: clamp(19px, 2vw, 22px); }
-  p { text-wrap: pretty; }
+  p, li { text-wrap: pretty; }
+  /* Leads break between phrases and get a measure that fits their words. */
+  .lede { text-wrap: balance; max-width: 880px; }
   a { color: inherit; }
   :focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-radius: 4px; }
   ::selection { background: var(--accent); color: var(--on-accent); }
@@ -273,6 +275,7 @@ details.qa p, .faq-list details p { margin: 0 0 16px; color: var(--text-dim); ma
 }
 .field textarea { min-height: 140px; resize: vertical; }
 .field input:hover, .field textarea:hover { border-color: var(--accent); }
+form.contact-form { margin-top: var(--space-section); }
 form .field { display: flex; flex-direction: column; gap: 6px; margin-bottom: 16px; }
 form .field label { color: var(--text-dim); font-size: 14px; font-weight: 600; }
 
@@ -284,7 +287,7 @@ form .field label { color: var(--text-dim); font-size: 14px; font-weight: 600; }
   box-shadow: 0 1px 2px rgb(0 0 0 / 0.28), 0 16px 40px rgb(0 0 0 / 0.22);
 }
 .closing h2 { margin: 0; }
-.closing p { color: var(--text-dim); max-width: 60ch; }
+.closing p { color: var(--text-dim); max-width: 60ch; text-wrap: balance; }
 .closing p:last-of-type { margin-bottom: 0; }
 .closing .primary { width: auto; }
 .btn-secondary.closing-cta, .btn-secondary.page-cta { min-height: 48px; }
@@ -296,6 +299,25 @@ form .field label { color: var(--text-dim); font-size: 14px; font-weight: 600; }
 .page-ctas { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; margin: var(--space-group) 0 0; }
 .doc-section { margin-top: var(--space-section); scroll-margin-top: 88px; }
 .doc-section h2 { margin: 0 0 var(--space-group); }
+.doc-section > .table-wrap { margin: 0 0 var(--space-group); }
+.spec-table { width: 100%; border-collapse: collapse; font-size: 0.95rem; }
+.spec-table th, .spec-table td { text-align: left; vertical-align: top; padding: 12px 14px; border-bottom: 1px solid var(--border); }
+.spec-table thead th { font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.04em; color: var(--ink-soft); }
+.spec-table tbody th { font-weight: 600; white-space: nowrap; }
+.spec-table td:last-child { min-width: 40%; }
+
+/* Figures drawn in code on the guide pages */
+.diagram { margin: 0 0 var(--space-group); padding: 20px; border: 1px solid var(--border); border-radius: 14px; background: var(--surface); }
+.diagram-row { display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: center; gap: 24px 32px; margin: 0; }
+.diagram-row > div { display: flex; flex-direction: column; align-items: center; gap: 10px; margin: 0; }
+.diagram figcaption { font-size: 0.85rem; color: var(--ink-soft); text-align: center; max-width: 220px; }
+.dg-src, .dg-frame { fill: none; stroke: var(--ink); stroke-width: 1.5; }
+.dg-kept { fill: var(--accent); opacity: 0.18; }
+.dg-pad { fill: var(--ink); opacity: 0.06; }
+.dg-lost { fill: var(--ink); opacity: 0.35; }
+.dg-subject { fill: var(--accent); }
+.dg-text { fill: #fff; font-size: 13px; font-family: inherit; }
+.doc-section > :last-child { margin-bottom: 0; }
 .doc-section > p { margin: 0 0 16px; max-width: 72ch; line-height: 1.65; }
 .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px; margin-top: var(--space-group); }
 .card {
