@@ -167,12 +167,54 @@ async function handleContact(request, env) {
   return json({ ok: true, id: row.id }, 201);
 }
 
+// Measurement events (lib/shipsite-events.ts, POST /api/_site/events): one row
+// per page view, tool step, export and funnel event in the D1 table
+// shipsite_events. Rate-limited per visitor like the contact form.
+const eventRecent = new Map(); // ip -> [timestamps]
+
+function eventRateLimited(ip, now) {
+  const hits = (eventRecent.get(ip) ?? []).filter((t) => now - t < 60 * 1000);
+  if (hits.length >= 120) {
+    eventRecent.set(ip, hits);
+    return true;
+  }
+  hits.push(now);
+  eventRecent.set(ip, hits);
+  if (eventRecent.size > 5000) for (const [key, list] of eventRecent) if (list.every((t) => now - t >= 60 * 1000)) eventRecent.delete(key);
+  return false;
+}
+
+async function handleEvents(request, env) {
+  const json = (body, status) => new Response(JSON.stringify(body), { status, headers: { "Content-Type": "application/json", "Cache-Control": "no-store" } });
+  if (request.method !== "POST") return json({ error: "method_not_allowed" }, 405);
+  if (eventRateLimited(request.headers.get("CF-Connecting-IP") ?? "unknown", Date.now())) return json({ error: "rate_limited" }, 429);
+  let body;
+  try { body = await request.json(); } catch { return json({ error: "invalid_json" }, 400); }
+  const name = typeof body?.name === "string" ? body.name : "";
+  if (!/^[a-z0-9][a-z0-9_]{0,39}$/.test(name)) return json({ error: "invalid_name" }, 400);
+  const path = typeof body?.path === "string" && body.path.length <= 200 ? body.path : "/";
+  const sid = typeof body?.sid === "string" && body.sid.length <= 80 ? body.sid : null;
+  let payload = "{}";
+  try { payload = JSON.stringify(body?.props ?? {}); } catch { payload = "{}"; }
+  if (!env.DB) return json({ ok: true, stored: false });
+  try {
+    const id = crypto.randomUUID();
+    await env.DB.prepare("INSERT INTO shipsite_events (id, name, path, sid, payload, created_at) VALUES (?1, ?2, ?3, ?4, ?5, ?6)")
+      .bind(id, name, path, sid, payload, new Date().toISOString()).run();
+  } catch (error) {
+    console.warn(`event-store-failed: ${error?.message ?? error}`);
+    return json({ ok: true, stored: false });
+  }
+  return json({ ok: true, stored: true }, 202);
+}
+
 export default {
   async fetch(request, env) {
     const secureUrl = httpsRedirectFor(request.url);
     if (secureUrl) return new Response(null, { status: httpsRedirectStatus(request.method), headers: { Location: secureUrl, "Cache-Control": "public, max-age=3600" } });
     const { pathname } = new URL(request.url);
     if (pathname === "/api/_site/contact") return handleContact(request, env);
+    if (pathname === "/api/_site/events") return handleEvents(request, env);
     const response = await env.ASSETS.fetch(request);
     const headers = new Headers(response.headers);
     const cacheControl = cacheControlFor(new URL(request.url).pathname, response.status);
