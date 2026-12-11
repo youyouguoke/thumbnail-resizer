@@ -20,7 +20,7 @@ export const capabilityContracts: CapabilityContract[] = [
       {
         "id": "source",
         "kind": "file",
-        "label": "Drop your image here or choose a file",
+        "label": "Drop the image to resize here, or choose a file",
         "required": true,
         "accept": [
           "image/jpeg",
