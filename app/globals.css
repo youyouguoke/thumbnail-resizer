@@ -309,6 +309,8 @@ form .field label { color: var(--text-dim); font-size: 14px; font-weight: 600; }
 /* Figures drawn in code on the guide pages */
 .diagram { margin: 0 0 var(--space-group); padding: 20px; border: 1px solid var(--border); border-radius: 14px; background: var(--surface); }
 .diagram-row { display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: center; gap: 24px 32px; margin: 0; }
+figure.compare .diagram-row > div { flex: 1 1 240px; max-width: 420px; }
+figure.compare img { width: 100%; height: auto; display: block; border-radius: 8px; border: 1px solid var(--border); }
 .diagram-row > div { display: flex; flex-direction: column; align-items: center; gap: 10px; margin: 0; }
 .diagram figcaption { font-size: 0.85rem; color: var(--ink-soft); text-align: center; max-width: 220px; }
 .dg-src, .dg-frame { fill: none; stroke: var(--ink); stroke-width: 1.5; }
