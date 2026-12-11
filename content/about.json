@@ -53,8 +53,8 @@
           "body": "Resize with the network panel open: no request carrying your image ever leaves the browser."
         },
         {
-          "title": "Unlimited use",
-          "body": "Resize as many images as you like. There is no counter, no quota screen, and nothing to unlock."
+          "title": "No usage counter",
+          "body": "Resize image after image in the same session. Nothing counts your runs, no quota screen interrupts you, and nothing is locked to unlock."
         }
       ]
     },
@@ -89,7 +89,7 @@
     },
     {
       "question": "Is it really free?",
-      "answer": "Really. No account, no paid tier, no watermark, no usage cap. Processing happens on your device, so the tool costs nothing per use to run, and the site is a zero-revenue experiment."
+      "answer": "Really. No account, no paid tier, no watermark, no usage counter. Processing happens on your device, so the tool costs nothing per use to run, and the site is a zero-revenue experiment."
     }
   ]
 }

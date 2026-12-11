@@ -375,3 +375,6 @@ figure.compare img { width: 100%; height: auto; display: block; border-radius: 8
 @media (prefers-reduced-motion: reduce) {
   * { transition-duration: 0.01ms !important; animation-duration: 0.01ms !important; }
 }
+
+/* repair: headings share the reading text's measure so right edges do not jump from block to block */
+.doc-section > h2, .page-head h1, .page-head > h2, .closing h2 { max-width: 72ch; }
