@@ -63,6 +63,12 @@ export type PageSection = {
   video?: PageVideo;
   table?: PageTable;
   steps?: { title: string; body: string; image?: PageImage }[];
+  /** A before/after pair made from one real run of the tool. */
+  compare?: {
+    caption: string;
+    before: { src: string; width: number; height: number; label: string };
+    after: { src: string; width: number; height: number; label: string };
+  };
 };
 
 export type PageContent = {

@@ -2,7 +2,7 @@
   "title": "Thumbnail Resizer – Free YouTube Thumbnail Resizer to 1280×720",
   "description": "Resize any image to a publish-ready YouTube thumbnail: 1280×720, 16:9, crop or pad fit, JPG, PNG or WebP. Free, no sign-up, and your picture never leaves your device.",
   "h1": "YouTube Thumbnail Resizer",
-  "heroText": "Turn the picture on your device into a thumbnail YouTube accepts. This free YouTube thumbnail resizer fits your image to 1280×720 — the standard YouTube thumbnail size, 16:9 — and hands you a JPG, PNG or WebP download. Everything runs in your browser: no account, no watermark, no upload.",
+  "heroText": "Turn any picture on your device into a thumbnail YouTube accepts: this free YouTube thumbnail resizer fits it to 1280×720, the standard 16:9 YouTube thumbnail size, and hands you a download. Everything runs in your browser — no account, no watermark, no upload.",
   "ctas": [
     {
       "label": "Resize my thumbnail",
@@ -13,8 +13,8 @@
   "sections": [
     {
       "id": "how-it-works",
-      "title": "How it works",
-      "body": "Three steps, about ten seconds. The resizing happens in your browser using the standard image processing every modern browser ships, as documented in the MDN Web Docs guide to createImageBitmap. Nothing is sent to a server, so a slow connection cannot slow your edit.",
+      "title": "How to use it in three steps",
+      "body": "Add the image, confirm 1280×720, download. Here is one real run from start to finish.",
       "steps": [
         {
           "title": "Add your image",
@@ -28,7 +28,89 @@
           "title": "Download and publish",
           "body": "Save the finished thumbnail to your device and upload it in YouTube Studio. At 1280 pixels wide it clears YouTube's minimum width of 640 pixels for video thumbnails with room to spare, and the file stays far under any limit a computer or phone imposes."
         }
+      ],
+      "compare": {
+        "caption": "The same photo before and after: a 4000×3000 phone photo (4:3) goes in, a 1280×720 thumbnail ready for YouTube Studio comes out.",
+        "before": {
+          "src": "/images/example/before-4000x3000.jpg",
+          "width": 4000,
+          "height": 3000,
+          "label": "Before: 4000×3000 px (4:3), 758 KB JPEG"
+        },
+        "after": {
+          "src": "/images/example/after-1280x720.jpg",
+          "width": 1280,
+          "height": 720,
+          "label": "After: 1280×720 px (16:9), 116 KB JPEG"
+        }
+      }
+    },
+    {
+      "id": "before-after-example",
+      "title": "A real before and after",
+      "body": "One photo, one run through the free YouTube thumbnail resizer. A 4000 × 3000 phone photo in 4:3 is too tall for the player, so the crop fit takes a 16:9 slice through the middle of it and resizes that to the YouTube thumbnail size. The pair above shows the two files side by side; these are the numbers behind them.",
+      "table": {
+        "caption": "The same photo before and after one run",
+        "columns": [
+          "",
+          "Before",
+          "After"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Pixels",
+              "4000 × 3000 px",
+              "1280 × 720 px"
+            ]
+          },
+          {
+            "cells": [
+              "Aspect ratio",
+              "4:3, so the player adds side bars",
+              "16:9, fills the player"
+            ]
+          },
+          {
+            "cells": [
+              "File size",
+              "758 KB JPEG",
+              "116 KB JPEG"
+            ]
+          },
+          {
+            "cells": [
+              "Setting used",
+              "—",
+              "Crop fit, 1280×720 preset, JPG"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "fit-options",
+      "title": "Crop, pad, or keep it all",
+      "body": "This free YouTube thumbnail resizer is also a YouTube thumbnail crop tool: pictures rarely arrive at exactly 16:9, so the fit you choose decides what the viewer sees.",
+      "items": [
+        {
+          "title": "Crop to fill",
+          "body": "The picture covers the whole 1280×720 frame, centred so faces and subjects stay in view. Edges are trimmed away."
+        },
+        {
+          "title": "Pad to keep everything",
+          "body": "The full picture survives; the tool fills the leftover space with solid bars instead of cutting content off."
+        },
+        {
+          "title": "Never stretched",
+          "body": "A wide photo squeezed into a tall frame distorts faces. The tool scales proportionally, so nothing looks squashed."
+        }
       ]
+    },
+    {
+      "id": "why-1280x720",
+      "title": "Why 1280×720 is the safe default",
+      "body": "YouTube's own recommendation is as large as possible, up to 3840×2160 — but a bigger canvas means a bigger file, and upload limits differ between phones and computers. 1280×720 sits in the sweet spot: sharp on every screen YouTube plays on, comfortably above the minimum width of 640 pixels, and small enough that the file size limit never gets in your way. If your source image is larger than 1280×720, resizing down keeps the detail; starting from a smaller image is the only case where quality genuinely suffers, so keep the largest version of your artwork handy."
     },
     {
       "id": "official-thumbnail-specs",
@@ -137,38 +219,14 @@
       }
     },
     {
-      "id": "fit-options",
-      "title": "Crop, pad, or keep it all",
-      "body": "Pictures rarely arrive at exactly 16:9, so the fit you choose decides what the viewer sees.",
-      "items": [
-        {
-          "title": "Crop to fill",
-          "body": "The picture covers the whole 1280×720 frame, centred so faces and subjects stay in view. Edges are trimmed away."
-        },
-        {
-          "title": "Pad to keep everything",
-          "body": "The full picture survives; the tool fills the leftover space with solid bars instead of cutting content off."
-        },
-        {
-          "title": "Never stretched",
-          "body": "A wide photo squeezed into a tall frame distorts faces. The tool scales proportionally, so nothing looks squashed."
-        }
-      ]
-    },
-    {
-      "id": "why-1280x720",
-      "title": "Why 1280×720 is the safe default",
-      "body": "YouTube's own recommendation is as large as possible, up to 3840×2160 — but a bigger canvas means a bigger file, and upload limits differ between phones and computers. 1280×720 sits in the sweet spot: sharp on every screen YouTube plays on, comfortably above the minimum width of 640 pixels, and small enough that the file size limit never gets in your way. If your source image is larger than 1280×720, resizing down keeps the detail; starting from a smaller image is the only case where quality genuinely suffers, so keep the largest version of your artwork handy."
+      "id": "faq",
+      "title": "Questions about resizing thumbnails",
+      "body": "Questions creators ask before they trust a resize with their upload."
     },
     {
       "id": "start-now",
       "title": "Resize a thumbnail now",
       "body": "Your picture is ready when you are."
-    },
-    {
-      "id": "faq",
-      "title": "Frequently asked questions",
-      "body": "Questions creators ask before they trust a resize with their upload."
     }
   ],
   "faq": [
