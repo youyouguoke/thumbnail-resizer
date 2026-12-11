@@ -190,7 +190,7 @@ export default function HomePage({ route, content }: { route: unknown; content: 
               <p>{mdLinks(startNow.body ?? "")}</p>
               <p>
                 <Link className="primary closing-cta" href="#tool">
-                  Resize my thumbnail
+                  Add an image to resize it
                 </Link>
               </p>
             </section>

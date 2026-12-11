@@ -105,7 +105,12 @@ header.site .ss-header-menu > summary {
 
 footer.site { border-top: 1px solid var(--line); background: color-mix(in srgb, var(--surface) 55%, var(--background)); }
 .ss-bar { display: flex; align-items: center; justify-content: space-between; gap: 24px; }
-nav.main { display: flex; align-items: center; gap: 20px; }
+nav.main { display: flex; align-items: center; gap: 20px; flex-wrap: wrap; }
+/* Phones: three links do not fit beside the wordmark, so the nav takes its own line. */
+@media (max-width: 767px) {
+  .ss-bar { flex-wrap: wrap; gap: 0 16px; }
+  header.site nav.main { flex-basis: 100%; margin-bottom: 8px; }
+}
 footer.site .ss-footer-cols {
   display: flex; flex-wrap: wrap; gap: clamp(32px, 6vw, 72px);
   padding: clamp(28px, 5vw, 48px) 0 24px;
