@@ -166,6 +166,17 @@
       "navLabel": "Thumbnail Size",
       "lastModified": "2026-12-10",
       "canonical": "/youtube-thumbnail-size/"
+    },
+    {
+      "path": "/resize-image-for-youtube-thumbnail/",
+      "contentKey": "resize-image-for-youtube-thumbnail",
+      "role": "guide",
+      "title": "How to Resize an Image for a YouTube Thumbnail (1280×720)",
+      "description": "Step-by-step guide to cropping and resizing any image to a 1280×720 YouTube thumbnail online, free, with safe margins for text and faces and fixes for common mistakes.",
+      "index": true,
+      "navLabel": "Resize for Thumbnail",
+      "lastModified": "2026-12-11",
+      "canonical": "/resize-image-for-youtube-thumbnail/"
     }
   ],
   "nav": [
@@ -176,6 +187,10 @@
     {
       "label": "Thumbnail Size",
       "href": "/youtube-thumbnail-size/"
+    },
+    {
+      "label": "Resize for Thumbnail",
+      "href": "/resize-image-for-youtube-thumbnail/"
     }
   ],
   "navGroups": [],
@@ -793,6 +808,10 @@
         {
           "label": "Thumbnail size guide",
           "href": "/youtube-thumbnail-size/"
+        },
+        {
+          "label": "Resize for Thumbnail",
+          "href": "/resize-image-for-youtube-thumbnail/"
         }
       ]
     },

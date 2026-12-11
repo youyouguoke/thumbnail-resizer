@@ -67,6 +67,8 @@ export default function ThumbnailSizePage({ content }: { content: PageContent })
           ) : null}
           <p className="related">
             Related: <Link className="btn-secondary" href="/">Resize a thumbnail</Link> ·{" "}
+            <Link className="btn-secondary" href="/resize-image-for-youtube-thumbnail/">How to resize an image</Link>
+            {" "}·{" "}
             <Link className="btn-secondary" href="/contact/">Contact us</Link>
           </p>
         </div>
