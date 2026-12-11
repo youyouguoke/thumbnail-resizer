@@ -35,8 +35,10 @@ function GuideSection({ section }: { section: PageSection }) {
             {section.items.map((item, index) => (
               <li key={item.title}>
                 <span className="n" aria-hidden="true">{index + 1}</span>
-                <h3>{item.title.replace(/^\d+\.\s*/, "")}</h3>
-                <p>{mdLinks(item.body)}</p>
+                <div>
+                  <h3>{item.title.replace(/^\d+\.\s*/, "")}</h3>
+                  <p>{mdLinks(item.body)}</p>
+                </div>
               </li>
             ))}
           </ol>

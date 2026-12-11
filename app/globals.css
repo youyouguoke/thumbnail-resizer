@@ -296,6 +296,7 @@ form .field label { color: var(--text-dim); font-size: 14px; font-weight: 600; }
 .page-head { padding-top: clamp(32px, 6vw, 64px); }
 .page-head h1 { margin: 0; }
 .page-head .lede { margin: var(--space-group) 0 0; font-size: 18px; line-height: 1.6; }
+.page-head .checked { margin: 10px 0 0; color: var(--text-dim); font-size: 13px; }
 .page-ctas { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; margin: var(--space-group) 0 0; }
 .doc-section { margin-top: var(--space-section); scroll-margin-top: 88px; }
 .doc-section h2 { margin: 0 0 var(--space-group); }
