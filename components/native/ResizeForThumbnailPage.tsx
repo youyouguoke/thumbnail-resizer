@@ -88,7 +88,8 @@ export default function ResizeForThumbnailPage({ content }: { content: PageConte
           ) : null}
           <p className="related">
             Related: <Link className="btn-secondary" href="/youtube-thumbnail-size/">YouTube thumbnail size guide</Link> ·{" "}
-            <Link className="btn-secondary" href="/">Resize a thumbnail</Link>
+            <Link className="btn-secondary" href="/">Resize a thumbnail</Link> ·{" "}
+            <Link className="btn-secondary" href="/about/">About this site</Link>
           </p>
           {closing ? <ClosingSection section={closing} label={content.ctas[0]?.label ?? "Resize your thumbnail"} /> : null}
         </div>

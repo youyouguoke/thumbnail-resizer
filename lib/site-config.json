@@ -177,6 +177,17 @@
       "navLabel": "Resize for Thumbnail",
       "lastModified": "2026-12-11",
       "canonical": "/resize-image-for-youtube-thumbnail/"
+    },
+    {
+      "path": "/about/",
+      "contentKey": "about",
+      "role": "about",
+      "title": "About Thumbnail Resizer: Free, No Upload, No Sign-Up",
+      "description": "What Thumbnail Resizer is, why your images never leave your device, how it stays free with no account, and how to make a 1280×720 thumbnail in three steps.",
+      "index": true,
+      "navLabel": "About",
+      "lastModified": "2026-12-11",
+      "canonical": "/about/"
     }
   ],
   "nav": [
@@ -191,6 +202,10 @@
     {
       "label": "Resize for Thumbnail",
       "href": "/resize-image-for-youtube-thumbnail/"
+    },
+    {
+      "label": "About",
+      "href": "/about/"
     }
   ],
   "navGroups": [],
@@ -821,6 +836,10 @@
         {
           "label": "Contact",
           "href": "/contact/"
+        },
+        {
+          "label": "About",
+          "href": "/about/"
         }
       ]
     },

@@ -1,0 +1,95 @@
+{
+  "title": "About Thumbnail Resizer: Free, No Upload, No Sign-Up",
+  "description": "What Thumbnail Resizer is, why your images never leave your device, how it stays free with no account, and how to make a 1280×720 thumbnail in three steps.",
+  "h1": "About Thumbnail Resizer: What This Site Is and Why You Can Trust It With Your Images",
+  "heroText": "Thumbnail Resizer is a single-purpose browser tool: one screen that turns any image into a 1280×720 (16:9) YouTube thumbnail, free and with no account. That narrowness is the point — no templates, no editing suite, just the one job done in seconds.",
+  "ctas": [
+    {
+      "label": "Resize a thumbnail now",
+      "href": "/",
+      "primary": true
+    },
+    {
+      "label": "Contact the owner",
+      "href": "/contact/"
+    }
+  ],
+  "sections": [
+    {
+      "id": "what-this-site-is",
+      "title": "What this site is",
+      "body": "One tool, one job. You arrive with a finished image that is the wrong size for a YouTube thumbnail, and you leave with a file the uploader accepts. The size the tool produces is the one the platform recommends — the full figures are on the [youtube thumbnail size](/youtube-thumbnail-size/) page. There is no dashboard, no library, nothing to learn."
+    },
+    {
+      "id": "where-your-images-go",
+      "title": "Where your images go: nowhere",
+      "body": "Every step — loading, fitting, and saving — runs inside your own browser. The picture never leaves your device. It is never uploaded, never collected, never stored, because there is no server on the other end to receive it. You do not have to take a policy page's word for this: open your browser's developer tools, watch the network panel while you resize, and you will see no upload request. The full statement is on the [privacy page](/privacy/)."
+    },
+    {
+      "id": "why-it-is-free",
+      "title": "Why it is free",
+      "body": "Because it costs almost nothing to run. The resizing work happens on your device, not on ours, so each use adds no processing cost to the site. What remains is a small fixed hosting bill. The site is a zero-revenue experiment for now; whether it ever carries a monetisation element — non-intrusive inline ads, for example — is a decision deliberately deferred. There is no upgrade, no paid tier, and nothing on this page to buy."
+    },
+    {
+      "id": "who-runs-it",
+      "title": "Who runs it",
+      "body": "One independent owner, running this as a small, auditable experiment: a single tool, free and verifiable, whose claims you can check on the spot. There is no brand story and no company behind it — if you want to reach the person who built and maintains the site, the [contact page](/contact/) is the real, working way to do it."
+    },
+    {
+      "id": "safety-answers",
+      "title": "The promises, and how to check each one",
+      "body": "Every claim this site makes is something you can verify yourself, in the same session, without trusting a word of copy.",
+      "items": [
+        {
+          "title": "No sign-up",
+          "body": "There is no registration form anywhere on the site. The tool works the moment the page loads."
+        },
+        {
+          "title": "No watermark",
+          "body": "Download a result and open it — the file is exactly your image at the new size, nothing stamped on it."
+        },
+        {
+          "title": "No upload",
+          "body": "Resize with the network panel open: no request carrying your image ever leaves the browser."
+        },
+        {
+          "title": "Unlimited use",
+          "body": "Resize as many images as you like. There is no counter, no quota screen, and nothing to unlock."
+        }
+      ]
+    },
+    {
+      "id": "three-steps",
+      "title": "Three steps to a 1280×720 thumbnail",
+      "body": "The whole process fits on one screen. For a closer walkthrough with the mistakes to avoid, see [how to resize an image for a YouTube thumbnail](/resize-image-for-youtube-thumbnail/).",
+      "items": [
+        {
+          "title": "1. Load an image",
+          "body": "Drop your file onto the tool or pick it from your device. It stays in the browser."
+        },
+        {
+          "title": "2. Pick crop, pad or stretch",
+          "body": "The 1280×720 size is set for you. Choose how the image fills the frame and watch the live preview — the tool warns you if the crop would cut your subject."
+        },
+        {
+          "title": "3. Download",
+          "body": "Save the result as JPG, PNG or WebP and upload it to YouTube as-is."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "What is a thumbnail resizer?",
+      "answer": "A tool that changes an image to the exact dimensions YouTube expects for a thumbnail — 1280×720 pixels at 16:9 — so the file uploads without being rejected or distorted. This site does only that, in your browser."
+    },
+    {
+      "question": "Is Thumbnail Resizer safe?",
+      "answer": "Yes, and provably so: your image is processed entirely on your device and never uploaded, collected or stored. You can confirm it yourself — the browser's network panel shows no upload request while you work."
+    },
+    {
+      "question": "Is it really free?",
+      "answer": "Really. No account, no paid tier, no watermark, no usage cap. Processing happens on your device, so the tool costs nothing per use to run, and the site is a zero-revenue experiment."
+    }
+  ]
+}

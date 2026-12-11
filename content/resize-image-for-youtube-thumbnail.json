@@ -259,7 +259,7 @@
     {
       "id": "resize-another-image",
       "title": "Resize another image",
-      "body": "To do a second thumbnail, there is nothing to reset: load the next picture in the [youtube thumbnail crop tool](/) and the 1280×720 preset is still selected. If you were asking how to resize an image for a YouTube thumbnail on several videos at once, that is the whole loop: add, confirm, download, upload to YouTube Studio, repeat. The figures the preset is built on are on the [YouTube thumbnail size](/youtube-thumbnail-size/) page."
+      "body": "To do a second thumbnail, there is nothing to reset: load the next picture in the [youtube thumbnail crop tool](/) and the 1280×720 preset is still selected. If you were asking how to resize an image for a YouTube thumbnail on several videos at once, that is the whole loop: add, confirm, download, upload to YouTube Studio, repeat. The figures the preset is built on are on the [YouTube thumbnail size](/youtube-thumbnail-size/) page, and [what this site is and how it handles your images](/about/) is answered on the About page."
     },
     {
       "id": "ready-to-upload",
