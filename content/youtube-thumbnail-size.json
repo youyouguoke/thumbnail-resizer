@@ -41,7 +41,7 @@
     {
       "id": "size-in-practice",
       "title": "What the numbers mean for a real image",
-      "body": "The specs only bite when your source image doesn't match them. Two cases cover most failed uploads. A vertical image — a phone video frame, a story screenshot — is the wrong shape entirely: at 16:9 the sides have to go, and a crop that keeps the center can take your subject with it. A tiny image clears the bar less obviously: under the minimum width it may be rejected, and just above it, stretching to full size shows every soft edge. The 16:9 ratio is the shape YouTube wants; 1280×720 is that shape at the exact pixel size the uploader is happiest with. Match the shape first, then the pixels."
+      "body": "The specs only bite when your source image doesn't match them. Two cases cover most failed uploads. A vertical image — a phone video frame, a story screenshot — is the wrong shape entirely: at 16:9 the sides have to go, and a crop that keeps the center can take your subject with it. A tiny image clears the bar less obviously: under the minimum width it may be rejected, and just above it, stretching to full size shows every soft edge. The 16:9 ratio is the shape YouTube wants; 1280×720 is that shape at the exact pixel size the uploader is happiest with. Match the shape first, then the pixels. When your image is ready, [resize image for a youtube thumbnail](/resize-image-for-youtube-thumbnail/) with the step-by-step guide, which also covers phone screenshots and 4K frames."
     },
     {
       "id": "three-steps",
@@ -234,5 +234,6 @@
       "question": "Is 1280 × 720 a 16:9 thumbnail size?",
       "answer": "Yes. 1280 divided by 720 is 1.78, which is 16:9. Any 16:9 thumbnail size keeps that ratio: 640 × 360, 1920 × 1080 and 3840 × 2160 are all the same shape."
     }
-  ]
+  ],
+  "lastModified": "2026-12-12"
 }
