@@ -157,12 +157,18 @@ async function handleContact(request, env) {
   }
   const path = typeof body?.path === "string" && body.path.length <= 200 ? body.path : "/";
   const row = { id: contactId(), path, payload: JSON.stringify(payload), created_at: new Date().toISOString() };
-  try {
-    await env.DB.prepare("INSERT INTO shipsite_contact_messages (id, path, payload, created_at) VALUES (?1, ?2, ?3, ?4)")
-      .bind(row.id, row.path, row.payload, row.created_at).run();
-  } catch (error) {
-    console.warn(`contact-store-failed: ${error?.message ?? error}`);
-    return json({ error: "storage_failed" }, 503);
+  // A D1 insert can fail once with a transient error; try again before
+  // answering 503, so a sent message is never dropped on the first slip.
+  const stmt = env.DB.prepare("INSERT INTO shipsite_contact_messages (id, path, payload, created_at) VALUES (?1, ?2, ?3, ?4)");
+  for (let attempt = 0; ; attempt++) {
+    try {
+      await stmt.bind(row.id, row.path, row.payload, row.created_at).run();
+      break;
+    } catch (error) {
+      console.warn(`contact-store-failed (${attempt + 1}): ${error?.message ?? error}`);
+      if (attempt >= 1) return json({ error: "storage_failed" }, 503);
+      await new Promise((r) => setTimeout(r, 400));
+    }
   }
   return json({ ok: true, id: row.id }, 201);
 }

@@ -13,12 +13,21 @@ export default function ContactForm({ strings: t }: { strings: UiStrings }) {
     e.preventDefault();
     if (sending) return;
     setSending(true);
-    try {
-      const res = await fetch("/api/_site/contact", {
+    // One retry: a dropped request must not read as "sent" or as "failed" for good.
+    const send = () =>
+      fetch("/api/_site/contact", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ email, message }),
+        body: JSON.stringify({ email, message, path: window.location.pathname }),
+        keepalive: true,
       });
+    try {
+      let res = await send();
+      if (res.status >= 500 && res.status !== 503) res = await send();
+      else if (res.status === 503) {
+        await new Promise((r) => setTimeout(r, 800));
+        res = await send();
+      }
       setStatus(res.ok ? t.contactOk : t.contactFail);
       if (res.ok) {
         setEmail("");

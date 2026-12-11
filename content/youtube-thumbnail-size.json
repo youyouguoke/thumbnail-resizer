@@ -2,7 +2,7 @@
   "title": "YouTube Thumbnail Size: Specs That Pass Upload",
   "description": "Exact YouTube thumbnail size specs: 1280×720 preset, 16:9, minimum width 640, desktop upload limit, JPG/PNG. See real before/after resizes, then fix yours in three steps.",
   "h1": "YouTube Thumbnail Size: The Specs, and How to Hit Them",
-  "heroText": "The working size for a YouTube thumbnail is 1280×720 pixels at a 16:9 ratio. YouTube's official help page recommends uploading at 3840×2160 (4K) for the sharpest result, images narrower than 640 pixels can be rejected at upload, and JPG, PNG and WebP files are accepted. The file-size limit on desktop upload is per device — ignore the fixed '2 MB hard limit' figure often quoted around the web; it isn't in YouTube's current guidance. Have your image ready? The resizer on the homepage gets it to spec in three steps, with no numbers to type.",
+  "heroText": "The working size for a YouTube thumbnail is 1280×720 pixels at a 16:9 ratio. The table below holds every figure the uploader checks, with what each means for your file. Have your image ready? The resizer on the homepage gets it to spec in three steps, with no numbers to type.",
   "ctas": [
     {
       "label": "Resize your thumbnail now",

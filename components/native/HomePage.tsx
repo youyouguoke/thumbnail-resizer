@@ -21,20 +21,8 @@ export function mdLinks(text: string): React.ReactNode[] {
 }
 
 function SectionBlock({ section }: { section: PageSection }) {
-  if (section.id === "start-now") {
-    return (
-      <section className="closing" id={section.id}>
-        <h2>{section.title}</h2>
-        <p>{mdLinks(section.body)}</p>
-        <p>
-          <Link className="primary closing-cta" href="/#tool">
-            Resize my thumbnail
-          </Link>
-        </p>
-      </section>
-    );
-  }
-  if (section.id === "faq") return null; // rendered from content.faq below
+  // The FAQ and the closing section are rendered after the other sections, below.
+  if (section.id === "faq" || section.id === "start-now") return null;
   return (
     <section className="doc-section" id={section.id}>
       <h2>{section.title}</h2>
@@ -113,6 +101,7 @@ function SectionBlock({ section }: { section: PageSection }) {
 export default function HomePage({ route, content }: { route: unknown; content: PageContent }) {
   const t = uiStringsFor(siteConfig.language);
   const faqSection = content.sections.find((s) => s.id === "faq");
+  const startNow = content.sections.find((s) => s.id === "start-now");
   return (
     <>
       <SiteHeader config={siteConfig} currentPath="/" />
@@ -165,6 +154,18 @@ export default function HomePage({ route, content }: { route: unknown; content: 
                   </details>
                 ))}
               </div>
+            </section>
+          ) : null}
+
+          {startNow ? (
+            <section className="closing" id={startNow.id}>
+              <h2>{startNow.title}</h2>
+              <p>{mdLinks(startNow.body ?? "")}</p>
+              <p>
+                <Link className="primary closing-cta" href="#tool">
+                  Resize my thumbnail
+                </Link>
+              </p>
             </section>
           ) : null}
         </div>

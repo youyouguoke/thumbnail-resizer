@@ -20,5 +20,6 @@ _(none yet)_
 _(none yet)_
 
 ## Lessons
+- 2026-12-11 · Clarity event calls live in lib/shipsite-events.ts, which only ships when components/SiteEvents.tsx is mounted in app/layout.tsx; unmounted, the live scripts carry no clarity("event", …). — why: The live site loaded Clarity but its scripts never called an event, because the component was never in the tree; mounting it fixed it. (from run_f07968cc-247)
 - 2026-12-10 · Accent-filled buttons must use var(--on-accent) for their ink: --accent-ink does not exist as a token, and referencing it makes buttons inherit dim ink #a7b5ac over #ff5346 (1.49:1), failing text-invisible on every route — why: Turn-3 build check failed / and /youtube-thumbnail-size/ text-invisible keys; fixing the three shared rules in app/globals.css to var(--on-accent) measured 5.73:1. (from run_6429738c-e99)
 - 2026-12-10 · 本工作区无图片生成 key：asset_plan 图槽须用 ai-generated-original + 内联 generated_svg 落地 PNG，open-collection/图库槽会被资产 gate 拒收。 — why: Thumbnail Resizer 设计阶段：image_generation=unavailable，只有浏览器栅格化 SVG 可用；纯图库方案无法通过验收。 (from run_59de94ba-8b8-design)
