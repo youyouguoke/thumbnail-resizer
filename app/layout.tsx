@@ -5,6 +5,7 @@
 // the site's recipe sheet.
 import "./globals.css";
 import { AnalyticsTags } from "@/components/site/AnalyticsTags";
+import { SiteEvents } from "@/components/SiteEvents";
 
 export const metadata = {
   title: "Shipsite Generated Site",
@@ -16,6 +17,9 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
     <>
       {children}
       <AnalyticsTags />
+      {/* The measurement's watcher: page views, tool steps and exports through
+          lib/shipsite-events.ts (Clarity events included), on every page. */}
+      <SiteEvents />
     </>
   );
 }
