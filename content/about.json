@@ -1,6 +1,6 @@
 {
   "title": "About Thumbnail Resizer: Free, No Upload, No Sign-Up",
-  "description": "What Thumbnail Resizer is, why your images never leave your device, how it stays free with no account, and how to make a 1280×720 thumbnail in three steps.",
+  "description": "What Thumbnail Resizer is, who runs it, why it is free, and why your images never leave your device: no account, no upload.",
   "h1": "About Thumbnail Resizer: What This Site Is and Why You Can Trust It With Your Images",
   "heroText": "Thumbnail Resizer is a single-purpose browser tool: one screen that turns any image into a 1280×720 (16:9) YouTube thumbnail, free and with no account. That narrowness is the point — no templates, no editing suite, just the one job done in seconds.",
   "ctas": [
@@ -55,25 +55,6 @@
         {
           "title": "No usage counter",
           "body": "Resize image after image in the same session. Nothing counts your runs, no quota screen interrupts you, and nothing is locked to unlock."
-        }
-      ]
-    },
-    {
-      "id": "three-steps",
-      "title": "Three steps to a 1280×720 thumbnail",
-      "body": "The whole process fits on one screen. For a closer walkthrough with the mistakes to avoid, see [how to resize an image for a YouTube thumbnail](/resize-image-for-youtube-thumbnail/).",
-      "items": [
-        {
-          "title": "1. Load an image",
-          "body": "Drop your file onto the tool or pick it from your device. It stays in the browser."
-        },
-        {
-          "title": "2. Pick crop, pad or stretch",
-          "body": "The 1280×720 size is set for you. Choose how the image fills the frame and watch the live preview — the tool warns you if the crop would cut your subject."
-        },
-        {
-          "title": "3. Download",
-          "body": "Save the result as JPG, PNG or WebP and upload it to YouTube as-is."
         }
       ]
     }

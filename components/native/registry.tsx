@@ -12,6 +12,7 @@ import TermsPage from "./TermsPage";
 import ThumbnailSizePage from "./ThumbnailSizePage";
 import ResizeForThumbnailPage from "./ResizeForThumbnailPage";
 import AboutPage from "./AboutPage";
+import GameAwardsPage from "./GameAwardsPage";
 
 // AUTO-COMPOSED by the per-route native authoring pass — entries are
 // merged per route from each accepted patch; hand edits are overwritten.
@@ -31,6 +32,7 @@ export const nativeRoutes: Record<string, ComponentType<NativeRouteProps>> = {
   "/terms/": TermsPage,
   "/youtube-thumbnail-size/": ThumbnailSizePage,
   "/resize-image-for-youtube-thumbnail/": ResizeForThumbnailPage,
+  "/gta-vi-game-awards/": GameAwardsPage,
   "/about/": AboutPage,
 };
 
