@@ -7,8 +7,9 @@ import { FitDiagram, SpecTable } from "./GuideBits";
 import { ClosingSection } from "./ResizeForThumbnailPage";
 
 function GuideSection({ section }: { section: PageSection }) {
-  // The closing section is rendered last, after the FAQ (see the page below).
-  if (section.id === "ready-to-upload") return null;
+  // The closing section is rendered last, after the FAQ (see the page below),
+    // and it holds the page's only link to the home tool.
+    if (section.id === "ready-to-upload") return null;
   return (
     <section className="doc-section" id={section.id}>
       <h2>{section.title}</h2>
@@ -17,18 +18,6 @@ function GuideSection({ section }: { section: PageSection }) {
       {section.items ? (
         section.id === "the-specs" ? (
           <SpecTable section={section} />
-        ) : section.id === "three-steps" ? (
-          <ol className="steps">
-            {section.items.map((item, index) => (
-              <li key={item.title}>
-                <span className="n" aria-hidden="true">{index + 1}</span>
-                <div>
-                  <h3>{item.title.replace(/^\d+\.\s*/, "")}</h3>
-                  <p>{mdLinks(item.body)}</p>
-                </div>
-              </li>
-            ))}
-          </ol>
         ) : (
           <div className="cards">
             {section.items.map((item) => (
@@ -73,8 +62,7 @@ export default function ThumbnailSizePage({ content }: { content: PageContent })
             </section>
           ) : null}
           <p className="related">
-            Related: <Link className="btn-secondary" href="/">Resize a thumbnail</Link> ·{" "}
-            <Link className="btn-secondary" href="/resize-image-for-youtube-thumbnail/">How to resize an image</Link>
+            Related: <Link className="btn-secondary" href="/resize-image-for-youtube-thumbnail/">How to resize an image</Link>
             {" "}·{" "}
             <Link className="btn-secondary" href="/about/">About this site</Link>
             {" "}·{" "}
