@@ -164,7 +164,7 @@
       "description": "Exact YouTube thumbnail size specs: 1280×720 preset, 16:9, minimum width 640, desktop upload limit, JPG/PNG. See real before/after resizes, then fix yours in three steps.",
       "index": true,
       "navLabel": "Thumbnail Size",
-      "lastModified": "2026-12-10",
+      "lastModified": "2026-12-13",
       "canonical": "/youtube-thumbnail-size/"
     },
     {
@@ -179,14 +179,25 @@
       "canonical": "/resize-image-for-youtube-thumbnail/"
     },
     {
+      "path": "/gta-vi-game-awards/",
+      "contentKey": "gta-vi-game-awards",
+      "role": "guide",
+      "title": "GTA 6 Game Awards: Every GTA VI Nomination and Win",
+      "description": "GTA 6 at The Game Awards: all 9 Grand Theft Auto VI nominations and its 8 wins in 2026, including Game of the Year, in one tracked table.",
+      "index": true,
+      "navLabel": "GTA 6 Game Awards",
+      "lastModified": "2026-12-13",
+      "canonical": "/gta-vi-game-awards/"
+    },
+    {
       "path": "/about/",
       "contentKey": "about",
       "role": "about",
       "title": "About Thumbnail Resizer: Free, No Upload, No Sign-Up",
-      "description": "What Thumbnail Resizer is, why your images never leave your device, how it stays free with no account, and how to make a 1280×720 thumbnail in three steps.",
+      "description": "What Thumbnail Resizer is, who runs it, why it is free, and why your images never leave your device: no account, no upload.",
       "index": true,
       "navLabel": "About",
-      "lastModified": "2026-12-11",
+      "lastModified": "2026-12-13",
       "canonical": "/about/"
     }
   ],
@@ -827,6 +838,10 @@
         {
           "label": "Resize for Thumbnail",
           "href": "/resize-image-for-youtube-thumbnail/"
+        },
+        {
+          "label": "GTA 6 Game Awards",
+          "href": "/gta-vi-game-awards/"
         }
       ]
     },

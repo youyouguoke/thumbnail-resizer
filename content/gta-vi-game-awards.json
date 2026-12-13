@@ -1,0 +1,141 @@
+{
+  "title": "GTA 6 Game Awards: Every GTA VI Nomination and Win",
+  "description": "GTA 6 at The Game Awards: all 9 Grand Theft Auto VI nominations and its 8 wins in 2026, including Game of the Year, in one tracked table.",
+  "h1": "GTA 6 at the Game Awards: Every Nomination and Win",
+  "heroText": "Grand Theft Auto VI went into The Game Awards 2026 with nine nominations, more than any other game, and left with eight wins, Game of the Year among them. This page tracks every GTA 6 nomination and result in one table, and is updated when a new show names the game.",
+  "ctas": [
+    {
+      "label": "Resize your thumbnail now",
+      "href": "/",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "gta-6-game-awards-2026",
+      "title": "GTA 6 at The Game Awards 2026: the full record",
+      "body": "The 2026 show was held on December 10, 2026. Every category that listed Grand Theft Auto VI is below, with the result. The game lost only one of its nine nominations.",
+      "table": {
+        "caption": "Grand Theft Auto VI nominations and results, The Game Awards 2026",
+        "columns": [
+          "Award",
+          "Nominee",
+          "Result"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Game of the Year",
+              "Grand Theft Auto VI (Rockstar Games)",
+              "Won"
+            ]
+          },
+          {
+            "cells": [
+              "Best Game Direction",
+              "Grand Theft Auto VI",
+              "Won"
+            ]
+          },
+          {
+            "cells": [
+              "Best Narrative",
+              "Grand Theft Auto VI",
+              "Won"
+            ]
+          },
+          {
+            "cells": [
+              "Best Art Direction",
+              "Grand Theft Auto VI",
+              "Nominated (lost to The Legend of Zelda: Ocarina of Time)"
+            ]
+          },
+          {
+            "cells": [
+              "Best Score and Music",
+              "Grand Theft Auto VI",
+              "Won"
+            ]
+          },
+          {
+            "cells": [
+              "Best Audio Design",
+              "Grand Theft Auto VI",
+              "Won"
+            ]
+          },
+          {
+            "cells": [
+              "Best Performance",
+              "Manni L. Perez as Lucia Caminos",
+              "Won"
+            ]
+          },
+          {
+            "cells": [
+              "Best Action / Adventure Game",
+              "Grand Theft Auto VI",
+              "Won"
+            ]
+          },
+          {
+            "cells": [
+              "Players' Voice",
+              "Grand Theft Auto VI",
+              "Won"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "gta-6-awards-in-numbers",
+      "title": "The GTA 6 awards count, in numbers",
+      "body": "The same record as a tally, for anyone quoting it.",
+      "items": [
+        {
+          "title": "9 nominations",
+          "body": "The most of any game at the 2026 show, ahead of Resident Evil Requiem with seven."
+        },
+        {
+          "title": "8 wins",
+          "body": "The most awards won by one game at the show, including Game of the Year."
+        },
+        {
+          "title": "1 loss",
+          "body": "Best Art Direction went to The Legend of Zelda: Ocarina of Time; GTA VI was nominated."
+        },
+        {
+          "title": "9 for Rockstar Games",
+          "body": "Rockstar's nine nominations all came from GTA VI, third among publishers behind Capcom and Nintendo."
+        }
+      ]
+    },
+    {
+      "id": "gta-6-earlier-game-awards",
+      "title": "GTA 6 at earlier Game Awards shows",
+      "body": "The 2026 show is the first at which GTA 6 could compete in the judged categories, because an unreleased game cannot be nominated for them. The game's earlier appearances at the show were as a preview: the first trailer was released in the week of The Game Awards 2023, with its public debut planned for that show. Any future category the game is named in, such as a later Players' Voice or Best Ongoing Game listing, will be added to the table above."
+    },
+    {
+      "id": "make-a-gta-6-thumbnail",
+      "title": "Make a 1280 × 720 thumbnail for your GTA 6 awards video",
+      "body": "If you are covering the GTA 6 Game Awards results on YouTube, your thumbnail has to be 1280 × 720 pixels at 16:9. The [youtube thumbnail resizer](/) on this site opens with that preset already chosen: drop in your image, pick crop, pad or stretch, and download. Nothing is uploaded; the resize runs in your browser."
+    }
+  ],
+  "faq": [
+    {
+      "question": "Did GTA 6 win Game of the Year?",
+      "answer": "Yes. Grand Theft Auto VI won Game of the Year at The Game Awards 2026, along with seven other awards from nine nominations."
+    },
+    {
+      "question": "How many Game Awards did GTA 6 win in 2026?",
+      "answer": "Eight: Game of the Year, Best Game Direction, Best Narrative, Best Score and Music, Best Audio Design, Best Performance, Best Action / Adventure Game and Players' Voice."
+    },
+    {
+      "question": "Which Game Awards 2026 category did GTA 6 lose?",
+      "answer": "Best Art Direction. Grand Theft Auto VI was nominated; the award went to The Legend of Zelda: Ocarina of Time."
+    }
+  ],
+  "lastModified": "2026-12-13"
+}

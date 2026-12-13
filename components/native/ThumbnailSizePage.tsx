@@ -7,9 +7,9 @@ import { FitDiagram, SpecTable } from "./GuideBits";
 import { ClosingSection } from "./ResizeForThumbnailPage";
 
 function GuideSection({ section }: { section: PageSection }) {
-  // The closing section is rendered last, after the FAQ (see the page below),
-    // and it holds the page's only link to the home tool.
-    if (section.id === "ready-to-upload") return null;
+  // The closing section (the last one in content) is rendered after the FAQ
+  // (see the page below), and it holds the page's only link to the home tool.
+  if (section.id === "make-1280x720") return null;
   return (
     <section className="doc-section" id={section.id}>
       <h2>{section.title}</h2>
@@ -34,7 +34,7 @@ function GuideSection({ section }: { section: PageSection }) {
 }
 
 export default function ThumbnailSizePage({ content }: { content: PageContent }) {
-  const closing = content.sections.find((s) => s.id === "ready-to-upload");
+  const closing = content.sections.find((s) => s.id === "make-1280x720");
   const cta = content.ctas[0];
   return (
     <>
@@ -63,9 +63,9 @@ export default function ThumbnailSizePage({ content }: { content: PageContent })
           ) : null}
           <p className="related">
             Related: <Link className="btn-secondary" href="/resize-image-for-youtube-thumbnail/">How to resize an image</Link>
-            {" "}·{" "}
+            {" "}&middot;{" "}
             <Link className="btn-secondary" href="/about/">About this site</Link>
-            {" "}·{" "}
+            {" "}&middot;{" "}
             <Link className="btn-secondary" href="/contact/">Contact us</Link>
           </p>
           {closing && cta ? <ClosingSection section={closing} label={cta.label} href={cta.href} /> : null}
