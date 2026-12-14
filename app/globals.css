@@ -189,6 +189,23 @@ figure.sample figcaption { color: var(--text-dim); font-size: 14px; margin-top: 
   display: grid; place-items: center;
 }
 .preview img { width: 100%; height: 100%; object-fit: cover; display: block; }
+/* Interactive crop preview: the chosen picture is dragged and zoomed inside the frame. */
+.preview.stage { position: relative; display: block; touch-action: none; user-select: none; -webkit-user-select: none; cursor: grab; }
+.preview.stage:active { cursor: grabbing; }
+.preview img.placed { position: absolute; transform: translate(-50%, -50%); max-width: none; }
+.preview .dims.badge {
+  position: absolute; left: 8px; bottom: 8px; margin: 0; padding: 2px 8px; border-radius: 6px;
+  font-size: 15px; background: color-mix(in srgb, var(--surface) 82%, transparent); pointer-events: none;
+}
+fieldset.adjust { border: 0; margin: 0; padding: 0; display: flex; align-items: center; gap: 12px; min-width: 0; }
+fieldset.adjust > label, fieldset.adjust > output { font-size: 14px; font-weight: 600; color: var(--text-dim); white-space: nowrap; }
+fieldset.adjust > output { min-width: 4ch; text-align: right; color: var(--text); font-variant-numeric: tabular-nums; }
+fieldset.adjust > input[type="range"] {
+  flex: 1; min-width: 0; height: 44px; margin: 0; accent-color: var(--accent); cursor: pointer;
+}
+fieldset.adjust > input[type="range"]:focus-visible { outline: 2px solid var(--secondary); outline-offset: 2px; }
+fieldset.adjust:disabled { opacity: 0.55; }
+fieldset.adjust:disabled > input, fieldset.adjust:disabled > button { cursor: not-allowed; }
 .preview .placeholder { display: flex; flex-direction: column; align-items: center; gap: 8px; color: var(--text-dim); font-size: 15px; text-align: center; padding: 16px; }
 .preview .dims { font-family: var(--font-display); font-weight: 700; font-size: 22px; color: var(--text); letter-spacing: 0.02em; }
 
