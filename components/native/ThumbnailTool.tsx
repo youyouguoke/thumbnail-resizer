@@ -224,7 +224,7 @@ export default function ThumbnailTool({ strings: t }: { strings: UiStrings }) {
   }
 
   return (
-    <div
+    <section
       className="tool"
       data-state={state}
       data-capability="resize-thumbnail"
@@ -350,6 +350,6 @@ export default function ThumbnailTool({ strings: t }: { strings: UiStrings }) {
         {status}
       </p>
       <p className="hint">{t.hint}</p>
-    </div>
+    </section>
   );
 }

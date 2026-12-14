@@ -41,6 +41,8 @@ function AboutSection({ section }: { section: PageSection }) {
 
 export default function AboutPage({ content }: { content: PageContent }) {
   const [primary, secondary] = content.ctas;
+  // The page shows its last change; the route's recorded date backs a content file without one.
+  const lastModified = content.lastModified ?? siteConfig.routes.find((page) => page.path === "/about/")?.lastModified;
   return (
     <>
       <SiteHeader config={siteConfig} currentPath="/about/" />
@@ -49,6 +51,9 @@ export default function AboutPage({ content }: { content: PageContent }) {
           <div className="page-head">
             <h1>{content.h1}</h1>
             <p className="lede">{mdLinks(content.heroText)}</p>
+            {lastModified ? (
+              <p className="checked">Last updated <time dateTime={lastModified}>{lastModified}</time></p>
+            ) : null}
             <p>
               {primary ? (
                 <Link className="primary page-cta" href={primary.href}>
