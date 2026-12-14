@@ -24,6 +24,8 @@ const primary = {
   fitLabel: "Fit",
   fitCrop: "Crop",
   fitPad: "Pad",
+  zoomLabel: "Zoom",
+  resetLabel: "Reset view",
   formatLabel: "Format",
   formatJpg: "JPG",
   formatPng: "PNG",
