@@ -110,7 +110,20 @@
     {
       "id": "why-1280x720",
       "title": "Why 1280×720 is the safe default",
-      "body": "YouTube's own recommendation is as large as possible, up to 3840×2160 — but a bigger canvas means a bigger file, and upload limits differ between phones and computers. 1280×720 sits in the sweet spot: sharp on every screen YouTube plays on, comfortably above the minimum width of 640 pixels, and small enough that the file size limit never gets in your way. If your source image is larger than 1280×720, resizing down keeps the detail; starting from a smaller image is the only case where quality genuinely suffers, so keep the largest version of your artwork handy."
+      "items": [
+        {
+          "title": "YouTube's recommendation",
+          "body": "YouTube's own recommendation is as large as possible, up to 3840×2160 — but a bigger canvas means a bigger file, and upload limits differ between phones and computers."
+        },
+        {
+          "title": "The sweet spot",
+          "body": "1280×720 sits in the sweet spot: sharp on every screen YouTube plays on, comfortably above the minimum width of 640 pixels, and small enough that the file size limit never gets in your way."
+        },
+        {
+          "title": "Start large",
+          "body": "If your source image is larger than 1280×720, resizing down keeps the detail; starting from a smaller image is the only case where quality genuinely suffers, so keep the largest version of your artwork handy."
+        }
+      ]
     },
     {
       "id": "official-thumbnail-specs",

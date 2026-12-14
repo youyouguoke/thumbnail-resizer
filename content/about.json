@@ -21,6 +21,25 @@
       "body": "One tool, one job. You arrive with a finished image that is the wrong size for a YouTube thumbnail, and you leave with a file the uploader accepts. The size the tool produces is the one the platform recommends — the full figures are on the [youtube thumbnail size](/youtube-thumbnail-size/) page. There is no dashboard, no library, nothing to learn."
     },
     {
+      "id": "three-steps",
+      "title": "How it works, in three steps",
+      "body": "The tool is one screen, and everything on it serves these three steps:",
+      "items": [
+        {
+          "title": "1. Add your image",
+          "body": "Drop in a photo or graphic from your device, or paste one from your clipboard. JPG, PNG and WebP files all work, at any resolution — a phone screenshot and a 4K frame are both fine starting points."
+        },
+        {
+          "title": "2. Pick the fit",
+          "body": "1280×720 is already selected, so most people just confirm it. Crop trims the picture to fill the frame edge to edge; pad keeps the whole picture and fills the leftover space with clean bars. Either way the output is exactly 1280×720."
+        },
+        {
+          "title": "3. Download and publish",
+          "body": "Save the finished thumbnail to your device and upload it in YouTube Studio. At 1280 pixels wide it clears YouTube's minimum width of 640 pixels for video thumbnails with room to spare, and the file stays far under any limit a computer or phone imposes."
+        }
+      ]
+    },
+    {
       "id": "where-your-images-go",
       "title": "Where your images go: nowhere",
       "body": "Every step — loading, fitting, and saving — runs inside your own browser. The picture never leaves your device. It is never uploaded, never collected, never stored, because there is no server on the other end to receive it. You do not have to take a policy page's word for this: open your browser's developer tools, watch the network panel while you resize, and you will see no upload request. The full statement is on the [privacy page](/privacy/)."

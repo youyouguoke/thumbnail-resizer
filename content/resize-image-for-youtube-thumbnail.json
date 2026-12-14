@@ -292,5 +292,6 @@
       "question": "Should I upload the 1280×720 file or a larger one?",
       "answer": "1280×720 passes upload and looks sharp on every surface. If your source is a 4K frame you may upload the larger file, as YouTube's help page recommends where possible; enlarging a smaller image to get there adds nothing."
     }
-  ]
+  ],
+  "lastModified": "2026-12-11"
 }
