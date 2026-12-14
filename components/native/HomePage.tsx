@@ -25,7 +25,13 @@ function FitFigure({ title }: { title: string }) {
   const kind = /crop/i.test(title) ? 0 : /pad|fill|blur/i.test(title) ? 1 : 2;
   const frame = kind === 0 ? "M15 8.4h210v118.2H15z" : kind === 1 ? "M0 0h240v135H0z" : undefined;
   return (
-    <svg className="fit-fig" viewBox="0 0 240 135" preserveAspectRatio="xMidYMid meet" aria-hidden="true">
+    <svg
+      className="fit-fig"
+      viewBox="0 0 240 135"
+      preserveAspectRatio="xMidYMid meet"
+      role="img"
+      aria-label={`${title}: how the picture is fitted into the 16:9 thumbnail frame`}
+    >
       {kind === 0 ? (
         <>
           <rect className="dg-lost" x="15" y="0" width="210" height="135" />
@@ -58,6 +64,22 @@ function FitFigure({ title }: { title: string }) {
 }
 
 
+/** YouTube's thumbnail sizes drawn to one scale: the 3840 × 2160 maximum, the 1280 × 720 default and the 640-wide minimum. */
+function SizeScaleFigure() {
+  return (
+    <figure className="size-scale">
+      <svg viewBox="0 0 440 236" role="img" aria-label="Three thumbnail sizes drawn to one scale: 3840 by 2160 is the maximum, 1280 by 720 is the default, 640 by 360 is the smallest width YouTube accepts">
+        <rect className="ss-max" x="12" y="10" width="346" height="195" />
+        <text x="24" y="32">3840 × 2160 · the largest YouTube accepts</text>
+        <rect className="ss-min" x="150" y="173" width="58" height="32" />
+        <text x="216" y="193">640 × 360 · the smallest width accepted</text>
+        <rect className="ss-rec" x="12" y="140" width="115" height="65" />
+        <text className="ss-rec-label" x="135" y="140">1280 × 720 · the default here</text>
+      </svg>
+    </figure>
+  );
+}
+
 function SectionBlock({ section }: { section: PageSection }) {
   // The FAQ and the closing section are rendered after the other sections, below.
   if (section.id === "faq" || section.id === "start-now") return null;
@@ -65,6 +87,7 @@ function SectionBlock({ section }: { section: PageSection }) {
     <section className="doc-section" id={section.id}>
       <h2>{section.title}</h2>
       {section.body ? <p>{mdLinks(section.body)}</p> : null}
+      {section.id === "why-1280x720" ? <SizeScaleFigure /> : null}
       {section.steps ? (
         <ol className="steps">
           {section.steps.map((step, i) => (
@@ -177,7 +200,7 @@ export default function HomePage({ route, content }: { route: unknown; content: 
             <div>
               <h1>{content.h1}</h1>
               <p className="lede">{mdLinks(content.heroText)}</p>
-              <div className="crop hero-crop" aria-hidden="true">
+              <div className="crop hero-crop">
                 <i className="corner tl" />
                 <i className="corner tr" />
                 <i className="corner bl" />
