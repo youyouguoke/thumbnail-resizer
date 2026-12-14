@@ -1,8 +1,8 @@
 {
   "title": "YouTube Thumbnail Size: Specs That Pass Upload",
-  "description": "Exact YouTube thumbnail size specs: 1280×720 preset, 16:9, minimum width 640, desktop upload limit, JPG/PNG. See real before/after resizes, then fix yours in three steps.",
+  "description": "Exact YouTube thumbnail size specs: 1280×720, 16:9, minimum width 640, JPG/PNG/WebP, file-size limit, plus Shorts and vertical sizes.",
   "h1": "YouTube Thumbnail Size: The Specs, and How to Hit Them",
-  "heroText": "The working size for a YouTube thumbnail is 1280 × 720 pixels at a 16:9 ratio. The table below holds every figure the uploader checks, with what each means for your file. Have your image ready? The youtube thumbnail resizer on the homepage gets it to spec in three steps, with no numbers to type.",
+  "heroText": "The working size for a YouTube thumbnail is 1280 × 720 pixels at a 16:9 ratio. The table below holds every figure the uploader checks, with what each means for your file.",
   "ctas": [
     {
       "label": "Resize your thumbnail now",
@@ -42,40 +42,6 @@
       "id": "size-in-practice",
       "title": "What the numbers mean for a real image",
       "body": "The specs only bite when your source image doesn't match them. Two cases cover most failed uploads. A vertical image — a phone video frame, a story screenshot — is the wrong shape entirely: at 16:9 the sides have to go, and a crop that keeps the center can take your subject with it. A tiny image clears the bar less obviously: under the minimum width it may be rejected, and just above it, stretching to full size shows every soft edge. The 16:9 ratio is the shape YouTube wants; 1280×720 is that shape at the exact pixel size the uploader is happiest with. Match the shape first, then the pixels. When your image is ready, [resize image for a youtube thumbnail](/resize-image-for-youtube-thumbnail/) with the step-by-step guide, which also covers phone screenshots and 4K frames."
-    },
-    {
-      "id": "three-steps",
-      "title": "Fix yours in three steps",
-      "body": "The homepage resizer does the whole job on one screen, in your browser — your image never leaves your device. For each click, the safe area and the mistakes to avoid, see [how to resize an image for a YouTube Thumbnail](/resize-image-for-youtube-thumbnail/).",
-      "items": [
-        {
-          "title": "1. Upload the image",
-          "body": "Drop your file in or pick it from your device. Nothing is sent to a server; the work happens in the page."
-        },
-        {
-          "title": "2. Pick the 1280×720 preset and a fit mode",
-          "body": "The preset is selected for you — no numbers to type. Choose how the image fills the frame: crop trims the overflow, pad fits it with border, stretch fills exactly. The live preview shows the result as you switch, and the tool flags crop risk or a heavy file if it sees one."
-        },
-        {
-          "title": "3. Download the ready-to-upload file",
-          "body": "Take the result straight from the preview and upload it to YouTube as-is. No sign-up, no watermark, no second pass."
-        }
-      ]
-    },
-    {
-      "id": "before-and-after",
-      "title": "Before and after: a real run through the tool",
-      "body": "This is a genuine output of this site's own resizer, not a stock illustration. The source was a vertical frame lifted straight from a phone-shot video — the most common wrong-shape image creators arrive with.",
-      "items": [
-        {
-          "title": "Before: the vertical original",
-          "body": "A 9:16 phone frame, tall and narrow. At thumbnail shape it loses almost everything outside the middle strip, and the tool's crop-risk warning fired immediately: the subject sat close to the edges the crop would remove. Image alt text: \"Vertical 9:16 phone video frame shown before resizing, flagged by the tool as high crop risk for a 16:9 YouTube thumbnail.\""
-        },
-        {
-          "title": "After: the 1280×720 result",
-          "body": "Same image, crop mode, preview adjusted so the subject stayed inside the safe area. The tool's crop-risk warning cleared, the file-size warning stayed green, and the download was a single file ready for the uploader. Image alt text: \"The same image resized to 1280×720 with the tool's crop mode, subject preserved and both crop-risk and file-size warnings cleared.\""
-        }
-      ]
     },
     {
       "id": "why-1280x720",
@@ -226,5 +192,5 @@
       "answer": "Yes. 1280 divided by 720 is 1.78, which is 16:9. Any 16:9 thumbnail size keeps that ratio: 640 × 360, 1920 × 1080 and 3840 × 2160 are all the same shape."
     }
   ],
-  "lastModified": "2026-12-13"
+  "lastModified": "2026-12-14"
 }

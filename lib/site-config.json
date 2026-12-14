@@ -161,7 +161,7 @@
       "contentKey": "youtube-thumbnail-size",
       "role": "guide",
       "title": "YouTube Thumbnail Size: Specs That Pass Upload",
-      "description": "Exact YouTube thumbnail size specs: 1280×720 preset, 16:9, minimum width 640, desktop upload limit, JPG/PNG. See real before/after resizes, then fix yours in three steps.",
+      "description": "Exact YouTube thumbnail size specs: 1280×720, 16:9, minimum width 640, JPG/PNG/WebP, file-size limit, plus Shorts and vertical sizes.",
       "index": true,
       "navLabel": "Thumbnail Size",
       "lastModified": "2026-12-13",
