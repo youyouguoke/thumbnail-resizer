@@ -20,6 +20,44 @@ export function mdLinks(text: string): React.ReactNode[] {
   });
 }
 
+/** The fit each card names, drawn in code: the source outline, the kept 16:9 area, and what is trimmed, padded or stretched. */
+function FitFigure({ title }: { title: string }) {
+  const kind = /crop/i.test(title) ? 0 : /pad|fill|blur/i.test(title) ? 1 : 2;
+  const frame = kind === 0 ? "M15 8.4h210v118.2H15z" : kind === 1 ? "M0 0h240v135H0z" : undefined;
+  return (
+    <svg className="fit-fig" viewBox="0 0 240 135" preserveAspectRatio="xMidYMid meet" aria-hidden="true">
+      {kind === 0 ? (
+        <>
+          <rect className="dg-lost" x="15" y="0" width="210" height="135" />
+          <rect className="dg-kept" x="15" y="8.4" width="210" height="118.2" />
+          <rect className="dg-src" x="15" y="0" width="210" height="135" />
+          <path className="dg-frame" d={frame} />
+          <text className="dg-text" x="120" y="76" textAnchor="middle">16:9 kept</text>
+        </>
+      ) : kind === 1 ? (
+        <>
+          <rect className="dg-pad" x="0" y="0" width="240" height="135" />
+          <rect className="dg-kept" x="70" y="22.5" width="100" height="90" />
+          <rect className="dg-src" x="70" y="22.5" width="100" height="90" />
+          <path className="dg-frame" d={frame} />
+          <text className="dg-text" x="120" y="124" textAnchor="middle">padded top and bottom</text>
+        </>
+      ) : (
+        <>
+          <circle className="dg-kept" cx="60" cy="67.5" r="34" />
+          <circle className="dg-frame" cx="60" cy="67.5" r="34" />
+          <text className="dg-text" x="60" y="72" textAnchor="middle">4:3</text>
+          <path className="dg-frame" d="M104 67.5h28m-7-6 7 6-7 6" />
+          <ellipse className="dg-kept" cx="186" cy="67.5" rx="44" ry="25" />
+          <ellipse className="dg-frame" cx="186" cy="67.5" rx="44" ry="25" />
+          <text className="dg-text" x="186" y="72" textAnchor="middle">16:9</text>
+        </>
+      )}
+    </svg>
+  );
+}
+
+
 function SectionBlock({ section }: { section: PageSection }) {
   // The FAQ and the closing section are rendered after the other sections, below.
   if (section.id === "faq" || section.id === "start-now") return null;
@@ -71,6 +109,7 @@ function SectionBlock({ section }: { section: PageSection }) {
         <div className="cards">
           {section.items.map((item) => (
             <div className="card" key={item.title}>
+              {section.id === "fit-options" ? <FitFigure title={item.title} /> : null}
               <h3>{item.title}</h3>
               <p>{mdLinks(item.body)}</p>
             </div>

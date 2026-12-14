@@ -132,6 +132,10 @@ footer.site .ss-footer-small { max-width: 74ch; line-height: 1.5; }
 .first .lede { margin: var(--space-group) 0 0; font-size: 18px; line-height: 1.6; }
 .hero-crop { margin-top: var(--space-group); max-width: 540px; }
 .hero-svg { display: block; width: 100%; height: auto; border-radius: 10px; background: var(--surface); border: 1px solid var(--line-mid); }
+/* the short intro column stretches to the tool's height: the frame fills it and the drawing sits centred inside */
+.first > div:first-child { display: flex; flex-direction: column; align-self: stretch; min-width: 0; }
+.hero-crop { flex: 1 1 auto; display: flex; min-height: 0; border-radius: 10px; background: var(--surface); border: 1px solid var(--line-mid); }
+.hero-crop .hero-svg { flex: 1; height: 100%; min-height: 0; background: none; border: 0; }
 figure.sample { position: relative; margin: 0; }
 figure.sample img, figure.sample svg { width: 100%; aspect-ratio: 16 / 9; display: block; border-radius: 8px; object-fit: cover; }
 figure.sample figcaption { color: var(--text-dim); font-size: 14px; margin-top: 10px; }
@@ -270,7 +274,7 @@ details.qa summary, .faq-list summary {
 details.qa summary::-webkit-details-marker, .faq-list summary::-webkit-details-marker { display: none; }
 details.qa summary::after, .faq-list summary::after { content: "+"; color: var(--accent-text); font-size: 22px; line-height: 1; }
 details.qa[open] summary::after, .faq-list details[open] summary::after { content: "–"; }
-details.qa p, .faq-list details p { margin: 0 0 16px; color: var(--text-dim); max-width: 72ch; line-height: 1.6; }
+details.qa p, .faq-list details p { margin: 0 0 16px; color: var(--text-dim); max-width: var(--measure); line-height: 1.6; }
 
 /* ── Forms (contact) ── */
 .field input[type="email"], .field input[type="text"], .field textarea {
@@ -326,14 +330,23 @@ figure.compare img { width: 100%; height: auto; display: block; border-radius: 8
 .dg-subject { fill: var(--accent); }
 .dg-text { fill: #fff; font-size: 13px; font-family: inherit; }
 .doc-section > :last-child { margin-bottom: 0; }
-.doc-section > p { margin: 0 0 16px; max-width: 72ch; line-height: 1.65; }
+/* one reading measure site-wide: body text and headings stop at the same line length */
+:root { --measure: 60ch; }
+.doc-section > p { margin: 0 0 16px; max-width: var(--measure); line-height: 1.65; }
 .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px; margin-top: var(--space-group); }
 .card {
   background: var(--surface); border: 1px solid var(--line-mid); border-radius: 12px;
   padding: 20px 22px;
   box-shadow: 0 1px 2px rgb(0 0 0 / 0.22), 0 8px 24px rgb(0 0 0 / 0.14);
 }
+.fit-fig { display: block; width: 100%; height: auto; margin: 0 0 12px; border: 1px solid var(--line-mid); border-radius: 8px; background: var(--surface-2); }
 .card h3 { margin: 0 0 8px; }
+/* on a narrow screen an awards row stacks: the label above its result on the full row width, so its words stay on one line; the two column names share a line above */
+@media (max-width: 640px) {
+  .ss-scroll table, .ss-scroll tbody, .ss-scroll tr, .ss-scroll th, .ss-scroll td { display: block; }
+  .ss-scroll thead th { display: inline-block; width: 50%; }
+  .ss-scroll tbody th { white-space: normal; border-bottom: 0; padding-bottom: 4px; }
+}
 .card p { margin: 0; color: var(--text-dim); font-size: 15px; line-height: 1.6; }
 .faq-list { margin-top: var(--space-group); }
 .faq-list summary:hover { color: var(--text); }
@@ -382,4 +395,5 @@ figure.compare img { width: 100%; height: auto; display: block; border-radius: 8
 }
 
 /* repair: headings share the reading text's measure so right edges do not jump from block to block */
-.doc-section > h2, .page-head h1, .page-head > h2, .closing h2 { max-width: 72ch; }
+.doc-section > h2, .page-head h1, .page-head > h2, .closing h2 { max-width: var(--measure); }
+.doc-section > figure > figcaption, .doc-section > figure > p, .page-head > p:not(.lede):not(.checked), .doc-section > .faq-list, .doc-section > .qa { max-width: var(--measure); }

@@ -91,6 +91,11 @@ export default function ResizeForThumbnailPage({ content }: { content: PageConte
             <Link className="btn-secondary" href="/">Resize a thumbnail</Link> ·{" "}
             <Link className="btn-secondary" href="/about/">About this site</Link>
           </p>
+            {content.lastModified ? (
+              <p className="checked">
+                Last updated <time dateTime={content.lastModified}>{content.lastModified}</time>
+              </p>
+            ) : null}
           {closing ? <ClosingSection section={closing} label={content.ctas[0]?.label ?? "Resize your thumbnail"} /> : null}
         </div>
       </main>
