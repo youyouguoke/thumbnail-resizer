@@ -314,7 +314,7 @@ export default function ThumbnailTool({ strings: t }: { strings: UiStrings }) {
           onChange={(e) => setZoom(Number(e.target.value))}
         />
         <output htmlFor="thumb-zoom" aria-live="off">
-          {adjusting ? `${view.zoom.toFixed(2)}×` : "—"}
+          {adjusting ? `${view.zoom.toFixed(2)}×` : ""}
         </output>
         <button type="button" className="btn-secondary" onClick={resetView}>
           {t.resetLabel}
