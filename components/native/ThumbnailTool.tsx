@@ -301,7 +301,8 @@ export default function ThumbnailTool({ strings: t }: { strings: UiStrings }) {
         </div>
       </div>
 
-      <fieldset className="adjust" disabled={!adjusting}>
+      {adjusting && (
+      <fieldset className="adjust">
         <legend className="sr-only">{t.zoomLabel}</legend>
         <label htmlFor="thumb-zoom">{t.zoomLabel}</label>
         <input
@@ -320,6 +321,7 @@ export default function ThumbnailTool({ strings: t }: { strings: UiStrings }) {
           {t.resetLabel}
         </button>
       </fieldset>
+      )}
 
       <fieldset className="opts">
         <legend className="sr-only">{t.fitLabel}</legend>
