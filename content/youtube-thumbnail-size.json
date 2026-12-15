@@ -14,7 +14,7 @@
     {
       "id": "the-specs",
       "title": "The specs, in one place",
-      "body": "Everything the uploader checks, straight from YouTube's current help pages. If your file matches these, it uploads.",
+      "body": "Everything the uploader checks, straight from YouTube's current help pages. If your file matches these, it uploads. How the site works, and how it handles your image, is on the [about page](/about/).",
       "items": [
         {
           "title": "Working size: 1280×720 pixels",
@@ -155,11 +155,6 @@
           "body": "Stretching changes every face in the picture. Crop to 16:9, or pad with a background when the whole subject must stay."
         }
       ]
-    },
-    {
-      "id": "make-1280x720",
-      "title": "Make a 1280 × 720 thumbnail in one step",
-      "body": "The youtube thumbnail resizer on this site opens with the 1280 × 720 preset already chosen. Drop in your image, pick crop, pad or stretch, and download a JPG at the YouTube thumbnail size in pixels from the table above. Nothing is uploaded: the resize runs in your browser. Specs like these do change, so this page is reviewed every 90 days. If you want to know who runs this tool, whether your image is uploaded and why it is free, see [About Thumbnail Resizer](/about/)."
     }
   ],
   "faq": [
@@ -192,5 +187,5 @@
       "answer": "Yes. 1280 divided by 720 is 1.78, which is 16:9. Any 16:9 thumbnail size keeps that ratio: 640 × 360, 1920 × 1080 and 3840 × 2160 are all the same shape."
     }
   ],
-  "lastModified": "2026-12-14"
+  "lastModified": "2026-12-15"
 }
