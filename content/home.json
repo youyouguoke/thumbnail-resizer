@@ -90,8 +90,8 @@
     },
     {
       "id": "fit-options",
-      "title": "Crop, pad, or keep it all",
-      "body": "This free YouTube thumbnail resizer is also a YouTube thumbnail crop tool: pictures rarely arrive at exactly 16:9, so the fit you choose decides what the viewer sees.",
+      "title": "Crop a YouTube thumbnail, pad it, or keep it all",
+      "body": "This free YouTube thumbnail resizer is also a YouTube thumbnail crop tool: pictures rarely arrive at exactly 16:9, so the fit you choose decides what the viewer sees. In the preview you can zoom with the slider or the wheel and drag the picture to frame it before you export — the download matches what the preview shows.",
       "items": [
         {
           "title": "Crop to fill",
@@ -121,7 +121,7 @@
         },
         {
           "title": "Start large",
-          "body": "If your source image is larger than 1280×720, resizing down keeps the detail; starting from a smaller image is the only case where quality genuinely suffers, so keep the largest version of your artwork handy."
+          "body": "If your source image is larger than 1280×720, resizing down keeps the detail, which is why creators use it as a YouTube thumbnail resize step and a YouTube thumbnail size converter from 4K, 1080p or any other size down to 1280×720; starting from a smaller image is the only case where quality genuinely suffers, so keep the largest version of your artwork handy."
         }
       ]
     },
@@ -262,6 +262,10 @@
     {
       "question": "What about Shorts thumbnails?",
       "answer": "Shorts are vertical: YouTube recommends 2160×3840 pixels (a 9:16 aspect ratio) with a minimum height of 640 pixels, rather than the 16:9 shape of a video thumbnail. This page's preset targets video thumbnails; for a Short, start from a tall image."
+    },
+    {
+      "question": "How do I resize a YouTube thumbnail to 1280×720?",
+      "answer": "Drop the image into the resizer at the top of this page, keep the 1280×720 preset, pick crop or pad, check the preview, and download. The file comes out at exactly 1280 by 720 pixels in 16:9, ready for YouTube Studio, and the image never leaves your device."
     }
   ],
   "schema": {
