@@ -335,6 +335,11 @@ export default function ThumbnailTool({ strings: t }: { strings: UiStrings }) {
             {t.fitPad}
           </label>
         </div>
+      </fieldset>
+      <details className="more">
+      <summary>{t.moreOptions}</summary>
+      <fieldset className="opts">
+        <legend className="sr-only">{t.moreOptions}</legend>
         <div className="field fmt">
           <label htmlFor="thumb-fmt">{t.formatLabel}</label>
           <select id="thumb-fmt" name="format" value={fmt} onChange={(e) => setFmt(e.target.value as Fmt)}>
@@ -344,6 +349,8 @@ export default function ThumbnailTool({ strings: t }: { strings: UiStrings }) {
           </select>
         </div>
       </fieldset>
+      <p className="hint">{t.hint}</p>
+      </details>
 
       <button type="button" className="primary" data-jtbd-action="run" aria-disabled={notReady ? "true" : undefined} aria-busy={state === "working"} onClick={onGo}>
         {goLabel}
@@ -351,7 +358,6 @@ export default function ThumbnailTool({ strings: t }: { strings: UiStrings }) {
       <p className="status" role="status" aria-live="polite">
         {status}
       </p>
-      <p className="hint">{t.hint}</p>
     </section>
   );
 }
