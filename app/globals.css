@@ -126,7 +126,7 @@ footer.site a:hover { color: var(--text); }
 footer.site .ss-footer-small { max-width: 74ch; line-height: 1.5; }
 
 /* ── Hero / first screen ── */
-.first { display: grid; grid-template-columns: 5fr 7fr; gap: clamp(24px, 4vw, 48px); padding: clamp(32px, 6vw, 64px) 0 40px; align-items: start; }
+.first { display: grid; grid-template-columns: 6fr 6fr; gap: clamp(24px, 4vw, 48px); padding: clamp(32px, 6vw, 64px) 0 40px; align-items: start; }
 .lede { color: var(--text-dim); max-width: 880px; text-wrap: balance; }
 .first h1 { margin: 0; }
 .first .lede { margin: var(--space-group) 0 0; font-size: 18px; line-height: 1.6; }
