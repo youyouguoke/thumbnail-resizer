@@ -70,10 +70,6 @@
         {
           "title": "Vertical thumbnail alternative: 1080 × 1350",
           "body": "A 4:5 crop keeps more width on the home page and in search results on a phone."
-        },
-        {
-          "title": "Standard video: keep 1280 × 720",
-          "body": "Landscape videos, including ones watched on a phone, still use the 16:9 size everywhere except the Shorts feed."
         }
       ]
     },

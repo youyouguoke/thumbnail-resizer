@@ -48,7 +48,7 @@
           "body": "The preset is already selected — no numbers to type. It sets both the pixel size and the 16:9 shape in one go."
         },
         {
-          "title": "3. Pick a fit method",
+          "title": "3. Choose crop or pad",
           "body": "Crop, pad or stretch — pick how the image fills the frame."
         },
         {
@@ -71,7 +71,7 @@
           "body": "The image keeps its natural proportions and the overflow is trimmed to fit 16:9. This is the right choice for most photos, as long as your subject sits near the center — anything at the edges goes."
         },
         {
-          "title": "Pad: keeps everything, adds borders",
+          "title": "Pad: keeps the whole picture",
           "body": "The whole image is kept and the frame is filled with border where the shapes don't match. Right when the image is a screenshot, logo or graphic where every pixel must survive."
         },
         {
@@ -120,25 +120,6 @@
         {
           "title": "Believing the 2MB limit",
           "body": "The widely repeated '2MB hard limit' is a myth — it does not appear in YouTube's current guidance. The real limit is per the official help page, stated per device. Unlearn this one; it has no basis."
-        }
-      ]
-    },
-    {
-      "id": "start-right-away",
-      "title": "Start right away: 1280×720 is already selected",
-      "body": "Open the [youtube thumbnail crop tool](/) on the homepage and drop in your picture. The 1280×720 preset is already selected, so nothing needs typing: the pixel size and the 16:9 shape are set in one go, and the preview updates as soon as the image loads. From there it is one fit choice and one download.",
-      "items": [
-        {
-          "title": "Add your image",
-          "body": "Drag a file in, pick it from your device or paste it from the clipboard. JPG, PNG and WebP all work, at any resolution."
-        },
-        {
-          "title": "Confirm the preset",
-          "body": "Leave it at 1280×720. The tool applies crop or pad to make the frame exactly that size."
-        },
-        {
-          "title": "Download",
-          "body": "Export as JPG, PNG or WebP and save the file. No account, no watermark, nothing leaves your device."
         }
       ]
     },
