@@ -183,7 +183,7 @@
     {
       "id": "crop-or-pad",
       "title": "When to crop and when to pad",
-      "body": "The choice is about what is in the picture, not about the file: both give an exact 1280×720 result.",
+      "body": "The choice is about what is in the picture, not about the file: both give an exact 1280×720 result. Either way, you [crop a YouTube thumbnail](/) in the homepage tool: zoom and drag in the preview until the frame holds your subject, then export.",
       "items": [
         {
           "title": "Crop for photos and video frames",
