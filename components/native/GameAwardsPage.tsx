@@ -77,7 +77,7 @@ export default function GameAwardsPage({ content }: { content: PageContent }) {
             </section>
           ) : null}
           <p className="related">
-            Related: <Link className="btn-secondary" href="/youtube-thumbnail-size/">YouTube thumbnail size</Link>
+            Related: <Link className="btn-secondary" href="/youtube-thumbnail-size/">youtube thumbnail size guide</Link>
             {" "}&middot;{" "}
             <Link className="btn-secondary" href="/resize-image-for-youtube-thumbnail/">How to resize an image</Link>
           </p>
