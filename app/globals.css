@@ -127,7 +127,7 @@ footer.site .ss-footer-small { max-width: 74ch; line-height: 1.5; }
 
 /* ── Hero / first screen ── */
 .first { display: grid; grid-template-columns: 5fr 7fr; gap: clamp(24px, 4vw, 48px); padding: clamp(32px, 6vw, 64px) 0 40px; align-items: start; }
-.lede { color: var(--text-dim); max-width: 44ch; }
+.lede { color: var(--text-dim); max-width: 880px; text-wrap: balance; }
 .first h1 { margin: 0; }
 .first .lede { margin: var(--space-group) 0 0; font-size: 18px; line-height: 1.6; }
 .hero-crop { margin-top: var(--space-group); max-width: 540px; }
@@ -263,6 +263,17 @@ fieldset.fit label.chip:focus-within { outline: 2px solid var(--secondary); outl
 .status .filesize { color: var(--text-dim); font-weight: 400; }
 .status[data-state="error"] { color: var(--accent-text); }
 .hint { color: var(--text-dim); font-size: 14px; margin: 0; }
+/* The settings few visitors change wait behind one disclosure. */
+details.more { border-top: 1px solid var(--line); padding-top: 12px; }
+details.more > summary { cursor: pointer; min-height: 32px; display: flex; align-items: center; font-weight: 600; font-size: 14px; color: var(--text-dim); list-style: none; }
+details.more > summary::-webkit-details-marker { display: none; }
+details.more > summary::after { content: "+"; color: var(--accent-text); font-size: 20px; line-height: 1; margin-left: 8px; }
+details.more[open] > summary::after { content: "–"; }
+details.more > summary:hover { color: var(--text); }
+details.more .opts { margin-top: 12px; grid-template-columns: minmax(0, 220px) 1fr; align-items: start; }
+section.tool > fieldset.opts { margin: 0; padding: 0; border: 0; min-width: 0; }
+section.tool > fieldset.opts { grid-template-columns: minmax(0, 1fr); }
+section.tool > fieldset.opts .field.fit { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin: 0; }
 
 /* ── Sections below ── */
 .two { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(24px, 4vw, 48px); align-items: start; }
@@ -349,7 +360,8 @@ figure.compare img { width: 100%; height: auto; display: block; border-radius: 8
 /* one reading measure site-wide: body text and headings stop at the same line length */
 :root { --measure: 60ch; }
 .doc-section > p { margin: 0 0 16px; max-width: var(--measure); line-height: 1.65; }
-.cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px; margin-top: var(--space-group); }
+/* Cards wide enough that their paragraphs hold 45–90 characters a line. */
+.cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(440px, 100%), 1fr)); gap: 16px; margin-top: var(--space-group); }
 .card {
   background: var(--surface); border: 1px solid var(--line-mid); border-radius: 12px;
   padding: 20px 22px;

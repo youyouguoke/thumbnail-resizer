@@ -27,6 +27,7 @@ const primary = {
   zoomLabel: "Zoom",
   resetLabel: "Reset view",
   formatLabel: "Format",
+  moreOptions: "More options",
   formatJpg: "JPG",
   formatPng: "PNG",
   formatWebp: "WebP",
