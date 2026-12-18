@@ -60,5 +60,67 @@
         "format": "webp"
       }
     ]
+  },
+  "/images/example/screenshot-1280x720.jpg": {
+    "width": 1280,
+    "height": 720,
+    "variants": [
+      {
+        "src": "/images/derived/example/screenshot-1280x720.w480.avif",
+        "width": 480,
+        "format": "avif"
+      },
+      {
+        "src": "/images/derived/example/screenshot-1280x720.w960.avif",
+        "width": 960,
+        "format": "avif"
+      },
+      {
+        "src": "/images/derived/example/screenshot-1280x720.w480.webp",
+        "width": 480,
+        "format": "webp"
+      },
+      {
+        "src": "/images/derived/example/screenshot-1280x720.w960.webp",
+        "width": 960,
+        "format": "webp"
+      }
+    ]
+  },
+  "/images/example/screenshot-2560x1440.png": {
+    "width": 2560,
+    "height": 1440,
+    "variants": [
+      {
+        "src": "/images/derived/example/screenshot-2560x1440.w480.avif",
+        "width": 480,
+        "format": "avif"
+      },
+      {
+        "src": "/images/derived/example/screenshot-2560x1440.w960.avif",
+        "width": 960,
+        "format": "avif"
+      },
+      {
+        "src": "/images/derived/example/screenshot-2560x1440.w1440.avif",
+        "width": 1440,
+        "format": "avif"
+      },
+      {
+        "src": "/images/derived/example/screenshot-2560x1440.w480.webp",
+        "width": 480,
+        "format": "webp"
+      },
+      {
+        "src": "/images/derived/example/screenshot-2560x1440.w960.webp",
+        "width": 960,
+        "format": "webp"
+      },
+      {
+        "src": "/images/derived/example/screenshot-2560x1440.w1440.webp",
+        "width": 1440,
+        "format": "webp"
+      }
+    ]
   }
 }

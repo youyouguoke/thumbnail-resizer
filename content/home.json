@@ -12,6 +12,24 @@
   ],
   "sections": [
     {
+      "id": "in-one-answer",
+      "title": "In one answer",
+      "body": "Three sentences, if you only want the short version before you use the tool.",
+      "items": [
+        {
+          "title": "The standard YouTube thumbnail size is 1280×720 pixels",
+          "body": "That is a 16:9 frame, with a minimum width of 640 px and a file that stays under the 2 MB limit most upload guides quote."
+        },
+        {
+          "title": "This free YouTube thumbnail resizer fits any picture to it",
+          "body": "It crops or pads the image to 1280×720, then exports it as a JPG, PNG or WebP file, with no upload at all."
+        },
+        {
+          "title": "It is free, with no sign-up",
+          "body": "The resize runs in your browser, so the picture never leaves your device."
+        }
+      ]
+    },{
       "id": "how-it-works",
       "title": "How to use it in three steps",
       "body": "Add the image, confirm 1280×720, download. Here is one real run from start to finish. For every click in order, see [how to resize an image for a YouTube thumbnail](/resize-image-for-youtube-thumbnail/).",
@@ -89,6 +107,64 @@
       }
     },
     {
+      "id": "second-run",
+      "title": "A second run: a 16:9 screenshot that needs no crop",
+      "body": "The first example trimmed a 4:3 photo. This time the input is a desktop screenshot that is already in 16:9, so this YouTube thumbnail converter only resizes it: no cropping, no padding, the whole page kept and scaled down to the YouTube thumbnail size.",
+      "compare": {
+        "caption": "A 2560×1440 screenshot in 16:9 goes in and the same screenshot comes out at 1280×720, resized only.",
+        "before": {
+          "src": "/images/example/screenshot-2560x1440.png",
+          "width": 2560,
+          "height": 1440,
+          "label": "Before: 2560×1440 px (16:9), 176 KB PNG"
+        },
+        "after": {
+          "src": "/images/example/screenshot-1280x720.jpg",
+          "width": 1280,
+          "height": 720,
+          "label": "After: 1280×720 px (16:9), 77 KB JPEG"
+        }
+      },
+      "table": {
+        "caption": "The same screenshot before and after one run",
+        "columns": [
+          "",
+          "Before",
+          "After"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Pixels",
+              "2560 × 1440 px",
+              "1280 × 720 px"
+            ]
+          },
+          {
+            "cells": [
+              "Aspect ratio",
+              "16:9, already the right shape",
+              "16:9, unchanged"
+            ]
+          },
+          {
+            "cells": [
+              "File size",
+              "176 KB PNG",
+              "77 KB JPEG"
+            ]
+          },
+          {
+            "cells": [
+              "Setting used",
+              "—",
+              "Resize only, 1280×720 preset, JPG"
+            ]
+          }
+        ]
+      }
+    },
+    {
       "id": "fit-options",
       "title": "Crop a YouTube thumbnail, pad it, or keep it all",
       "body": "This free YouTube thumbnail resizer is also a YouTube thumbnail crop tool: pictures rarely arrive at exactly 16:9, so the fit you choose decides what the viewer sees. In the preview you can zoom with the slider or the wheel and drag the picture to frame it before you export — the download matches what the preview shows.",
@@ -106,6 +182,42 @@
           "body": "A wide photo squeezed into a tall frame distorts faces. The tool scales proportionally, so nothing looks squashed."
         }
       ]
+    },
+    {
+      "id": "convert-or-crop",
+      "title": "Convert or crop: which one your image needs",
+      "body": "A picture that is already in 16:9 only needs converting: this YouTube thumbnail size converter scales it to 1280×720 and nothing is lost. A picture in another ratio, such as a 4:3 phone photo or a 9:16 phone screenshot, needs one of two fits. Pick crop when the subject matters more than the edges: it fills the frame and trims what does not fit. Pick pad when everything in the picture has to stay: it keeps the whole image and adds bars at the sides.",
+      "table": {
+        "caption": "Which fit to pick for your picture",
+        "columns": [
+          "Your picture",
+          "Pick",
+          "What you get"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Already 16:9 (a 1920×1080 or 2560×1440 screenshot, a 4K frame)",
+              "Convert only",
+              "Resized to 1280×720 with nothing trimmed or added"
+            ]
+          },
+          {
+            "cells": [
+              "Another ratio, subject fills the frame (a 4:3 phone photo)",
+              "Crop",
+              "Fills 1280×720 edge to edge; the edges are trimmed, so drag in the preview to keep the subject"
+            ]
+          },
+          {
+            "cells": [
+              "Another ratio, every part matters (a 9:16 phone screenshot, a tall poster)",
+              "Pad",
+              "The whole picture stays and solid bars fill the sides"
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "why-1280x720",
