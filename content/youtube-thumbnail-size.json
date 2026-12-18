@@ -41,7 +41,7 @@
     {
       "id": "limits",
       "title": "The minimum width and the file-size limit",
-      "body": "Two figures decide whether an upload is refused before anyone sees the design. The first is the minimum width: 640 pixels. A file narrower than that can be rejected outright, and one just above it looks soft once it is shown at full size, so start from a larger image and scale down to 1280 × 720 rather than up. The second is file size. YouTube's help page lists 50 MB for a thumbnail uploaded on desktop, and the limit on other devices is set per device. In practice a 1280 × 720 JPG is a few hundred kilobytes and a PNG with a busy photo is a few megabytes, so a file at the right pixel size is nowhere near the ceiling. If your export is refused for size, the cause is the format and quality setting, not the 1280 × 720 size itself. How this site works, and how it handles your image, is on the [about page](/about/).",
+      "body": "Two figures decide whether an upload is refused before anyone sees the design. The first is the minimum width: 640 pixels. A file narrower than that can be rejected outright, and one just above it looks soft once it is shown at full size, so start from a larger image and scale down to 1280 × 720 rather than up. The second is file size. A 1280 × 720 thumbnail saved as JPG runs to a few hundred kilobytes, so most uploads are nowhere near the ceiling; the exact figure is in the specs table above, and the FAQ below says what to do if the uploader still refuses a file. If an export is refused for size, the cause is the format and quality setting, not the 1280 × 720 size itself. How this site works, and how it handles your image, is on the [about page](/about/).",
       "items": [
         {
           "title": "Under 640 pixels wide",
@@ -166,7 +166,7 @@
     },
     {
       "question": "What is the real file-size limit?",
-      "answer": "YouTube's help page lists a 50 MB limit for thumbnail uploads on desktop; limits on mobile and other surfaces are per device and can differ. The fixed '2 MB hard limit' figure you may have read elsewhere is a leftover from an older spec and does not appear in YouTube's current guidance. The tool shows a file-size warning on your result before download, so you never discover a problem at the uploader."
+      "answer": "The figure applies to the desktop uploader; mobile and other surfaces set their own limit per device. The fixed '2 MB hard limit' figure you may have read elsewhere is a leftover from an older spec and does not appear in YouTube's current guidance. A 1280 × 720 JPG is usually a few hundred kilobytes, so the limit is only reached by 4K PNG exports; if the uploader refuses a file for size, re-export as JPG at good quality. The tool shows a file-size warning on your result before download, so you never discover a problem at the uploader."
     },
     {
       "question": "What are the YouTube thumbnail dimensions in pixels?",
