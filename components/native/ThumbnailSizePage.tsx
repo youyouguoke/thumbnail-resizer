@@ -7,19 +7,31 @@ import { FitDiagram, SpecTable } from "./GuideBits";
 import { ClosingSection } from "./ResizeForThumbnailPage";
 
 // A body that counts up its points ("The first is… The second is…") reads as
-// one wall of type; each enumerated point opens its own paragraph. The words
-// are untouched, only the breaks change.
+// one wall of type: the opening sentence, then each enumerated point, then the
+// rest. The words are untouched, only the breaks change.
 function paragraphsOf(body: string): string[] {
-  const sentences = body.match(/[^.!?]+[.!?]+|[^.!?]+$/g) ?? [body];
-  const out: string[] = [];
-  for (const sentence of sentences) {
-    const text = sentence.trim();
-    if (!text) continue;
-    if (out.length && /^The (first|second|third) is\b/i.test(text)) out.push(text);
-    else if (out.length) out[out.length - 1] = `${out[out.length - 1]} ${text}`.trim();
-    else out.push(text);
-  }
-  return out;
+  return body
+    .split(/(?=\bThe (?:first|second|third) is\b)/i)
+    .map((part) => part.trim())
+    .filter(Boolean);
+}
+
+// A short label over an enumerated point ("The first is the minimum width: …" → "Minimum width").
+function pointLabel(paragraph: string): string | null {
+  const match = paragraph.match(/^The (?:first|second|third) is (?:the )?([a-z][a-z -]+?)(?::| is\b|\.)/i);
+  return match ? match[1].replace(/^./, (c) => c.toUpperCase()) : null;
+}
+
+/** The enumerated points of a body as labelled entries a visitor can scan. */
+function PointParagraph({ paragraph }: { paragraph: string }) {
+  const label = pointLabel(paragraph);
+  if (!label) return <p>{mdLinks(paragraph)}</p>;
+  return (
+    <div className="doc-point">
+      <h3>{label}</h3>
+      <p>{mdLinks(paragraph)}</p>
+    </div>
+  );
 }
 
 function GuideSection({ section }: { section: PageSection }) {
@@ -31,7 +43,7 @@ function GuideSection({ section }: { section: PageSection }) {
       <h2>{section.title}</h2>
       {section.body
         ? paragraphsOf(section.body).map((paragraph, index) => (
-            <p key={index}>{mdLinks(paragraph)}</p>
+            <PointParagraph key={index} paragraph={paragraph} />
           ))
         : null}
       {section.id === "size-in-practice" ? <FitDiagram /> : null}
