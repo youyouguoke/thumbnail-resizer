@@ -359,6 +359,9 @@ figure.compare img { width: 100%; height: auto; display: block; border-radius: 8
 .doc-section > :last-child { margin-bottom: 0; }
 /* one reading measure site-wide: body text and headings stop at the same line length */
 :root { --measure: 60ch; }
+.doc-section > .doc-point { margin: 0 0 16px; padding-inline-start: 16px; border-inline-start: 3px solid var(--line-mid); }
+.doc-section > .doc-point > h3 { margin: 0 0 4px; font-size: 16px; }
+.doc-section > .doc-point > p { margin: 0; }
 .doc-section > p { margin: 0 0 16px; max-width: var(--measure); line-height: 1.65; }
 /* Cards wide enough that their paragraphs hold 45–90 characters a line. */
 .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(440px, 100%), 1fr)); gap: 16px; margin-top: var(--space-group); }
