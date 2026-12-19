@@ -1,0 +1,44 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-19T23:37:29.990Z",
+  "assets": {
+    "/images/sample-photo.png": {
+      "path": "/images/sample-photo.png",
+      "width": 867,
+      "height": 1300,
+      "orientation": "portrait",
+      "dominantColors": [
+        "#1b1a1c",
+        "#b9d5e9",
+        "#d7e6f0",
+        "#eaeef2",
+        "#7ab7dc"
+      ],
+      "contentDescription": "A person wearing a backpack stands on dark rocks, facing away toward a coastal bay and distant hills at dusk under a pale blue-to-warm gradient sky.",
+      "subjectTags": [
+        "person",
+        "coast",
+        "dusk",
+        "backpack",
+        "rocks",
+        "ocean"
+      ],
+      "composition": "full-scene",
+      "textDensity": "none",
+      "qualityScore": 85,
+      "suitableRoles": [
+        "hero-subject",
+        "section-media",
+        "gallery-media",
+        "atmospheric-background"
+      ],
+      "usage": "page",
+      "annotator": "vlm",
+      "annotatedAt": "2026-12-19T23:37:29.990Z",
+      "sourceEtag": "814f74084cd96d1516daf23a875333f7"
+    }
+  },
+  "vision": {
+    "lastVlmSuccessAt": "2026-12-19T23:37:29.990Z"
+  }
+}

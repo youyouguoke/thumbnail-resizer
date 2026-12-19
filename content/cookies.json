@@ -1,24 +1,53 @@
 {
-  "title": "Cookie Notice – Thumbnail Resizer",
-  "description": "Thumbnail Resizer sets no advertising or tracking cookies. This notice explains what that means and what the contact form stores instead.",
-  "h1": "Cookie Notice",
-  "heroText": "Thumbnail Resizer sets no advertising or tracking cookies. Your choice of size or crop and pad settings is not followed, recorded or shared, because the tool runs entirely in your browser and keeps no profile of you.",
-  "ctas": [],
+  "title": "Cookies and Advertising – Thumbnail Resizer",
+  "description": "Thumbnail Resizer sets no advertising or tracking cookies. The tool runs in your browser and your settings are not recorded. What that means for you.",
+  "h1": "Cookies and Advertising",
+  "heroText": "Thumbnail Resizer sets no advertising cookies and no tracking cookies. Nothing on this site follows you from page to page or from here to another website.",
+  "ctas": [
+    {
+      "label": "Resize your thumbnail now",
+      "href": "/",
+      "primary": true
+    }
+  ],
   "sections": [
     {
-      "id": "what-this-site-stores",
-      "title": "What this site stores",
-      "body": "Browsing the tool pages stores nothing on this site's server: resizing a custom thumbnail happens on your device, and the site keeps no log of what you resized. The one thing the site holds is a message you deliberately send through the contact form, which is kept so it can be answered, as the privacy policy explains."
+      "id": "what-the-site-sets",
+      "title": "What the site sets",
+      "body": "The resizing tool does its work inside your browser, so the image you drop in and the size, crop and pad you choose stay on your device. Those choices are not recorded, counted or shared."
     },
     {
-      "id": "why-no-tracking",
-      "title": "Why there is nothing to track",
-      "body": "The site sells nothing and shows no ads, so it has no reason to follow you between pages or load third-party advertising scripts. If that ever changes, this notice will list every cookie by name and purpose before it appears."
+      "id": "what-is-kept",
+      "title": "What is kept",
+      "body": "The tool keeps nothing about your visit. The one exception is a message you send through the form on the [contact page](/contact/), and how that message is stored is described in the [privacy policy](/privacy/)."
+    },
+    {
+      "id": "advertising",
+      "title": "Advertising",
+      "body": "This site shows no ads and sells nothing, so there is no ad network placing a cookie on your browser when you open a page."
     },
     {
       "id": "your-choices",
       "title": "Your choices",
-      "body": "Because this site sets no tracking cookies, there is nothing here to opt out of. Your browser's own cookie settings still apply to any other website you visit from here."
+      "body": "Because no tracking cookies are set, there is nothing here to opt out of. Your browser's own cookie settings still apply to any other website you reach from here."
     }
-  ]
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "@id": "https://thumbnailresizer.app/cookies/",
+    "url": "https://thumbnailresizer.app/cookies/",
+    "name": "Cookies and Advertising – Thumbnail Resizer",
+    "inLanguage": "en",
+    "isPartOf": {
+      "@type": "WebSite",
+      "name": "Thumbnail Resizer",
+      "url": "https://thumbnailresizer.app/"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "Thumbnail Resizer",
+      "url": "https://thumbnailresizer.app/"
+    }
+  }
 }

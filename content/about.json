@@ -1,95 +1,148 @@
 {
-  "title": "About Thumbnail Resizer: Free, No Upload, No Sign-Up",
-  "description": "What Thumbnail Resizer is, who runs it, why it is free, and why your images never leave your device: no account, no upload.",
-  "h1": "About Thumbnail Resizer: What This Site Is and Why You Can Trust It With Your Images",
-  "heroText": "Thumbnail Resizer is a single-purpose browser tool: one screen that turns any image into a 1280×720 (16:9) YouTube thumbnail, free and with no account. That narrowness is the point — no templates, no editing suite, just the one job done in seconds.",
+  "title": "Thumbnail Resizer: About the Site and How We Check Specs",
+  "description": "Who runs Thumbnail Resizer, how its browser-based resizer turns a picture into a 1280×720 file, what it leaves out, and how the YouTube specs are checked.",
+  "h1": "About Thumbnail Resizer and How We Check Specs",
+  "heroText": "Thumbnail Resizer is a free tool for people who have a picture and need it to fit a YouTube thumbnail. It is run by one person and built to do one job: turn what you have into a file YouTube accepts, without an account.",
   "ctas": [
     {
-      "label": "Resize a thumbnail now",
+      "label": "Resize my thumbnail",
       "href": "/",
       "primary": true
     },
     {
-      "label": "Contact the owner",
-      "href": "/contact/"
+      "label": "See the official dimensions",
+      "href": "/youtube-thumbnail-size/",
+      "primary": false
     }
   ],
   "sections": [
     {
-      "id": "what-this-site-is",
-      "title": "What this site is",
-      "body": "One tool, one job. You arrive with a finished image that is the wrong size for a YouTube thumbnail, and you leave with a file the uploader accepts. The size the tool produces is the one the platform recommends — the full figures are on the [youtube thumbnail size](/youtube-thumbnail-size/) page. There is no dashboard, no library, nothing to learn."
-    },
-    {
-      "id": "three-steps",
-      "title": "How it works, in three steps",
-      "body": "The tool is one screen, and everything on it serves these three steps:",
-      "items": [
+      "id": "how-a-result-is-made",
+      "title": "How a result is made",
+      "body": "The tool reads your picture on your own device. Nothing is sent anywhere.",
+      "steps": [
         {
-          "title": "1. Add your image",
-          "body": "Drop in a photo or graphic from your device, or paste one from your clipboard. JPG, PNG and WebP files all work, at any resolution — a phone screenshot and a 4K frame are both fine starting points."
+          "title": "Read",
+          "body": "You choose a JPG, PNG or WebP file from your device. The browser decodes it in memory."
         },
         {
-          "title": "2. Pick the fit",
-          "body": "1280×720 is already selected, so most people just confirm it. Crop trims the picture to fill the frame edge to edge; pad keeps the whole picture and fills the leftover space with clean bars. Either way the output is exactly 1280×720."
+          "title": "Fit",
+          "body": "The picture is cropped, padded or stretched to a 1280 × 720 frame, the YouTube thumbnail size described on the [dimensions page](/youtube-thumbnail-size/)."
         },
         {
-          "title": "3. Download and publish",
-          "body": "Save the finished thumbnail to your device and upload it in YouTube Studio. At 1280 pixels wide it clears YouTube's minimum width of 640 pixels for video thumbnails with room to spare, and the file stays far under any limit a computer or phone imposes."
+          "title": "Export",
+          "body": "The browser writes a new JPG, PNG or WebP file at that size and hands it to you with its file size shown."
         }
       ]
     },
     {
-      "id": "where-your-images-go",
-      "title": "Where your images go: nowhere",
-      "body": "Every step — loading, fitting, and saving — runs inside your own browser. The picture never leaves your device. It is never uploaded, never collected, never stored, because there is no server on the other end to receive it. You do not have to take a policy page's word for this: open your browser's developer tools, watch the network panel while you resize, and you will see no upload request. The full statement is on the [privacy page](/privacy/)."
+      "id": "limits",
+      "title": "What follows from running in the browser",
+      "body": "Because the work happens on your device, it needs a recent desktop or mobile browser such as Chrome, Edge, Firefox or Safari. A very old browser, or one with scripts disabled, cannot run it."
     },
     {
-      "id": "why-it-is-free",
-      "title": "Why it is free",
-      "body": "Because it costs almost nothing to run. The resizing work happens on your device, not on ours, so each use adds no processing cost to the site. What remains is a small fixed hosting bill. The site is a zero-revenue experiment for now; whether it ever carries a monetisation element — non-intrusive inline ads, for example — is a decision deliberately deferred. There is no upgrade, no paid tier, and nothing on this page to buy."
+      "id": "what-it-leaves-out",
+      "title": "What it does not do",
+      "body": "The tool resizes. It leaves these out on purpose.",
+      "items": [
+        {
+          "title": "No editing",
+          "body": "There are no text layers, stickers, filters or templates. Finish the design in your own editor, then bring the picture here."
+        },
+        {
+          "title": "No library or cloud copies",
+          "body": "Files are not stored, synced or kept for later. Close the tab and the picture is gone from the page."
+        },
+        {
+          "title": "No other platform sizes",
+          "body": "The export is the YouTube frame only. The [size guide](/youtube-thumbnail-size/) explains how other platforms differ."
+        }
+      ]
+    },
+    {
+      "id": "how-we-check-specs",
+      "title": "How we check specs",
+      "body": "Every number this site states is checked against the platform's own help page; each row names its source and when it was last read. When a platform changes one, the page and the tool are updated together.",
+      "table": {
+        "caption": "Specs checked against official pages",
+        "columns": [
+          "Spec",
+          "Value",
+          "Source",
+          "Last read"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "YouTube thumbnail size",
+              "1280 × 720 px, larger accepted",
+              "[YouTube Help](https://support.google.com/youtube/answer/72431?hl=en)",
+              "2026-12-19"
+            ],
+            "status": "working",
+            "recordKey": "about-spec-size",
+            "evidenceRefs": [
+              "ev_037"
+            ],
+            "observedAt": "2026-12-19",
+            "sourceUrl": "https://support.google.com/youtube/answer/72431?hl=en"
+          },
+          {
+            "cells": [
+              "YouTube minimum width",
+              "640 px",
+              "[YouTube Help](https://support.google.com/youtube/answer/72431?hl=en)",
+              "2026-12-19"
+            ],
+            "status": "working",
+            "recordKey": "about-spec-min",
+            "evidenceRefs": [
+              "ev_037"
+            ],
+            "observedAt": "2026-12-19",
+            "sourceUrl": "https://support.google.com/youtube/answer/72431?hl=en"
+          },
+          {
+            "cells": [
+              "YouTube file size limit",
+              "2 MB, phone uploads",
+              "[YouTube Help](https://support.google.com/youtube/answer/72431?hl=en)",
+              "2026-12-19"
+            ],
+            "status": "working",
+            "recordKey": "about-spec-size-limit",
+            "evidenceRefs": [
+              "ev_037"
+            ],
+            "observedAt": "2026-12-19",
+            "sourceUrl": "https://support.google.com/youtube/answer/72431?hl=en"
+          }
+        ],
+        "lastCheckedAt": "2026-12-19"
+      }
     },
     {
       "id": "who-runs-it",
-      "title": "Who runs it",
-      "body": "One independent owner, running this as a small, auditable experiment: a single tool, free and verifiable, whose claims you can check on the spot. There is no brand story and no company behind it — if you want to reach the person who built and maintains the site, the [contact page](/contact/) is the real, working way to do it."
-    },
-    {
-      "id": "safety-answers",
-      "title": "The promises, and how to check each one",
-      "body": "Every claim this site makes is something you can verify yourself, in the same session, without trusting a word of copy.",
-      "items": [
-        {
-          "title": "No sign-up",
-          "body": "There is no registration form anywhere on the site. The tool works the moment the page loads."
-        },
-        {
-          "title": "No watermark",
-          "body": "Download a result and open it — the file is exactly your image at the new size, nothing stamped on it."
-        },
-        {
-          "title": "No upload",
-          "body": "Resize with the network panel open: no request carrying your image ever leaves the browser."
-        },
-        {
-          "title": "No usage counter",
-          "body": "Resize image after image in the same session. Nothing counts your runs, no quota screen interrupts you, and nothing is locked to unlock."
-        }
-      ]
+      "title": "Who runs it and how to reach them",
+      "body": "Thumbnail Resizer is run by its owner and is not affiliated with YouTube or Google. If a result looks wrong or a number here is out of date, write through the [contact form](/contact/)."
     }
   ],
-  "faq": [
-    {
-      "question": "What is a thumbnail resizer?",
-      "answer": "A tool that changes an image to the exact dimensions YouTube expects for a thumbnail — 1280×720 pixels at 16:9 — so the file uploads without being rejected or distorted. This site does only that, in your browser."
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "About Thumbnail Resizer and How We Check Specs",
+    "author": {
+      "@type": "Organization",
+      "name": "Thumbnail Resizer",
+      "url": "https://thumbnailresizer.app/"
     },
-    {
-      "question": "Is Thumbnail Resizer safe?",
-      "answer": "Yes, and provably so: your image is processed entirely on your device and never uploaded, collected or stored. You can confirm it yourself — the browser's network panel shows no upload request while you work."
+    "publisher": {
+      "@type": "Organization",
+      "name": "Thumbnail Resizer",
+      "url": "https://thumbnailresizer.app/"
     },
-    {
-      "question": "Is it really free?",
-      "answer": "Really. No account, no paid tier, no watermark, no usage counter. Processing happens on your device, so the tool costs nothing per use to run, and the site is a zero-revenue experiment."
-    }
-  ]
+    "mainEntityOfPage": "https://thumbnailresizer.app/about/",
+    "datePublished": "2026-12-19",
+    "dateModified": "2026-12-19"
+  }
 }

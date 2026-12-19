@@ -1,34 +1,70 @@
 {
-  "title": "Privacy Policy – Thumbnail Resizer",
-  "description": "How Thumbnail Resizer handles your images: resizing happens in your browser, nothing is uploaded, and only contact-form messages are kept.",
+  "title": "Thumbnail Resizer Privacy Policy",
+  "description": "What Thumbnail Resizer collects (almost nothing: images stay on your device), the cookies and ads third parties may set, and how to ask for your data to be deleted.",
   "h1": "Privacy Policy",
-  "heroText": "This policy explains what Thumbnail Resizer collects when you resize image online here. The short version: your images stay on your device, and the only personal information this site holds is what you type into the contact form.",
-  "ctas": [],
+  "heroText": "Your pictures are resized in your browser and never uploaded to Thumbnail Resizer. This page explains the little that is collected when you visit.",
+  "ctas": [
+    {
+      "label": "Back to the resizer",
+      "href": "/",
+      "primary": true
+    }
+  ],
   "sections": [
     {
       "id": "images",
       "title": "Your images",
-      "body": "The tool reads your image, resizes it to 1280x720 or another size you choose, and hands you the finished file. All of that happens inside your browser. No image, original or resized, is uploaded to this site's server, so there is no stored copy of your work and nothing to leak, sell or hand over. Closing the tab discards everything."
+      "body": "Resizing runs on your device. The picture you drop on the tool is read, resized and offered back as a download without being sent to us, so we never store it.",
+      "items": [
+        {
+          "title": "No upload",
+          "body": "Because nothing is transmitted, there is nothing for us to keep, sell or lose."
+        },
+        {
+          "title": "No account",
+          "body": "The tool needs no sign-in, so we hold no name, password or profile for it."
+        }
+      ]
     },
     {
-      "id": "information-we-keep",
-      "title": "Information we keep",
-      "body": "When you send a message through the contact form, the site keeps what you wrote, including any return address you gave, so the owner can read and answer it. Messages are kept only as long as needed to handle them, and you can ask for one to be deleted at any time through the same form."
+      "id": "contact",
+      "title": "Messages you send",
+      "body": "If you write to us through the [contact page](/contact/), we receive the address you type and your message. We use them only to reply and delete them when the matter is closed.",
+      "items": [
+        {
+          "title": "What to send",
+          "body": "Describe your question. Leave out anything sensitive that the message does not need."
+        },
+        {
+          "title": "Server logs",
+          "body": "Like most websites, our host keeps short-lived request logs such as IP address and browser type, used to keep the site secure."
+        }
+      ]
     },
     {
-      "id": "your-files",
-      "title": "Your Files",
-      "body": "Processing that runs on your device uploads no file. The site records only an anonymous summary of each job (such as its length, format and whether it succeeded), never a file's content or name."
+      "id": "cookies",
+      "title": "Cookies and advertising",
+      "body": "The site may show ads and use cookies or similar storage to make them relevant. Third-party vendors, including Google, may set these and measure clicks. You can limit them in your browser settings; the details are on our [cookies page](/cookies/)."
     },
     {
-      "id": "third-party-links",
-      "title": "Other websites",
-      "body": "This site links to other pages, such as YouTube's support documentation. Once you follow a link, that site's own privacy policy applies, and this site cannot see or control what it does."
+      "id": "rights",
+      "title": "Your choices",
+      "body": "You can clear cookies in your browser at any time. To ask what we hold about you or to have it deleted, write through the [contact form](/contact/) and we will answer."
     },
     {
-      "id": "changes",
-      "title": "Changes to this policy",
-      "body": "If the way the tool works ever changes what is collected, this page will say so before the change goes live. The current facts are always the ones on this page."
+      "id": "closing",
+      "title": "Resize a picture",
+      "body": "Nothing you resize is sent to us."
     }
-  ]
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Privacy Policy",
+    "publisher": {
+      "@type": "Organization",
+      "name": "Thumbnail Resizer",
+      "url": "https://thumbnailresizer.app/"
+    }
+  }
 }

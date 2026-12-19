@@ -1,307 +1,447 @@
 {
-  "title": "YouTube Thumbnail Resizer – Resize Images to 1280×720 Online",
-  "description": "Resize any image to a YouTube thumbnail in your browser for free. Pick 1280×720, preview the crop, and download in JPG, PNG or WebP — no sign-up, no watermark.",
+  "title": "Thumbnail Resizer",
+  "description": "Resize an image to a YouTube or TikTok thumbnail size in your browser. Free, no sign-up, and your image never leaves your device.",
   "brandName": "Thumbnail Resizer",
-  "domain": "thumbnail-resizer.shipsite-preview.dev",
+  "domain": "thumbnailresizer.app",
   "language": "en",
   "locales": [],
   "routes": [
-    {
-      "path": "/",
-      "contentKey": "home",
-      "title": "YouTube Thumbnail Resizer – Free, 1280×720, No Upload",
-      "description": "YouTube Thumbnail Resizer: turn any image into a 1280×720 16:9 thumbnail ready for upload. Free, no sign-up, crop or pad, JPG/PNG/WebP, nothing leaves your device.",
-      "index": true,
-      "canonical": "/",
-      "navLabel": "Thumbnail Resizer",
-      "role": "tool",
-      "routeArchetype": "home_tool",
-      "indexPolicy": "index",
-      "routeCompositionRequired": true,
-      "compositionIdOrTemplateFamily": "route:/",
-      "coverageMode": "direct_screen",
-      "representativeScreenId": null,
-      "designIrHash": "5d57a066e617ad617a5b9d96b14bb9a595738f1372ee61d49925b4aa14a8297d",
-      "requiredStates": [
-        "empty",
-        "selected_or_uploaded",
-        "processing",
-        "success",
-        "validation_error",
-        "runtime_error",
-        "reset"
-      ],
-      "requiredActions": [
-        "select_or_upload",
-        "preview_source",
-        "start_or_confirm_processing",
-        "preview_result",
-        "download",
-        "replace_or_reset"
-      ],
-      "copyContractRef": "copy:94cedb74e3503c61d1abedeb7ef74ed19274c6d17921c5edfc4fcca6fed4c3b6",
-      "verdict": "not_applicable",
-      "publicExposure": true,
-      "lastModified": "2026-12-10"
-    },
-    {
-      "path": "/contact/",
-      "contentKey": "contact",
-      "title": "Contact Thumbnail Resizer",
-      "description": "Write to Thumbnail Resizer through the message form on this page: a result that looks wrong, a missing size or format, or a privacy request.",
-      "index": true,
-      "canonical": "/contact/",
-      "navLabel": "Contact",
-      "role": "contact",
-      "routeArchetype": "article_guide",
-      "indexPolicy": "index",
-      "routeCompositionRequired": true,
-      "compositionIdOrTemplateFamily": "route:/contact/",
-      "coverageMode": "inherited_template",
-      "representativeScreenId": null,
-      "designIrHash": "c8a19d121ae666c2df3d2d60ca7bb4b472af0a6e6437c8ff252d9d18f1550100",
-      "requiredStates": [
-        "ready"
-      ],
-      "requiredActions": [
-        "navigate_context",
-        "follow_contextual_cta"
-      ],
-      "copyContractRef": "copy:8443d61fe6f94825977f66ccfda42271e16f0f7c231ca1eeae1ec85e3884b981",
-      "verdict": "not_applicable",
-      "publicExposure": true,
-      "lastModified": "2026-12-10"
-    },
-    {
-      "path": "/privacy/",
-      "contentKey": "privacy",
-      "title": "Privacy Policy – Thumbnail Resizer",
-      "description": "How Thumbnail Resizer handles your images: resizing happens in your browser, nothing is uploaded, and only contact-form messages are kept.",
-      "index": false,
-      "canonical": "/privacy/",
-      "navLabel": "Privacy",
-      "role": "legal",
-      "routeArchetype": "legal",
-      "indexPolicy": "noindex",
-      "routeCompositionRequired": true,
-      "compositionIdOrTemplateFamily": null,
-      "coverageMode": "inherited_template",
-      "representativeScreenId": null,
-      "designIrHash": null,
-      "requiredStates": [
-        "ready"
-      ],
-      "requiredActions": [
-        "navigate_document",
-        "return_to_product"
-      ],
-      "copyContractRef": "copy:6d98bae4fc55ec47293205b302a81e4df6ee05a9fb7ea3dcb365163d159fec18",
-      "verdict": "not_applicable",
-      "publicExposure": true,
-      "lastModified": "2026-12-10"
-    },
-    {
-      "path": "/terms/",
-      "contentKey": "terms",
-      "title": "Terms of Service – Thumbnail Resizer",
-      "description": "The terms for using Thumbnail Resizer: the free tool is provided as is, you keep the rights to your images, and the site is independent of YouTube.",
-      "index": false,
-      "canonical": "/terms/",
-      "navLabel": "Terms",
-      "role": "legal",
-      "routeArchetype": "legal",
-      "indexPolicy": "noindex",
-      "routeCompositionRequired": true,
-      "compositionIdOrTemplateFamily": null,
-      "coverageMode": "inherited_template",
-      "representativeScreenId": null,
-      "designIrHash": null,
-      "requiredStates": [
-        "ready"
-      ],
-      "requiredActions": [
-        "navigate_document",
-        "return_to_product"
-      ],
-      "copyContractRef": "copy:2ad1d1accedd9585118460e151b4105ce72947cecaf10da6988b5dc91d0b438f",
-      "verdict": "not_applicable",
-      "publicExposure": true,
-      "lastModified": "2026-12-10"
-    },
-    {
-      "path": "/cookies/",
-      "contentKey": "cookies",
-      "title": "Cookie Notice – Thumbnail Resizer",
-      "description": "Thumbnail Resizer sets no advertising or tracking cookies. This notice explains what that means and what the contact form stores instead.",
-      "index": false,
-      "canonical": "/cookies/",
-      "navLabel": "Cookies",
-      "role": "legal",
-      "routeArchetype": "legal",
-      "indexPolicy": "noindex",
-      "routeCompositionRequired": true,
-      "compositionIdOrTemplateFamily": null,
-      "coverageMode": "inherited_template",
-      "representativeScreenId": null,
-      "designIrHash": null,
-      "requiredStates": [
-        "ready"
-      ],
-      "requiredActions": [
-        "navigate_document",
-        "return_to_product"
-      ],
-      "copyContractRef": "copy:2d5bbd53d7ff4d93d054d7dfeac9e5c6e4ef70d632dea30742edf7a5d2e74fb5",
-      "verdict": "not_applicable",
-      "publicExposure": true,
-      "lastModified": "2026-12-10"
-    },
-    {
-      "path": "/youtube-thumbnail-size/",
-      "contentKey": "youtube-thumbnail-size",
-      "role": "guide",
-      "title": "YouTube Thumbnail Size: Specs That Pass Upload",
-      "description": "Exact YouTube thumbnail size specs: 1280×720, 16:9, minimum width 640, JPG/PNG/WebP, file-size limit, plus Shorts and vertical sizes.",
-      "index": true,
-      "navLabel": "Thumbnail Size",
-      "lastModified": "2026-12-13",
-      "canonical": "/youtube-thumbnail-size/"
-    },
-    {
-      "path": "/resize-image-for-youtube-thumbnail/",
-      "contentKey": "resize-image-for-youtube-thumbnail",
-      "role": "guide",
-      "title": "How to Resize an Image for a YouTube Thumbnail (1280×720)",
-      "description": "Step-by-step guide to cropping and resizing any image to a 1280×720 YouTube thumbnail online, free, with safe margins for text and faces and fixes for common mistakes.",
-      "index": true,
-      "navLabel": "Resize for Thumbnail",
-      "lastModified": "2026-12-11",
-      "canonical": "/resize-image-for-youtube-thumbnail/"
-    },
-    {
-      "path": "/gta-vi-game-awards/",
-      "contentKey": "gta-vi-game-awards",
-      "role": "guide",
-      "title": "GTA 6 Game Awards: Every GTA VI Nomination and Win",
-      "description": "GTA 6 at The Game Awards: all 9 Grand Theft Auto VI nominations and its 8 wins in 2026, including Game of the Year, in one tracked table.",
-      "index": true,
-      "navLabel": "GTA 6 Game Awards",
-      "lastModified": "2026-12-13",
-      "canonical": "/gta-vi-game-awards/"
-    },
-    {
-      "path": "/about/",
-      "contentKey": "about",
-      "role": "about",
-      "title": "About Thumbnail Resizer: Free, No Upload, No Sign-Up",
-      "description": "What Thumbnail Resizer is, who runs it, why it is free, and why your images never leave your device: no account, no upload.",
-      "index": true,
-      "navLabel": "About",
-      "lastModified": "2026-12-13",
-      "canonical": "/about/"
-    }
-  ],
+  {
+    "path": "/",
+    "contentKey": "home",
+    "title": "YouTube Thumbnail Resizer – Free 1280×720, In Your Browser",
+    "description": "Free YouTube thumbnail resizer: fit any picture to 1280×720 in seconds, then download a JPG, PNG or WebP file with its size shown. No sign-up and nothing is uploaded.",
+    "index": true,
+    "canonical": "/",
+    "navLabel": "YouTube Resizer",
+    "role": "home",
+    "routeArchetype": "home_tool",
+    "indexPolicy": "index",
+    "publicExposure": true,
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/",
+    "coverageMode": "direct_screen",
+    "representativeScreenId": null,
+    "designIrHash": "a2c6019a4e27ef566380d933b3519e51d490ea454fa6340e18043499842f2a5f",
+    "requiredStates": [
+      "empty",
+      "selected_or_uploaded",
+      "processing",
+      "success",
+      "validation_error",
+      "runtime_error",
+      "reset"
+    ],
+    "requiredActions": [
+      "select_or_upload",
+      "preview_source",
+      "start_or_confirm_processing",
+      "preview_result",
+      "download",
+      "replace_or_reset"
+    ],
+    "copyContractRef": "copy:e448a40ad07312331c9a8b29443145dd795c9496c1678df8275f799d4d7f9d0a",
+    "verdict": "not_applicable",
+    "lastModified": "2026-12-19"
+  },
+  {
+    "path": "/youtube-thumbnail-size/",
+    "contentKey": "youtube-thumbnail-size",
+    "title": "Thumbnail Resizer: YouTube Thumbnail Size, Dimensions & 2 MB Limit",
+    "description": "YouTube thumbnail size explained: 1280×720, the 640 px minimum width and the 2 MB file limit, plus how a TikTok cover differs and a free resize.",
+    "index": true,
+    "canonical": "/youtube-thumbnail-size/",
+    "navLabel": "YouTube Thumbnail Size",
+    "role": "guide",
+    "routeArchetype": "article_guide",
+    "indexPolicy": "index",
+    "publicExposure": true,
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/youtube-thumbnail-size/",
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": "bf3625548bb076a6c5cb284e32404acde28fd5ced803aca60ffb1f77514d2ea7",
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_context",
+      "follow_contextual_cta"
+    ],
+    "copyContractRef": "copy:726bc2d6ec027c54bb12314d8a027c81c91392fe7f4500f0e3de8d0cb260679d",
+    "verdict": "not_applicable",
+    "lastModified": "2026-12-19"
+  },
+  {
+    "path": "/resize-image-for-youtube-thumbnail/",
+    "contentKey": "resize-image-for-youtube-thumbnail",
+    "title": "Thumbnail Resizer: Resize an Image for a YouTube Thumbnail",
+    "description": "How to resize an image for a YouTube thumbnail by hand or with Thumbnail Resizer: crop, pad or stretch to 1280×720, export JPG, PNG or WebP, and fix an upload that was refused.",
+    "index": true,
+    "canonical": "/resize-image-for-youtube-thumbnail/",
+    "navLabel": "Resize for YouTube",
+    "role": "guide",
+    "routeArchetype": "article_guide",
+    "indexPolicy": "index",
+    "publicExposure": true,
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/resize-image-for-youtube-thumbnail/",
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": "b7aee86badee7a1986b2edda7c727f6acc8f1d649b34c04c808cd5fcb8d19774",
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_context",
+      "follow_contextual_cta"
+    ],
+    "copyContractRef": "copy:93b42bdfa5809ef5ddd5c41bd32b928e989c57562e6344575356f4f07789c7a6",
+    "verdict": "not_applicable",
+    "lastModified": "2026-12-19"
+  },
+  {
+    "path": "/about/",
+    "contentKey": "about",
+    "title": "Thumbnail Resizer: About the Site and How We Check Specs",
+    "description": "Who runs Thumbnail Resizer, how its browser-based resizer turns a picture into a 1280×720 file, what it leaves out, and how the YouTube specs are checked.",
+    "index": true,
+    "canonical": "/about/",
+    "navLabel": "About",
+    "role": "about",
+    "routeArchetype": "article_guide",
+    "indexPolicy": "index",
+    "publicExposure": true,
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/about/",
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": "fd538ff79f518390b13df18789c53790093ffe1f104c300890931e266bc911c3",
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_context",
+      "follow_contextual_cta"
+    ],
+    "copyContractRef": "copy:fbd2f18753275467ff369c55a56ba73b0a00f955b7135577b4c5ee02ddcfe687",
+    "verdict": "not_applicable",
+    "lastModified": "2026-12-19"
+  },
+  {
+    "path": "/gta-vi-game-awards/",
+    "contentKey": "gta-vi-game-awards",
+    "title": "GTA 6 Game Awards: Every Win, Nomination and First",
+    "description": "Grand Theft Auto VI won eight of its nine nominations at The Game Awards 2026, including Game of the Year. See each category, the one it lost and the firsts it set.",
+    "index": true,
+    "canonical": "/gta-vi-game-awards/",
+    "navLabel": "GTA 6 at the Game Awards",
+    "role": "article",
+    "routeArchetype": "article_guide",
+    "indexPolicy": "index",
+    "publicExposure": true,
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/gta-vi-game-awards/",
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": "a96de41b764850ae2b2963e972bab160a93cb40ed525f2fd1201ea8e620d4c1d",
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_context",
+      "follow_contextual_cta"
+    ],
+    "copyContractRef": "copy:e35e9187d3eaab8291eeffb533903ff36fb09164adfc173369f20778ae081afc",
+    "verdict": "not_applicable",
+    "lastModified": "2026-12-19"
+  },
+  {
+    "path": "/contact/",
+    "contentKey": "contact",
+    "title": "Thumbnail Resizer: Contact",
+    "description": "Write to the person behind Thumbnail Resizer about a wrong result, a missing feature or a spec that changed, and what to include so it can be fixed.",
+    "index": false,
+    "canonical": "/contact/",
+    "navLabel": "Contact",
+    "role": "contact",
+    "routeArchetype": "article_guide",
+    "indexPolicy": "noindex",
+    "publicExposure": true,
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/contact/",
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": "24d78f539b6de015c5f1175e476ca84e0c0e688595fbe7368f02c19ea3056c3e",
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_context",
+      "follow_contextual_cta"
+    ],
+    "copyContractRef": "copy:9169736a313b2e0dce7dad980609b2b54e143b1a8b0325a7d96b03b1b0d51564",
+    "verdict": "not_applicable",
+    "lastModified": "2026-12-19"
+  },
+  {
+    "path": "/privacy/",
+    "contentKey": "privacy",
+    "title": "Thumbnail Resizer Privacy Policy",
+    "description": "What Thumbnail Resizer collects (almost nothing: images stay on your device), the cookies and ads third parties may set, and how to ask for your data to be deleted.",
+    "index": false,
+    "canonical": "/privacy/",
+    "navLabel": "Privacy",
+    "role": "legal",
+    "routeArchetype": "legal",
+    "indexPolicy": "noindex",
+    "publicExposure": true,
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/privacy/",
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": "2e1297cfc4a694e65c5b21b6ae5ec6d9882d03378400ccd6aa2b62948f9b1d15",
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_document",
+      "return_to_product"
+    ],
+    "copyContractRef": "copy:94abaa084b07bfe34e2d268379f226e2a687b613dbf67386a6633530fa7d4350",
+    "verdict": "not_applicable",
+    "lastModified": "2026-12-19"
+  },
+  {
+    "path": "/terms/",
+    "contentKey": "terms",
+    "title": "Thumbnail Resizer Terms of Use",
+    "description": "The terms for using Thumbnail Resizer: a free tool provided as is, with no affiliation with YouTube or Google, and what you agree to when you resize and upload an image.",
+    "index": false,
+    "canonical": "/terms/",
+    "navLabel": "Terms",
+    "role": "legal",
+    "routeArchetype": "legal",
+    "indexPolicy": "noindex",
+    "publicExposure": true,
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/terms/",
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": "563490388a9df820a2aed44bc3ff3d7f2f5c2c9ce64b5ddb233756b54c5af760",
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_document",
+      "return_to_product"
+    ],
+    "copyContractRef": "copy:5717d89cc8b7f674fe74da5ee1b304ee3176f950b8ed1c450aa776d38b5c52bc",
+    "verdict": "not_applicable",
+    "lastModified": "2026-12-19"
+  },
+  {
+    "path": "/cookies/",
+    "contentKey": "cookies",
+    "title": "Cookies and Advertising – Thumbnail Resizer",
+    "description": "Thumbnail Resizer sets no advertising or tracking cookies. The tool runs in your browser and your settings are not recorded. What that means for you.",
+    "index": false,
+    "canonical": "/cookies/",
+    "navLabel": "Cookies",
+    "role": "legal",
+    "routeArchetype": "legal",
+    "indexPolicy": "noindex",
+    "publicExposure": true,
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/cookies/",
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": "bb0d7de00c4e85323b0cfabd72324a31862dc5d61d150fa415a359d0515a1d35",
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_document",
+      "return_to_product"
+    ],
+    "copyContractRef": "copy:100964bb2046e95d1676d6ecfb8e2dc2dfc1f1eba5115df8d16b21fbedd7b32e",
+    "verdict": "not_applicable",
+    "lastModified": "2026-12-19"
+  }
+],
   "nav": [
-    {
-      "label": "Thumbnail Resizer",
-      "href": "/"
-    },
-    {
-      "label": "Thumbnail Size",
-      "href": "/youtube-thumbnail-size/"
-    },
-    {
-      "label": "Resize for Thumbnail",
-      "href": "/resize-image-for-youtube-thumbnail/"
-    },
-    {
-      "label": "About",
-      "href": "/about/"
-    }
-  ],
-  "navGroups": [],
+  {
+    "label": "YouTube Resizer",
+    "href": "/"
+  }
+],
+  "navGroups": [
+  {
+    "label": "Guides",
+    "items": [
+      {
+        "label": "Thumbnail Size",
+        "href": "/youtube-thumbnail-size/"
+      },
+      {
+        "label": "Resize Guide",
+        "href": "/resize-image-for-youtube-thumbnail/"
+      },
+      {
+        "label": "GTA 6 Awards",
+        "href": "/gta-vi-game-awards/"
+      }
+    ]
+  }
+],
   "navMore": [],
   "design": {
-    "background": "#0f1613",
-    "surface": "#1a241f",
-    "text": "#eef4ef",
-    "accent": "#ff5346",
-    "font": "system-ui, sans-serif"
-  },
+  "background": "#f1f2f4",
+  "surface": "#ffffff",
+  "text": "#17181c",
+  "accent": "#c8125f",
+  "font": "system-ui, sans-serif"
+},
   "visual": {
-    "layoutArchetype": "one container, edit-bay bench: the tool card is the bench to",
-    "navigationModel": "compact header: mark and wordmark left, Contact and the lega",
-    "heroComposition": "left column carries the headline, one sentence and the frame",
-    "radiusFamily": "one 10px radius on cards, inputs and buttons; crop-frame car",
-    "buttonGeometry": "flat fills, 44px minimum height, one red primary, outlined g",
-    "surfaceTreatment": "surfaces are two fill steps of one pine family (#1a241f, #23",
-    "backgroundTexture": "none: the ground stays clean so the visitor's picture is the",
-    "dataDisplay": "spec numbers in tabular numerals in a two-column table; dime",
-    "iconLanguage": "no decorative icon set: the only marks are the crop-corner b",
-    "sectionSequence": [
-      "tool-first-screen",
-      "how-it-works",
-      "official-specs-table",
-      "fit-options-diagrams",
-      "why-1280x720",
-      "closing-back-to-tool",
-      "faq"
-    ],
-    "density": "comfortable",
-    "motion": "subtle",
-    "motionMotifs": [
-      "corner crop marks draw in once, 0.4s, then hold",
-      "preview image fades into the frame as soon as the file decod",
-      "control presses at 0.15s ease; a single success settle on th"
-    ],
-    "typeScale": 1.35,
-    "headingWeight": 600,
-    "headingCase": "none",
-    "contentMeasure": 78,
-    "maxWidth": 1180,
-    "colors": {
-      "background": "#0f1613",
-      "surface": "#1a241f",
-      "text": "#eef4ef",
-      "accent": "#ff5346",
-      "secondary": "#f5c544",
-      "gradient": {
-        "angle": 180,
-        "from": "#2c1d19",
-        "to": "#572822"
-      },
-      "font": "'Instrument Sans','Segoe UI',sans-serif",
-      "headingFont": "'Bricolage Grotesque','Trebuchet MS',sans-serif"
+  "layoutArchetype": "one content edge for header, tool and every section; the too",
+  "navigationModel": "logo left, four links grouped close, no account; phone: one",
+  "heroComposition": "one title line, then the bench; nothing else above or beside",
+  "radiusFamily": "10px on buttons, fields and the bench; the viewfinder is a 1",
+  "buttonGeometry": "flat fills, min height 48px, one raspberry primary; the choo",
+  "surfaceTreatment": "white bench one tone step above the grey ground, no shadow;",
+  "backgroundTexture": "none",
+  "dataDisplay": "tabular figures; dimensions written 1280 × 720; file size in",
+  "iconLanguage": "no icon set; the only marks are the four crop corners and an",
+  "sectionSequence": [
+    "title-line",
+    "tool",
+    "intro-with-size-guide-link",
+    "how-to-steps",
+    "file-type-table",
+    "where-it-shows",
+    "design-it-small",
+    "fixes",
+    "what-it-does-not-do",
+    "closing-back-to-the-tool"
+  ],
+  "density": "comfortable",
+  "motion": "subtle",
+  "motionMotifs": [
+    "the preview fades in with a 4px rise when the file is read",
+    "a progress bar fills with its value in words while resizing",
+    "controls answer a press in 150ms"
+  ],
+  "typeScale": 1.35,
+  "headingWeight": 650,
+  "headingCase": "none",
+  "contentMeasure": 78,
+  "maxWidth": 1180,
+  "colors": {
+    "background": "#f1f2f4",
+    "surface": "#ffffff",
+    "text": "#17181c",
+    "accent": "#c8125f",
+    "secondary": "#1c2230",
+    "gradient": {
+      "angle": 180,
+      "from": "#ecd7e2",
+      "to": "#e5afc7"
     },
-    "variantDefaults": {
-      "hero": "left column: display headline, one line of lede at most, the",
-      "tool": "one bounded surface card; the preview frame is the card's la",
-      "nav": "mark and wordmark left, links grouped right, no divider rule"
-    },
-    "aestheticDirection": "crop-frame edit bay",
-    "customDialect": {
-      "space": {
-        "related": 1,
-        "group": 1.15,
-        "section": 1.2
-      },
-      "displayFloorBoost": 1.1,
-      "textureOpacity": 0,
-      "motion": {
-        "duration": 0.9,
-        "distance": 1,
-        "ease": "cubic-bezier(0.3,0,0.2,1)"
-      }
-    },
-    "firstScreenBrief": "",
-    "brandVoice": {
-      "headline": "Your picture, YouTube-shaped.",
-      "lede": "Drop any image and download a 1280 x 720 thumbnail in seconds — it never leaves your device."
-    },
-    "signatureObject": "",
-    "subjectInventory": []
+    "font": "'Figtree','Segoe UI',sans-serif",
+    "headingFont": "'Chivo','Trebuchet MS',sans-serif"
   },
+  "variantDefaults": {
+    "hero": "one compact line that reads as the page's title, centred",
+    "tool": "white bench: ink 16:9 viewfinder with raspberry corner marks",
+    "cards": "plain titled rows with a sentence each, no icon tiles",
+    "actions": "one quiet band whose single action returns to the tool"
+  },
+  "aestheticDirection": "viewfinder grey",
+  "customDialect": {
+    "space": {
+      "related": 1,
+      "group": 1.1,
+      "section": 1.15
+    },
+    "headingTracking": "-0.01em",
+    "displayFloorBoost": 1,
+    "textureOpacity": 0,
+    "motion": {
+      "duration": 0.6,
+      "distance": 1,
+      "ease": "cubic-bezier(0.3,0,0.2,1)"
+    }
+  },
+  "firstScreenBrief": "",
+  "brandVoice": {
+    "headline": "Whatever shape it came in, it leaves 16:9.",
+    "lede": "Drop a picture, see exactly what YouTube will show, and download a 1280×720 file with its size shown."
+  },
+  "signatureObject": "",
+  "subjectInventory": []
+},
   "composition": {
+  "root": {
+    "type": "shell",
+    "children": [
+      {
+        "type": "nav"
+      },
+      {
+        "type": "hero",
+        "variant": "one compact line that reads as the tool's title, centred, no",
+        "emphasis": "lead"
+      },
+      {
+        "type": "tool",
+        "variant": "white bench on viewing grey: ink 16:9 viewfinder with four r",
+        "capability": "resize-1280x720",
+        "motion": "preview fades in with a 4px rise; the progress bar fills wit"
+      },
+      {
+        "type": "prose",
+        "variant": "steps list with numbers at text size, each step with its hea",
+        "source": "how-to"
+      },
+      {
+        "type": "table",
+        "variant": "real table with tabular figures and a full-width caption",
+        "source": "file-types"
+      },
+      {
+        "type": "cards",
+        "variant": "five plain titled rows, no icon tiles",
+        "source": "where-it-shows"
+      },
+      {
+        "type": "cards",
+        "variant": "four plain titled rows",
+        "source": "design"
+      },
+      {
+        "type": "cards",
+        "variant": "four plain titled rows, problem as the heading",
+        "source": "fixes"
+      },
+      {
+        "type": "cards",
+        "variant": "five plain titled rows, the independent-site line linking to",
+        "source": "limits"
+      },
+      {
+        "type": "actions",
+        "variant": "quiet band with one action that returns to the tool on this",
+        "source": "closing",
+        "label": "Resize a thumbnail now"
+      },
+      {
+        "type": "footer"
+      }
+    ]
+  }
+},
+  "routeCompositions": {
+  "/": {
     "root": {
       "type": "shell",
       "children": [
@@ -309,107 +449,43 @@
           "type": "nav"
         },
         {
-          "type": "row",
-          "children": [
-            {
-              "type": "group",
-              "span": 5,
-              "children": [
-                {
-                  "type": "hero",
-                  "variant": "headline and one-sentence lede over a 16:9 sample picture dr",
-                  "emphasis": "lead"
-                },
-                {
-                  "type": "media",
-                  "variant": "16:9 crop-frame card with corner marks, sample thumbnail pic",
-                  "source": "how-it-works",
-                  "motion": "corner marks draw in once on load, 0.4s, static after"
-                }
-              ]
-            },
-            {
-              "type": "group",
-              "span": 7,
-              "children": [
-                {
-                  "type": "tool",
-                  "variant": "one bounded edit-bay card: drop zone, fit crop/pad toggle be",
-                  "capability": "resize-thumbnail",
-                  "motion": "preview fills the frame as soon as the file is read"
-                }
-              ]
-            }
-          ]
+          "type": "hero",
+          "variant": "one compact title line, centred",
+          "emphasis": "lead"
         },
         {
-          "type": "row",
-          "children": [
-            {
-              "type": "group",
-              "span": 5,
-              "children": [
-                {
-                  "type": "steps",
-                  "variant": "three numbered steps set as plain rows, no cards",
-                  "source": "how-it-works"
-                }
-              ]
-            },
-            {
-              "type": "group",
-              "span": 7,
-              "children": [
-                {
-                  "type": "table",
-                  "variant": "two-column spec table with header row, tabular numerals",
-                  "source": "official-thumbnail-specs",
-                  "mobilePresentation": "cards"
-                }
-              ]
-            }
-          ]
+          "type": "tool",
+          "variant": "white bench: ink 16:9 viewfinder left, rail of filename, fit",
+          "capability": "resize-1280x720"
         },
         {
-          "type": "row",
-          "children": [
-            {
-              "type": "group",
-              "span": 6,
-              "children": [
-                {
-                  "type": "cards",
-                  "variant": "three tiles, each drawn as a small 16:9 diagram: cropped fil",
-                  "source": "fit-options"
-                }
-              ]
-            },
-            {
-              "type": "group",
-              "span": 6,
-              "children": [
-                {
-                  "type": "prose",
-                  "variant": "reading column with a 16:9 section-media figure under it",
-                  "source": "why-1280x720"
-                }
-              ]
-            }
-          ]
+          "type": "prose",
+          "source": "how-to"
         },
         {
-          "type": "media",
-          "source": "start-now"
+          "type": "table",
+          "source": "file-types"
+        },
+        {
+          "type": "cards",
+          "source": "where-it-shows"
+        },
+        {
+          "type": "cards",
+          "source": "design"
+        },
+        {
+          "type": "cards",
+          "source": "fixes"
+        },
+        {
+          "type": "cards",
+          "source": "limits"
         },
         {
           "type": "actions",
-          "variant": "one quiet closing band, single action anchoring back to the",
-          "source": "start-now"
-        },
-        {
-          "type": "faq",
-          "variant": "plain question rows, one answer each",
-          "source": "faq"
+          "source": "closing",
+          "label": "Resize a thumbnail now"
         },
         {
           "type": "footer"
@@ -417,475 +493,1116 @@
       ]
     }
   },
-  "routeCompositions": {
-    "/contact/": {
-      "root": {
-        "type": "shell",
-        "children": [
-          {
-            "type": "nav"
-          },
-          {
-            "type": "hero",
-            "emphasis": "lead"
-          },
-          {
-            "type": "row",
-            "children": [
-              {
-                "type": "group",
-                "span": 5,
-                "children": [
-                  {
-                    "type": "prose",
-                    "source": "what-to-write"
-                  },
-                  {
-                    "type": "cards",
-                    "variant": "three quiet rows naming the three kinds of message",
-                    "source": "what-to-write"
-                  }
-                ]
-              }
-            ]
-          },
-          {
-            "type": "row",
-            "children": [
-              {
-                "type": "group",
-                "span": 6,
-                "children": [
-                  {
-                    "type": "prose",
-                    "source": "what-to-expect"
-                  }
-                ]
-              },
-              {
-                "type": "group",
-                "span": 6,
-                "children": [
-                  {
-                    "type": "prose",
-                    "source": "what-we-cannot-help-with"
-                  }
-                ]
-              }
-            ]
-          },
-          {
-            "type": "actions",
-            "variant": "one quiet band returning to the tool"
-          },
-          {
-            "type": "footer"
-          }
-        ]
-      }
-    },
-    "/": {
-      "root": {
-        "type": "shell",
-        "children": [
-          {
-            "type": "nav"
-          },
-          {
-            "type": "row",
-            "children": [
-              {
-                "type": "group",
-                "span": 5,
-                "children": [
-                  {
-                    "type": "hero",
-                    "variant": "headline and one-sentence lede over a 16:9 sample picture dr",
-                    "emphasis": "lead"
-                  },
-                  {
-                    "type": "media",
-                    "variant": "16:9 crop-frame card with corner marks, sample thumbnail pic",
-                    "source": "how-it-works",
-                    "motion": "corner marks draw in once on load, 0.4s, static after"
-                  }
-                ]
-              },
-              {
-                "type": "group",
-                "span": 7,
-                "children": [
-                  {
-                    "type": "tool",
-                    "variant": "one bounded edit-bay card: drop zone, fit crop/pad toggle be",
-                    "capability": "resize-thumbnail",
-                    "motion": "preview fills the frame as soon as the file is read"
-                  }
-                ]
-              }
-            ]
-          },
-          {
-            "type": "row",
-            "children": [
-              {
-                "type": "group",
-                "span": 5,
-                "children": [
-                  {
-                    "type": "steps",
-                    "variant": "three numbered steps set as plain rows, no cards",
-                    "source": "how-it-works"
-                  }
-                ]
-              },
-              {
-                "type": "group",
-                "span": 7,
-                "children": [
-                  {
-                    "type": "table",
-                    "variant": "two-column spec table with header row, tabular numerals",
-                    "source": "official-thumbnail-specs",
-                    "mobilePresentation": "cards"
-                  }
-                ]
-              }
-            ]
-          },
-          {
-            "type": "row",
-            "children": [
-              {
-                "type": "group",
-                "span": 6,
-                "children": [
-                  {
-                    "type": "cards",
-                    "variant": "three tiles, each drawn as a small 16:9 diagram: cropped fil",
-                    "source": "fit-options"
-                  }
-                ]
-              },
-              {
-                "type": "group",
-                "span": 6,
-                "children": [
-                  {
-                    "type": "prose",
-                    "variant": "reading column with a 16:9 section-media figure under it",
-                    "source": "why-1280x720"
-                  }
-                ]
-              }
-            ]
-          },
-          {
-            "type": "media",
-            "source": "start-now"
-          },
-          {
-            "type": "actions",
-            "variant": "one quiet closing band, single action anchoring back to the",
-            "source": "start-now"
-          },
-          {
-            "type": "faq",
-            "variant": "plain question rows, one answer each",
-            "source": "faq"
-          },
-          {
-            "type": "footer"
-          }
-        ]
-      }
+  "/youtube-thumbnail-size/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "hero",
+          "variant": "the page title with its one-sentence intro naming 1280×720 a",
+          "emphasis": "lead"
+        },
+        {
+          "type": "table",
+          "variant": "spec table with tabular figures and a code-drawn 16:9 frame",
+          "source": "dimensions"
+        },
+        {
+          "type": "table",
+          "variant": "file size table, the 2 MB row emphasised",
+          "source": "file-size"
+        },
+        {
+          "type": "prose",
+          "variant": "three short paragraphs, each beside a code-drawn frame showi",
+          "source": "fit"
+        },
+        {
+          "type": "table",
+          "variant": "YouTube versus TikTok comparison",
+          "source": "platform"
+        },
+        {
+          "type": "actions",
+          "variant": "a link into the home tool",
+          "source": "closing",
+          "label": "Resize a thumbnail now"
+        },
+        {
+          "type": "footer"
+        }
+      ]
     }
   },
-  "capabilities": [
-    {
-      "id": "resize-thumbnail",
-      "title": "Resize my thumbnail",
-      "summary": "Resizes the visitor's image to 1280x720 (or a chosen size) with crop or pad fit, entirely in the browser, and hands back a JPG, PNG or WebP download.",
-      "operation": "file-transform",
-      "params": {
-        "targetMimeType": "image/jpeg",
-        "targetExtension": "jpeg",
-        "maxInputBytes": 26214400
-      },
-      "execution": "client",
-      "privacy": "in-browser",
-      "privacyNote": "Everything runs in your browser. Your image is never uploaded to a server.",
-      "inputs": [
+  "/resize-image-for-youtube-thumbnail/": {
+    "root": {
+      "type": "shell",
+      "children": [
         {
-          "id": "source",
-          "kind": "file",
-          "label": "Drop the image to resize here, or choose a file",
-          "required": true,
-          "accept": [
-            "image/jpeg",
-            "image/png",
-            "image/webp"
+          "type": "nav"
+        },
+        {
+          "type": "hero",
+          "variant": "the page title with a one-sentence intro linking to the tool",
+          "emphasis": "lead"
+        },
+        {
+          "type": "steps",
+          "source": "steps"
+        },
+        {
+          "type": "cards",
+          "variant": "three cards, each with the same sample photo set in code as",
+          "source": "fit-choices"
+        },
+        {
+          "type": "cards",
+          "variant": "problem as the heading",
+          "source": "fixes"
+        },
+        {
+          "type": "prose",
+          "variant": "a short paragraph naming the home tool with a link",
+          "source": "fastest-way"
+        },
+        {
+          "type": "actions",
+          "variant": "a link into the home tool",
+          "source": "closing",
+          "label": "Resize a thumbnail now"
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  },
+  "/about/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "hero",
+          "variant": "the page title with the site's one-sentence intro",
+          "emphasis": "lead"
+        },
+        {
+          "type": "steps",
+          "variant": "four plain numbered steps",
+          "source": "how-a-result-is-made"
+        },
+        {
+          "type": "cards",
+          "variant": "titled rows",
+          "source": "limits"
+        },
+        {
+          "type": "cards",
+          "variant": "titled rows",
+          "source": "what-it-leaves-out"
+        },
+        {
+          "type": "table",
+          "variant": "spec, source and date read, with real external links",
+          "source": "how-we-check-specs"
+        },
+        {
+          "type": "prose",
+          "variant": "two sentences with the contact page linked",
+          "source": "who-runs-it"
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  },
+  "/gta-vi-game-awards/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "hero",
+          "variant": "the page title with the lead paragraph stating eight of nine",
+          "emphasis": "lead"
+        },
+        {
+          "type": "table",
+          "variant": "nine rows, result column with won or lost stated in words",
+          "source": "every-category"
+        },
+        {
+          "type": "cards",
+          "variant": "titled rows",
+          "source": "firsts-for-rockstar"
+        },
+        {
+          "type": "timeline",
+          "variant": "four dated entries",
+          "source": "road-to-the-show"
+        },
+        {
+          "type": "prose",
+          "variant": "paragraphs with internal links",
+          "source": "cover-the-show"
+        },
+        {
+          "type": "actions",
+          "variant": "a link into the home tool, preset for 1280×720",
+          "source": "make-the-cover",
+          "label": "Resize a 16:9 cover now"
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  },
+  "/contact/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "hero",
+          "variant": "the page title with one line saying what a reply covers",
+          "emphasis": "lead"
+        },
+        {
+          "type": "form",
+          "variant": "one bounded panel: name, email, message, a primary Send butt",
+          "capability": "contact-message",
+          "children": [
+            {
+              "type": "input",
+              "label": "Your name",
+              "name": "name",
+              "placeholder": "Your name",
+              "required": true,
+              "inputType": "text"
+            },
+            {
+              "type": "input",
+              "label": "Email",
+              "name": "email",
+              "placeholder": "you@example.com",
+              "required": true,
+              "inputType": "email"
+            },
+            {
+              "type": "textarea",
+              "label": "What went wrong or what you need",
+              "name": "message",
+              "placeholder": "Include the image size you started from",
+              "required": true
+            }
           ]
-        }
-      ],
-      "outputs": [
-        {
-          "kind": "file",
-          "label": "Your 1280 x 720 thumbnail",
-          "downloadName": "thumbnail-1280x720.{ext}",
-          "mimeType": "image/jpeg"
-        }
-      ],
-      "states": {
-        "idle": "empty 16:9 preview frame with corner crop marks and a large drop zone; 1280x720",
-        "working": "the frame shows 'Reading your image…' for well under a second; no fake progress",
-        "success": "the resized picture fills the frame; a line beside it shows the new dimensions a",
-        "error": "an inline message names the problem (unsupported or unreadable file) and the drop zone stays usable",
-        "empty": "no result stands in before input; the frame is the tool's own empty state, not a fake result"
-      },
-      "validation": [
-        {
-          "id": "file-type",
-          "rule": "file must be image/jpeg, image/png or image/webp",
-          "message": "That file type does not work here — use a JPG, PNG or WebP image."
         },
         {
-          "id": "file-readable",
-          "rule": "the browser must be able to decode the file",
-          "message": "This image could not be read. Try the original file."
-        }
-      ],
-      "limits": {
-        "maxInputBytes": 52428800,
-        "notes": "any resolution in; output fixed at the chosen preset"
-      },
-      "telemetry": [
-        "resize-thumbnail-run"
-      ]
-    }
-  ],
-  "toolSpecs": [],
-  "runtimeRequirements": {
-    "requiresCapability": true,
-    "requiredCapabilityOperations": [
-      "file-transform"
-    ],
-    "requiresAuth": false,
-    "requiresBilling": false
-  },
-  "publicSalesAllowed": false,
-  "runtimePrivacy": {
-    "analytics": "aggregate",
-    "requiresConsent": false
-  },
-  "demandSelectionHash": "5006f4dd8718fe9b7e2c42819eab769da30db88e53ff677e723bd107dccf6129",
-  "assetPlan": [
-    {
-      "path": "/images/entities/yt-spec-resolution.svg",
-      "subject": "Recommended resolution, videos",
-      "purpose": "",
-      "alt": "Recommended resolution, videos",
-      "source": "ai-generated-original",
-      "sourcePage": null,
-      "license": "ai-generated-original",
-      "attribution": "",
-      "kind": "decorative",
-      "role": "entity-icon",
-      "route": null,
-      "sectionId": null,
-      "recordKey": "yt-spec-resolution",
-      "generatedSvg": null,
-      "generationPrompt": null,
-      "fallbackQuery": null
-    },
-    {
-      "path": "/images/entities/yt-spec-min-width.svg",
-      "subject": "Minimum size, videos",
-      "purpose": "",
-      "alt": "Minimum size, videos",
-      "source": "ai-generated-original",
-      "sourcePage": null,
-      "license": "ai-generated-original",
-      "attribution": "",
-      "kind": "decorative",
-      "role": "entity-icon",
-      "route": null,
-      "sectionId": null,
-      "recordKey": "yt-spec-min-width",
-      "generatedSvg": null,
-      "generationPrompt": null,
-      "fallbackQuery": null
-    },
-    {
-      "path": "/images/entities/yt-spec-aspect.svg",
-      "subject": "Aspect ratio, videos",
-      "purpose": "",
-      "alt": "Aspect ratio, videos",
-      "source": "ai-generated-original",
-      "sourcePage": null,
-      "license": "ai-generated-original",
-      "attribution": "",
-      "kind": "decorative",
-      "role": "entity-icon",
-      "route": null,
-      "sectionId": null,
-      "recordKey": "yt-spec-aspect",
-      "generatedSvg": null,
-      "generationPrompt": null,
-      "fallbackQuery": null
-    },
-    {
-      "path": "/images/entities/yt-spec-shorts.svg",
-      "subject": "Shorts thumbnail",
-      "purpose": "",
-      "alt": "Shorts thumbnail",
-      "source": "ai-generated-original",
-      "sourcePage": null,
-      "license": "ai-generated-original",
-      "attribution": "",
-      "kind": "decorative",
-      "role": "entity-icon",
-      "route": null,
-      "sectionId": null,
-      "recordKey": "yt-spec-shorts",
-      "generatedSvg": null,
-      "generationPrompt": null,
-      "fallbackQuery": null
-    },
-    {
-      "path": "/images/entities/yt-spec-formats.svg",
-      "subject": "Accepted formats",
-      "purpose": "",
-      "alt": "Accepted formats",
-      "source": "ai-generated-original",
-      "sourcePage": null,
-      "license": "ai-generated-original",
-      "attribution": "",
-      "kind": "decorative",
-      "role": "entity-icon",
-      "route": null,
-      "sectionId": null,
-      "recordKey": "yt-spec-formats",
-      "generatedSvg": null,
-      "generationPrompt": null,
-      "fallbackQuery": null
-    },
-    {
-      "path": "/images/entities/yt-spec-filesize.svg",
-      "subject": "File size limit",
-      "purpose": "",
-      "alt": "File size limit",
-      "source": "ai-generated-original",
-      "sourcePage": null,
-      "license": "ai-generated-original",
-      "attribution": "",
-      "kind": "decorative",
-      "role": "entity-icon",
-      "route": null,
-      "sectionId": null,
-      "recordKey": "yt-spec-filesize",
-      "generatedSvg": null,
-      "generationPrompt": null,
-      "fallbackQuery": null
-    },
-    {
-      "path": "/images/entities/yt-spec-default-preset.svg",
-      "subject": "Default preset on this page",
-      "purpose": "",
-      "alt": "Default preset on this page",
-      "source": "ai-generated-original",
-      "sourcePage": null,
-      "license": "ai-generated-original",
-      "attribution": "",
-      "kind": "decorative",
-      "role": "entity-icon",
-      "route": null,
-      "sectionId": null,
-      "recordKey": "yt-spec-default-preset",
-      "generatedSvg": null,
-      "generationPrompt": null,
-      "fallbackQuery": null
-    }
-  ],
-  "recipeCss": ":root{--background:#0f1613;--surface:#1a241f;--surface-2:#232f29;--text:#eef4ef;--text-dim:#a7b5ac;--accent:#ff5346;--secondary:#f5c544;--accent-text:#ff8a7d;--on-accent:#2a0b06;--radius:10px;--container:1180px;}html{background:var(--background);color:var(--text);font-family:'Instrument Sans','Segoe UI',sans-serif;font-size:17px;line-height:1.55;}h1,h2,h3{font-family:'Bricolage Grotesque','Trebuchet MS',sans-serif;font-weight:600;letter-spacing:-0.015em;text-wrap:balance;}p,li,figcaption{text-wrap:pretty;}img{display:block;max-width:100%;}a{color:var(--secondary);text-decoration:underline;text-underline-offset:2px;}h1{font-size:44px;}h2{font-size:30px;}h3{font-size:22px;}.small{font-size:14px;}.container{max-width:var(--container);margin:0 auto;padding:0 24px;}.bar{background:#151f1a;}.bar .container{display:flex;align-items:center;justify-content:space-between;min-height:64px;gap:24px;}.wordmark{display:flex;align-items:center;gap:10px;color:var(--text);text-decoration:none;font-family:'Bricolage Grotesque',sans-serif;font-weight:600;font-size:22px;}.wordmark svg{width:30px;height:30px;}nav.main{display:flex;align-items:center;gap:20px;}nav.main a{color:var(--text-dim);text-decoration:none;font-size:17px;padding:8px 2px;}nav.main a:hover{color:var(--text);}a:focus-visible,nav.main a:focus-visible{outline:2px solid var(--secondary);outline-offset:2px;}.first{display:grid;grid-template-columns:5fr 7fr;gap:40px;padding:48px 0 56px;align-items:start;}.first>*{min-width:0;}.hero h1{line-height:1.12;}.hero .lede{color:var(--text-dim);margin:14px 0 28px;max-width:34ch;}.sample figure{position:relative;border-radius:var(--radius);overflow:hidden;aspect-ratio:16/9;background:var(--surface);}.sample img{width:100%;height:100%;object-fit:cover;}.corner{position:absolute;width:18px;height:18px;border:2px solid var(--accent);}.c-tl{top:10px;left:10px;border-right:0;border-bottom:0;}.c-tr{top:10px;right:10px;border-left:0;border-bottom:0;}.c-bl{bottom:10px;left:10px;border-right:0;border-top:0;}.c-br{bottom:10px;right:10px;border-left:0;border-top:0;}.sample figcaption{font-size:14px;color:var(--text-dim);margin-top:8px;}.tool{background:var(--surface);border-radius:var(--radius);padding:24px;display:flex;flex-direction:column;gap:16px;}.drop{position:relative;border:2px dashed #6a7d72;border-radius:var(--radius);background:var(--surface-2);min-height:120px;display:flex;align-items:center;justify-content:center;gap:12px;cursor:pointer;transition:border-color .15s ease,background-color .15s ease;}.drop:hover,.drop:focus-within,.drop.dragover{border-color:var(--accent);background:#2a3730;}.drop input{position:absolute;inset:0;opacity:0;cursor:pointer;width:100%;height:100%;}.drop .pick{pointer-events:none;display:inline-flex;align-items:center;gap:10px;font-weight:600;color:var(--text);}.drop .pick svg{width:22px;height:22px;}.drop small{pointer-events:none;color:var(--text-dim);}.preview{position:relative;border-radius:var(--radius);overflow:hidden;aspect-ratio:16/9;background:var(--surface-2);display:flex;align-items:center;justify-content:center;}.preview img{width:100%;height:100%;object-fit:contain;opacity:0;transition:opacity .25s ease;}.preview .placeholder{color:var(--text-dim);font-size:17px;display:flex;flex-direction:column;align-items:center;gap:8px;text-align:center;padding:16px;}.preview .placeholder .dims{font-variant-numeric:tabular-nums;color:var(--text);font-weight:600;font-size:22px;}[data-state=\"result\"] .preview img{opacity:1;}[data-state=\"result\"] .preview .placeholder{display:none;}.opts{display:grid;grid-template-columns:1fr 1fr;gap:16px;}fieldset.fit{border:0;display:flex;gap:8px;}fieldset.fit legend{font-size:14px;color:var(--text-dim);margin-bottom:6px;}.fit label{flex:1;display:flex;align-items:center;justify-content:center;min-height:44px;border:1px solid #6a7d72;border-radius:var(--radius);cursor:pointer;color:var(--text-dim);font-weight:500;transition:background-color .15s ease,border-color .15s ease,color .15s ease;}.fit input{position:absolute;opacity:0;}.fit label:hover{background:#2a3730;color:var(--text);}.fit input:checked+span{color:var(--text);}.fit label:has(input:checked){border:2px solid var(--accent);color:var(--text);background:#2a3730;}.fit label:focus-within{outline:2px solid var(--secondary);outline-offset:2px;}.field label{display:block;font-size:14px;color:var(--text-dim);margin-bottom:6px;}.select-wrap{position:relative;}.select-wrap select{width:100%;appearance:none;-webkit-appearance:none;background:var(--surface-2);color:var(--text);border:1px solid #6a7d72;border-radius:var(--radius);min-height:44px;padding:0 36px 0 12px;font:inherit;cursor:pointer;}.select-wrap::after{content:'';position:absolute;right:14px;top:50%;width:8px;height:8px;border-right:2px solid var(--text-dim);border-bottom:2px solid var(--text-dim);transform:translateY(-70%) rotate(45deg);pointer-events:none;}.select-wrap select:hover{background:#2a3730;border-color:var(--text-dim);}.select-wrap select:focus-visible{outline:2px solid var(--secondary);outline-offset:1px;}.err{display:none;gap:10px;align-items:center;background:#3a2320;border-radius:var(--radius);padding:10px 14px;font-size:17px;}[data-state=\"error\"] .err{display:flex;}.err .retry{color:var(--secondary);background:none;border:0;font:inherit;font-size:17px;text-decoration:underline;cursor:pointer;padding:8px;min-height:24px;}.err .retry:hover{color:#ffd66b;}.err .retry:focus-visible{outline:2px solid var(--secondary);outline-offset:2px;}.primary{min-height:48px;border-radius:var(--radius);font:inherit;font-weight:600;font-size:17px;background:var(--accent);color:var(--on-accent);cursor:pointer;transition:background-color .15s ease;border:1px solid transparent;}.primary:hover{background:#ff6b5e;}.primary:active{background:#c22f22;}.primary:focus-visible{outline:2px solid var(--secondary);outline-offset:2px;}[data-state=\"ready\"] .primary{background:#6e4a46;color:#f4dbd7;border-color:#8f5f5a;cursor:not-allowed;}[data-state=\"ready\"] .primary:hover{background:#6e4a46;}[data-state=\"working\"] .primary{background:#c22f22;color:#ffe3df;}[data-state=\"result\"] .primary{background:var(--accent);}.primary .not-ready{display:none;}[data-state=\"ready\"] .primary .not-ready{display:inline;}.primary .working,.primary .result{display:none;}[data-state=\"working\"] .primary .working{display:inline;}[data-state=\"result\"] .primary .result{display:inline;}.status{display:none;align-items:center;gap:10px;font-size:17px;}[data-state=\"working\"] .status,[data-state=\"result\"] .status{display:flex;}.status .filesize{font-variant-numeric:tabular-nums;color:var(--secondary);}.spin{width:16px;height:16px;border:2px solid #6a7d72;border-top-color:var(--accent);border-radius:50%;animation:sp .8s linear infinite;display:none;}[data-state=\"working\"] .spin{display:block;}@keyframes sp{to{transform:rotate(360deg);}}.section{padding:56px 0;}.section h2{margin-bottom:20px;}.two{display:grid;grid-template-columns:5fr 7fr;gap:40px;align-items:start;}.two>*{min-width:0;}.steps{list-style:none;display:flex;flex-direction:column;gap:16px;}.steps li{display:flex;gap:14px;}.steps .n{color:var(--accent-text);font-weight:600;font-variant-numeric:tabular-nums;}.steps p{color:var(--text-dim);}table{width:100%;border-collapse:collapse;background:var(--surface);border-radius:var(--radius);overflow:hidden;}th,td{padding:12px 16px;text-align:left;font-variant-numeric:tabular-nums;font-size:17px;}thead th{border-bottom:2px solid #6a7d72;color:var(--text-dim);font-weight:500;font-size:14px;}tbody tr+tr td{border-top:1px solid #243029;}.closing{background:var(--surface);border-radius:var(--radius);padding:40px;display:flex;flex-direction:column;gap:18px;align-items:flex-start;}.closing .btn{display:inline-flex;align-items:center;min-height:48px;padding:0 28px;border-radius:var(--radius);background:var(--accent);color:var(--on-accent);font-weight:600;text-decoration:none;transition:background-color .15s ease;}.closing .btn:hover{background:#ff6b5e;}.closing .btn:active{background:#c22f22;}.closing .btn:focus-visible{outline:2px solid var(--secondary);outline-offset:2px;}footer.site{background:#151f1a;padding:36px 0;margin-top:24px;}footer .cols{display:flex;gap:64px;flex-wrap:wrap;}footer h3{font-size:17px;color:var(--text-dim);font-weight:500;margin-bottom:10px;}footer ul{list-style:none;display:flex;flex-direction:column;gap:8px;}footer a{color:var(--text-dim);text-decoration:none;font-size:17px;}footer a:hover{color:var(--text);}footer .note{margin-top:28px;font-size:14px;color:var(--text-dim);max-width:70ch;}@media (max-width:900px){.first{display:flex;flex-direction:column;gap:24px;padding:28px 0 40px;}.tool{order:-1;}.two{grid-template-columns:1fr;gap:24px;}footer .cols{gap:32px;}}@media (max-width:520px){.opts{grid-template-columns:1fr;}.tool{padding:16px;}}@media (prefers-reduced-motion:reduce){*{animation-duration:.01ms!important;transition-duration:.01ms!important;}}",
-  "qualityContractVersion": "site-factory-v2.1@2.1.0",
-  "runtimeCapabilityTruth": {
-    "executableCapabilityIds": [
-      "resize-thumbnail"
-    ],
-    "authE2E": false,
-    "billingE2E": false,
-    "backendMode": "WORKER_REQUIRED"
-  },
-  "fontLinks": [
-    "https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;700&display=swap",
-    "https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;700&display=swap"
-  ],
-  "ogImage": null,
-  "brandLogo": "/brand/logo.svg",
-  "footerGroups": [
-    {
-      "title": "Tool",
-      "links": [
-        {
-          "label": "Resize a thumbnail",
-          "href": "/"
+          "type": "cards",
+          "variant": "titled rows",
+          "source": "what-to-write"
         },
         {
-          "label": "Thumbnail size guide",
-          "href": "/youtube-thumbnail-size/"
+          "type": "cards",
+          "variant": "titled rows",
+          "source": "what-we-cannot-help-with"
         },
         {
-          "label": "Resize for Thumbnail",
-          "href": "/resize-image-for-youtube-thumbnail/"
-        },
-        {
-          "label": "GTA 6 Game Awards",
-          "href": "/gta-vi-game-awards/"
-        }
-      ]
-    },
-    {
-      "title": "Support",
-      "links": [
-        {
-          "label": "Contact",
-          "href": "/contact/"
-        },
-        {
-          "label": "About",
-          "href": "/about/"
-        }
-      ]
-    },
-    {
-      "title": "Legal",
-      "links": [
-        {
-          "label": "Privacy",
-          "href": "/privacy/"
-        },
-        {
-          "label": "Terms",
-          "href": "/terms/"
-        },
-        {
-          "label": "Cookies",
-          "href": "/cookies/"
+          "type": "footer"
         }
       ]
     }
-  ],
-  "footerNote": "Thumbnail Resizer is an independent tool and is not affiliated with, endorsed by, or connected to YouTube or Google. It is free, runs in your browser, and shows no tracking cookies.",
-  "attribution": false,
-  "analyticsTags": {
-    "ga4": "G-BGGRKK2GT6",
-    "clarity": "zqv8dvyay1",
-    "cloudflare": "ec6d8bf23dd544128e21072f29c28c9c",
-    "gtm": "GTM-KQMX3NZ4",
-    "plausible": {
-      "src": "https://plausible.shipsolo.io/js/script.js",
-      "domain": "thumbnailresizer.app"
+  },
+  "/privacy/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "hero",
+          "variant": "the page title",
+          "emphasis": "lead"
+        },
+        {
+          "type": "prose",
+          "source": "images"
+        },
+        {
+          "type": "prose",
+          "source": "contact"
+        },
+        {
+          "type": "prose",
+          "source": "cookies"
+        },
+        {
+          "type": "prose",
+          "source": "rights"
+        },
+        {
+          "type": "prose",
+          "source": "closing"
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  },
+  "/terms/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "hero",
+          "variant": "the page title",
+          "emphasis": "lead"
+        },
+        {
+          "type": "prose",
+          "source": "the-service"
+        },
+        {
+          "type": "prose",
+          "source": "no-warranty"
+        },
+        {
+          "type": "prose",
+          "source": "third-parties"
+        },
+        {
+          "type": "prose",
+          "source": "changes"
+        },
+        {
+          "type": "prose",
+          "source": "closing"
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  },
+  "/cookies/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "hero",
+          "variant": "the page title",
+          "emphasis": "lead"
+        },
+        {
+          "type": "prose",
+          "source": "what-the-site-sets"
+        },
+        {
+          "type": "prose",
+          "source": "what-is-kept"
+        },
+        {
+          "type": "prose",
+          "source": "advertising"
+        },
+        {
+          "type": "prose",
+          "source": "your-choices"
+        },
+        {
+          "type": "footer"
+        }
+      ]
     }
   }
+},
+  "capabilities": [
+  {
+    "id": "contact-message",
+    "title": "Contact message",
+    "summary": "Validates and trims the contact form's fields in the browser and hands the message to the site's contact handler",
+    "operation": "text-transform",
+    "params": {
+      "pipeline": [
+        "trim",
+        "collapse-whitespace"
+      ],
+      "sourceInput": "message"
+    },
+    "execution": "client",
+    "privacy": "in-browser",
+    "privacyNote": "Your message is used only to reply to you.",
+    "inputs": [
+      {
+        "id": "name",
+        "kind": "text",
+        "label": "Your name",
+        "required": true
+      },
+      {
+        "id": "email",
+        "kind": "text",
+        "label": "Email",
+        "required": true
+      },
+      {
+        "id": "message",
+        "kind": "text",
+        "label": "What went wrong or what you need",
+        "required": true
+      }
+    ],
+    "outputs": [
+      {
+        "kind": "text",
+        "label": "Status line"
+      }
+    ],
+    "states": {
+      "idle": "Send button not ready, reading Add a message first",
+      "working": "Sending your message…",
+      "success": "Your message was sent. You will hear back within two working days.",
+      "error": "That did not send. Check the email address and try again.",
+      "empty": "no message yet"
+    },
+    "validation": [
+      {
+        "id": "email",
+        "rule": "required and contains @",
+        "message": "Enter an email address we can reply to"
+      },
+      {
+        "id": "message",
+        "rule": "required, at least 10 characters after trimming",
+        "message": "Add a message first"
+      }
+    ],
+    "limits": {
+      "maxInputBytes": 65536,
+      "notes": "The message is sent by the site's data-shipsite-contact handler"
+    },
+    "telemetry": [
+      "contact-send"
+    ]
+  }
+],
+  "toolSpecs": [
+  {
+    "id": "resize-1280x720",
+    "title": "YouTube Thumbnail Resizer",
+    "jtbd": "Resize an uploaded image to a 1280×720 JPG, PNG or WebP file by cropping, padding or stretching it, and download the file with its size shown.",
+    "inputs": [
+      {
+        "id": "source",
+        "kind": "file",
+        "label": "Image file",
+        "placeholder": "Drop your image here",
+        "required": true,
+        "typical": {
+          "kind": "photo",
+          "profile": "a 12 MP phone JPEG or a 4K video still, 2-8 MB, any aspect ratio"
+        }
+      },
+      {
+        "id": "fit",
+        "kind": "select",
+        "label": "Fit method",
+        "required": true,
+        "options": [
+          {
+            "value": "crop",
+            "label": "Crop to fill 1280×720"
+          },
+          {
+            "value": "pad",
+            "label": "Pad with bars to 1280×720"
+          },
+          {
+            "value": "stretch",
+            "label": "Stretch to 1280×720"
+          }
+        ]
+      },
+      {
+        "id": "format",
+        "kind": "select",
+        "label": "Output format",
+        "required": true,
+        "options": [
+          {
+            "value": "jpg",
+            "label": "JPG"
+          },
+          {
+            "value": "png",
+            "label": "PNG"
+          },
+          {
+            "value": "webp",
+            "label": "WebP"
+          }
+        ]
+      }
+    ],
+    "output": {
+      "label": "A 1280×720 image file with its size",
+      "description": "The live preview sits in the 16:9 viewfinder ([data-tool-output]) showing the chosen fit; the primary button reads Download 1280×720 followed by the format; under it a line states 1280 × 720, the file"
+    },
+    "acceptance": [
+      {
+        "id": "crop-jpg",
+        "given": {
+          "fit": "crop",
+          "format": "jpg"
+        },
+        "expect": [],
+        "actions": [
+          {
+            "do": "upload",
+            "target": "source",
+            "fixture": "image-png"
+          },
+          {
+            "do": "wait-for",
+            "target": "[data-tool-output]",
+            "attr": "data-state",
+            "value": "ready",
+            "timeoutMs": 8000
+          },
+          {
+            "do": "assert-text",
+            "target": "[data-tool-output]",
+            "contains": "1280 × 720"
+          },
+          {
+            "do": "click",
+            "target": "@primary"
+          },
+          {
+            "do": "download",
+            "target": "Download 1280×720 JPG",
+            "type": "jpg"
+          }
+        ]
+      },
+      {
+        "id": "pad-webp",
+        "given": {
+          "fit": "pad",
+          "format": "webp"
+        },
+        "expect": [],
+        "actions": [
+          {
+            "do": "upload",
+            "target": "source",
+            "fixture": "image-png"
+          },
+          {
+            "do": "assert-attr",
+            "target": "[data-fit=pad]",
+            "attr": "aria-pressed",
+            "equals": "true"
+          },
+          {
+            "do": "click",
+            "target": "@primary"
+          },
+          {
+            "do": "download",
+            "target": "Download 1280×720 WebP",
+            "type": "webp"
+          }
+        ]
+      },
+      {
+        "id": "stretch-png",
+        "given": {
+          "fit": "stretch",
+          "format": "png"
+        },
+        "expect": [],
+        "actions": [
+          {
+            "do": "upload",
+            "target": "source",
+            "fixture": "image-png"
+          },
+          {
+            "do": "assert-attr",
+            "target": "[data-fit=stretch]",
+            "attr": "aria-pressed",
+            "equals": "true"
+          },
+          {
+            "do": "click",
+            "target": "@primary"
+          },
+          {
+            "do": "download",
+            "target": "Download 1280×720 PNG",
+            "type": "png"
+          }
+        ]
+      },
+      {
+        "id": "not-an-image",
+        "given": {
+          "fit": "crop",
+          "format": "jpg"
+        },
+        "expect": [
+          {
+            "kind": "contains",
+            "value": "JPG, PNG or WebP"
+          }
+        ],
+        "files": {
+          "source": {
+            "name": "notes.txt",
+            "mimeType": "text/plain",
+            "base64": "aGVsbG8="
+          }
+        },
+        "expectedState": "error"
+      }
+    ],
+    "execution": "client",
+    "privacy": "in-browser",
+    "privacyNote": "The picture is read, resized on a canvas and encoded entirely in your browser. Nothing is uploaded."
+  }
+],
+  "runtimeRequirements": {"requiresCapability":true,"requiredCapabilityOperations":[],"toolPromises":["Resize an uploaded image to a 1280×720 JPG, PNG or WebP file by cropping, padding or stretching it, and download the file with its size shown."],"requiresAuth":false,"requiresBilling":false},
+  "publicSalesAllowed": false,
+  "freeFirstLaunch": null,
+  "runtimePrivacy": {"analytics":"aggregate","requiresConsent":false},
+  "demandSelectionHash": "e6f0d76c17cf0cc179986ecec3e44026ec2ef32e73b67727f23c283cda258d20",
+  "assetPlan": [
+  {
+    "path": "/images/sample-photo.png",
+    "subject": "A real photograph used as the tool's sample and shown three ways in the how-to section",
+    "purpose": "",
+    "alt": "A tall photograph of a person standing on a rocky coast at dusk, shown cropped to a wide frame",
+    "source": "https://images.pexels.com/photos/4125094/pexels-photo-4125094.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "sourcePage": "https://www.pexels.com/photo/photo-of-person-standing-on-sea-shore-4125094/",
+    "license": "pexels-license",
+    "attribution": "Erik Mclean via Pexels",
+    "kind": "decorative",
+    "role": "section-media",
+    "route": "/",
+    "sectionId": "how-to",
+    "recordKey": null,
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null,
+    "treatment": "Set to the column width inside the ink viewfinder with the four raspberry corner marks; no other frame"
+  },
+  {
+    "path": "/images/entities/jpg.svg",
+    "subject": "JPG",
+    "purpose": "",
+    "alt": "JPG",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "JPG",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/png.svg",
+    "subject": "PNG",
+    "purpose": "",
+    "alt": "PNG",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "PNG",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/webp.svg",
+    "subject": "WebP",
+    "purpose": "",
+    "alt": "WebP",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "WebP",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/yt-thumb-recommended.svg",
+    "subject": "Suggested size",
+    "purpose": "",
+    "alt": "Suggested size",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "yt-thumb-recommended",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/yt-thumb-min-width.svg",
+    "subject": "Minimum width",
+    "purpose": "",
+    "alt": "Minimum width",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "yt-thumb-min-width",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/yt-thumb-ratio.svg",
+    "subject": "Aspect ratio",
+    "purpose": "",
+    "alt": "Aspect ratio",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "yt-thumb-ratio",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/yt-thumb-surfaces.svg",
+    "subject": "Where it shows",
+    "purpose": "",
+    "alt": "Where it shows",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "yt-thumb-surfaces",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/yt-thumb-studio.svg",
+    "subject": "Where you change it",
+    "purpose": "",
+    "alt": "Where you change it",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "yt-thumb-studio",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/size-photo-png.svg",
+    "subject": "A photo saved as PNG",
+    "purpose": "",
+    "alt": "A photo saved as PNG",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "size-photo-png",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/size-flat-graphics.svg",
+    "subject": "Flat graphics or text on a plain colour",
+    "purpose": "",
+    "alt": "Flat graphics or text on a plain colour",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "size-flat-graphics",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/size-4k-frame.svg",
+    "subject": "A frame exported from a 4K video",
+    "purpose": "",
+    "alt": "A frame exported from a 4K video",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "size-4k-frame",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/size-noise.svg",
+    "subject": "Noise, grain and fine texture",
+    "purpose": "",
+    "alt": "Noise, grain and fine texture",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "size-noise",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/platform-shape.svg",
+    "subject": "Shape",
+    "purpose": "",
+    "alt": "Shape",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "platform-shape",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/platform-published.svg",
+    "subject": "Published size",
+    "purpose": "",
+    "alt": "Published size",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "platform-published",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/platform-set.svg",
+    "subject": "Where you set it",
+    "purpose": "",
+    "alt": "Where you set it",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "platform-set",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/platform-grid.svg",
+    "subject": "On a profile grid",
+    "purpose": "",
+    "alt": "On a profile grid",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "platform-grid",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/crop.svg",
+    "subject": "Crop",
+    "purpose": "",
+    "alt": "Crop",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "Crop",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/pad.svg",
+    "subject": "Pad",
+    "purpose": "",
+    "alt": "Pad",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "Pad",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/stretch.svg",
+    "subject": "Stretch",
+    "purpose": "",
+    "alt": "Stretch",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "Stretch",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/about-spec-size.svg",
+    "subject": "YouTube thumbnail size",
+    "purpose": "",
+    "alt": "YouTube thumbnail size",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "about-spec-size",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/about-spec-min.svg",
+    "subject": "YouTube minimum width",
+    "purpose": "",
+    "alt": "YouTube minimum width",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "about-spec-min",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/about-spec-size-limit.svg",
+    "subject": "YouTube file size limit",
+    "purpose": "",
+    "alt": "YouTube file size limit",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "about-spec-size-limit",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/tga2026-action.svg",
+    "subject": "Best Action / Adventure Game",
+    "purpose": "",
+    "alt": "Best Action / Adventure Game",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "tga2026-action",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  }
+],
+  "recipeCss": ":root{--background:#f1f2f4;--surface:#ffffff;--surface-alt:#e6e8ec;--text:#17181c;--text-dim:#5a6070;--accent:#c8125f;--on-accent:#ffffff;--secondary:#1c2230;--line:#9aa0ad;--radius:10px;--frame:#1c2230}\nhtml{background:var(--background);color:var(--text);font-family:'Figtree','Segoe UI',sans-serif;line-height:1.6}\nh1,h2,h3{font-family:'Chivo','Trebuchet MS',sans-serif;font-weight:650;letter-spacing:-0.01em;text-wrap:balance}\np,li,dd{ text-wrap:pretty}\na{color:var(--accent);text-decoration-thickness:1.5px;text-underline-offset:2px}\na:hover{color:#a80e4f}\na:focus-visible,button:focus-visible,select:focus-visible,[role=button]:focus-visible{outline:3px solid var(--secondary);outline-offset:2px}\nbutton.ss-primary{background:var(--accent);color:var(--on-accent);border:0;border-radius:var(--radius);font-weight:600;transition:background-color .15s ease,transform .15s ease}\nbutton.ss-primary:hover{background:#a80e4f}\nbutton.ss-primary:active{background:#8f0b42;transform:translateY(1px)}\nbutton.ss-primary[aria-disabled=\"true\"],button.ss-primary:disabled{background:#e9a9c4;color:#4a0a26;cursor:not-allowed}\n.tr-viewfinder{background:var(--frame);border-radius:var(--radius)}\n.tr-viewfinder .tr-corner{border:3px solid var(--accent);width:20px;height:20px}\n.tr-viewfinder[data-dragging] .tr-corner{border-color:#fff}\n.tr-viewfinder img{transition:opacity .24s ease,transform .24s ease}\nhtml[data-state=\"ready\"] .tr-viewfinder img,html[data-state=\"success\"] .tr-viewfinder img{opacity:1;transform:none}\n[data-fit]{border:2px solid var(--line);color:var(--text);transition:border-color .15s ease,background-color .15s ease}\n[data-fit]:hover{border-color:var(--secondary)}\n[data-fit][aria-pressed=\"true\"]{background:var(--accent);border-color:var(--accent);color:var(--on-accent)}\nselect{appearance:none;border:2px solid var(--line);border-radius:var(--radius);background:var(--surface)}\nselect:hover{border-color:var(--secondary)}\nselect:disabled{border-color:var(--surface-alt);color:var(--text-dim)}\n.tr-progress[role=progressbar]{background:var(--surface-alt);border-radius:999px}\n.tr-progress>i{display:block;background:var(--accent);height:100%;border-radius:999px}\nth,td{font-variant-numeric:tabular-nums}\n@media (prefers-reduced-motion:reduce){*{transition-duration:0.01ms!important;animation-duration:0.01ms!important}}",
+  "qualityContractVersion": "site-factory-v2.1@2.1.0",
+  "runtimeCapabilityTruth": {
+  "executableCapabilityIds": [
+    "contact-message",
+    "resize-1280x720"
+  ],
+  "authE2E": false,
+  "billingE2E": false,
+  "backendMode": "WORKER_REQUIRED"
+},
+  "fontLinks": ["https://fonts.googleapis.com/css2?family=Figtree:wght@400;700&display=swap","https://fonts.googleapis.com/css2?family=Chivo:wght@400;700&display=swap"],
+  "ogImage": "/images/sample-photo.png",
+  "brandLogo": "/brand/logo.svg",
+  "footerGroups": [
+  {
+    "title": "Tool",
+    "links": [
+      {
+        "label": "YouTube Resizer",
+        "href": "/"
+      }
+    ]
+  },
+  {
+    "title": "Guides",
+    "links": [
+      {
+        "label": "YouTube Thumbnail Size",
+        "href": "/youtube-thumbnail-size/"
+      },
+      {
+        "label": "Resize for YouTube",
+        "href": "/resize-image-for-youtube-thumbnail/"
+      },
+      {
+        "label": "GTA 6 at the Game Awards",
+        "href": "/gta-vi-game-awards/"
+      }
+    ]
+  },
+  {
+    "title": "Site",
+    "links": [
+      {
+        "label": "About",
+        "href": "/about/"
+      },
+      {
+        "label": "Contact",
+        "href": "/contact/"
+      }
+    ]
+  },
+  {
+    "title": "Legal",
+    "links": [
+      {
+        "label": "Privacy",
+        "href": "/privacy/"
+      },
+      {
+        "label": "Terms",
+        "href": "/terms/"
+      },
+      {
+        "label": "Cookies",
+        "href": "/cookies/"
+      }
+    ]
+  }
+],
+  "footerNote": "Thumbnail Resizer is run by its owner and is not affiliated with YouTube or Google. Your pictures are resized in your browser and never uploaded."
 }

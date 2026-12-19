@@ -1,12 +1,30 @@
 {
   "available": [
-    "/images/entities/yt-spec-resolution.svg",
-    "/images/entities/yt-spec-min-width.svg",
-    "/images/entities/yt-spec-aspect.svg",
-    "/images/entities/yt-spec-shorts.svg",
-    "/images/entities/yt-spec-formats.svg",
-    "/images/entities/yt-spec-filesize.svg",
-    "/images/entities/yt-spec-default-preset.svg"
+    "/images/sample-photo.png",
+    "/images/vision-manifest.json",
+    "/images/entities/jpg.svg",
+    "/images/entities/png.svg",
+    "/images/entities/webp.svg",
+    "/images/entities/yt-thumb-recommended.svg",
+    "/images/entities/yt-thumb-min-width.svg",
+    "/images/entities/yt-thumb-ratio.svg",
+    "/images/entities/yt-thumb-surfaces.svg",
+    "/images/entities/yt-thumb-studio.svg",
+    "/images/entities/size-photo-png.svg",
+    "/images/entities/size-flat-graphics.svg",
+    "/images/entities/size-4k-frame.svg",
+    "/images/entities/size-noise.svg",
+    "/images/entities/platform-shape.svg",
+    "/images/entities/platform-published.svg",
+    "/images/entities/platform-set.svg",
+    "/images/entities/platform-grid.svg",
+    "/images/entities/crop.svg",
+    "/images/entities/pad.svg",
+    "/images/entities/stretch.svg",
+    "/images/entities/about-spec-size.svg",
+    "/images/entities/about-spec-min.svg",
+    "/images/entities/about-spec-size-limit.svg",
+    "/images/entities/tga2026-action.svg"
   ],
   "missing": []
 }

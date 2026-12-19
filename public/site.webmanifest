@@ -1,11 +1,11 @@
 {
   "name": "Thumbnail Resizer",
   "short_name": "Thumbnail Resizer",
-  "description": "Resize any image to a YouTube thumbnail in your browser for free. Pick 1280×720, preview the crop, and download in JPG, PNG or WebP — no sign-up, no watermark.",
+  "description": "Resize an image to a YouTube or TikTok thumbnail size in your browser. Free, no sign-up, and your image never leaves your device.",
   "start_url": "/",
   "display": "browser",
-  "background_color": "#0f1613",
-  "theme_color": "#0f1613",
+  "background_color": "#f1f2f4",
+  "theme_color": "#f1f2f4",
   "icons": [
     {
       "src": "/favicon.svg",
