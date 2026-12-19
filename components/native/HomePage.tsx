@@ -109,7 +109,7 @@ function SectionBlock({ section }: { section: PageSection }) {
                 src={section.compare.before.src}
                 width={section.compare.before.width}
                 height={section.compare.before.height}
-                alt={`${section.compare.before.label}: the photo before resizing`}
+                alt={`${section.compare.before.label}: the image before resizing`}
                 loading="lazy"
               />
               <figcaption>{section.compare.before.label}</figcaption>
@@ -119,7 +119,7 @@ function SectionBlock({ section }: { section: PageSection }) {
                 src={section.compare.after.src}
                 width={section.compare.after.width}
                 height={section.compare.after.height}
-                alt={`${section.compare.after.label}: the same photo after resizing`}
+                alt={`${section.compare.after.label}: the same image after resizing`}
                 loading="lazy"
               />
               <figcaption>{section.compare.after.label}</figcaption>
