@@ -187,48 +187,26 @@ function SectionBlock({ section }: { section: PageSection }) {
   );
 }
 
-export default function HomePage({ route, content }: { route: unknown; content: PageContent }) {
+type Props = { route: unknown; content: PageContent; preset?: "youtube" | "tiktok" };
+
+export default function HomePage({ route, content, preset = "youtube" }: Props) {
+  void route;
   const t = uiStringsFor(siteConfig.language);
+  const currentPath = preset === "tiktok" ? "/tiktok-thumbnail-resizer/" : "/";
   const faqSection = content.sections.find((s) => s.id === "faq");
   const startNow = content.sections.find((s) => s.id === "start-now");
   return (
     <>
-      <SiteHeader config={siteConfig} currentPath="/" />
+      <SiteHeader config={siteConfig} currentPath={currentPath} />
       <main id="main">
-        <div className="container">
-          <div className="first" id="tool">
-            <div>
-              <h1>{content.h1}</h1>
-              <p className="lede">{mdLinks(content.heroText)}</p>
-              <div className="crop hero-crop">
-                <i className="corner tl" />
-                <i className="corner tr" />
-                <i className="corner bl" />
-                <i className="corner br" />
-                <svg viewBox="0 0 320 180" className="hero-svg" role="img" aria-label="Any image fitted into a 1280 × 720 thumbnail frame">
-                  <rect x="8" y="14" width="86" height="152" rx="8" fill="#1a2420" stroke="#46564d" />
-                  <rect x="22" y="30" width="58" height="58" rx="4" fill="#2a3730" />
-                  <circle cx="51" cy="52" r="12" fill="#f5c544" opacity="0.85" />
-                  <rect x="22" y="98" width="58" height="8" rx="3" fill="#46564d" />
-                  <rect x="22" y="112" width="40" height="8" rx="3" fill="#46564d" />
-                  <path d="M108 90 h36" stroke="#ff5346" strokeWidth="3" />
-                  <path d="M138 82 l10 8 -10 8" fill="none" stroke="#ff5346" strokeWidth="3" strokeLinecap="round" strokeLinejoin="round" />
-                  <rect x="158" y="30" width="154" height="120" rx="8" fill="#101a16" stroke="#ff5346" strokeWidth="2" />
-                  <rect x="172" y="46" width="46" height="46" rx="4" fill="#2a3730" />
-                  <circle cx="195" cy="64" r="11" fill="#f5c544" opacity="0.85" />
-                  <rect x="172" y="104" width="86" height="10" rx="3" fill="#46564d" />
-                  <rect x="172" y="120" width="60" height="10" rx="3" fill="#46564d" />
-                  <text x="235" y="166" fill="#9fb0a6" fontSize="12" fontFamily="inherit" textAnchor="middle">
-                    1280 × 720
-                  </text>
-                </svg>
-              </div>
-            </div>
-            <ThumbnailTool strings={t} />
+        <div className="ss-container">
+          <div className={"tool-page" + (preset === "tiktok" ? " tool-tall" : "")} id="tool">
+            <h1 className="tool-title">{content.h1}</h1>
+            <ThumbnailTool strings={t} preset={preset} />
           </div>
-
+          <p className="lede tool-lede">{mdLinks(content.heroText)}</p>
           {content.sections.map((section) => (
-            <SectionBlock key={section.id} section={section} />
+            section.id === "start-now" ? null : <SectionBlock key={section.id} section={section} />
           ))}
 
           {faqSection && content.faq && content.faq.length ? (
@@ -252,7 +230,7 @@ export default function HomePage({ route, content }: { route: unknown; content: 
               <p>{mdLinks(startNow.body ?? "")}</p>
               <p>
                 <Link className="primary closing-cta" href="#tool">
-                  Add an image to resize it
+                  {content.ctas[0]?.label ?? "Resize my image"}
                 </Link>
               </p>
             </section>

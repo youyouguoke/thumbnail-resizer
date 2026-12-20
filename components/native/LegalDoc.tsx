@@ -9,7 +9,7 @@ export default function LegalDoc({ route, content }: { route: string; content: P
     <>
       <SiteHeader config={siteConfig} currentPath={route} />
       <main id="main">
-        <div className="container">
+        <div className="ss-container">
           <div className="page-head">
             <h1>{content.h1}</h1>
             <p className="lede">{mdLinks(content.heroText)}</p>

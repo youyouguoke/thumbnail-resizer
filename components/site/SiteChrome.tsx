@@ -4,19 +4,19 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { normalizeRoutePath, type SiteConfig } from "@/lib/site-config";
 
-// The brand mark, drawn in code (public/brand/logo.svg is the same drawing).
+// The brand mark, drawn in code: the ink 16:9 viewfinder with raspberry corner marks
+// (public/brand/logo.svg is the same drawing).
 function BrandMark() {
   return (
     <svg viewBox="0 0 64 64" width="28" height="28" aria-hidden="true" focusable="false">
-      <rect x="10" y="18" width="44" height="28" rx="4" fill="#ff5346" />
-      <rect x="16" y="24" width="32" height="16" rx="2" fill="#0f1613" />
-      <path d="M6 12v-2a2 2 0 0 1 2-2h2" stroke="#f5c544" strokeWidth="3" strokeLinecap="round" fill="none" />
-      <path d="M58 12v-2a2 2 0 0 0-2-2h-2" stroke="#f5c544" strokeWidth="3" strokeLinecap="round" fill="none" />
-      <path d="M6 52v2a2 2 0 0 0 2 2h2" stroke="#f5c544" strokeWidth="3" strokeLinecap="round" fill="none" />
-      <path d="M58 52v2a2 2 0 0 1-2 2h-2" stroke="#f5c544" strokeWidth="3" strokeLinecap="round" fill="none" />
+      <rect x="8" y="17" width="48" height="30" rx="4" fill="#1c2230" />
+      <rect x="14" y="23" width="36" height="18" rx="2" fill="#f1f2f4" />
+      <path d="M6 14v-4h4M54 10h4v4M6 50v4h4M54 54h4v-4" stroke="#c8125f" strokeWidth="4" strokeLinecap="round" fill="none" />
     </svg>
   );
 }
+
+const MENU_LABEL = "Menu";
 
 export function SiteHeader({
   config,
@@ -28,35 +28,53 @@ export function SiteHeader({
 }) {
   const pathname = usePathname();
   const current = normalizeRoutePath(currentPath ?? pathname ?? "/");
+  const items = config.nav.filter((item) => normalizeRoutePath(item.href) !== "/");
   return (
     <>
       <a className="skip-link" href="#main">Skip to content</a>
-    <header className="site">
-      <div className="container ss-bar">
-        <Link href="/" className="wordmark" aria-label={config.brandName}>
-          {config.brandLogo ? (
-            <img src={config.brandLogo} alt="" width={28} height={28} className="brand-logo" />
-          ) : (
-            <BrandMark />
-          )}
-          <span>{config.brandName}</span>
-        </Link>
-        <nav className="main" aria-label="Main">
-          {/* The wordmark next to the nav already names the site and links
-              home: drop a same-name Home item so it never appears twice. */}
-          {config.nav
-            .filter((item) => normalizeRoutePath(item.href) !== "/")
-            .map((item) => {
-            const active = normalizeRoutePath(item.href) === current;
-            return (
-              <Link key={item.href} href={item.href} aria-current={active ? "page" : undefined}>
-                {item.label}
-              </Link>
-            );
-          })}
-        </nav>
-      </div>
-    </header>
+      <header className="site">
+        <div className="container ss-bar">
+          <Link href="/" className="wordmark" aria-label={config.brandName}>
+            {config.brandLogo ? (
+              <img src={config.brandLogo} alt="" width={28} height={28} className="brand-logo" />
+            ) : (
+              <BrandMark />
+            )}
+            <span>{config.brandName}</span>
+          </Link>
+          <nav className="main" aria-label="Main">
+            {/* The wordmark next to the nav already names the site and links
+                home: drop a same-name Home item so it never appears twice. */}
+            {items.map((item) => {
+              const active = normalizeRoutePath(item.href) === current;
+              return (
+                <Link key={item.href} href={item.href} aria-current={active ? "page" : undefined}>
+                  {item.label}
+                </Link>
+              );
+            })}
+          </nav>
+          {/* Phone: the same links in one short row behind a menu button. */}
+          <details className="ss-header-menu">
+            <summary aria-label={MENU_LABEL}>{MENU_LABEL}</summary>
+            <div className="ss-header-drawer">
+              {items.map((item) => {
+                const active = normalizeRoutePath(item.href) === current;
+                return (
+                  <Link
+                    key={item.href}
+                    href={item.href}
+                    aria-current={active ? "page" : undefined}
+                    onClick={(e) => (e.currentTarget.closest("details") as HTMLDetailsElement | null)?.removeAttribute("open")}
+                  >
+                    {item.label}
+                  </Link>
+                );
+              })}
+            </div>
+          </details>
+        </div>
+      </header>
     </>
   );
 }
@@ -64,7 +82,7 @@ export function SiteHeader({
 export function SiteFooter({ config }: { config: SiteConfig }) {
   return (
     <footer className="site">
-      <div className="container">
+      <div className="ss-container">
         <div className="ss-footer-cols">
           {(config.footerGroups ?? []).map((group) => (
             <div key={group.title}>

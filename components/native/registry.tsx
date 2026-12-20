@@ -13,6 +13,7 @@ import ThumbnailSizePage from "./ThumbnailSizePage";
 import ResizeForThumbnailPage from "./ResizeForThumbnailPage";
 import AboutPage from "./AboutPage";
 import GameAwardsPage from "./GameAwardsPage";
+import TikTokThumbnailResizerPage from "./TikTokThumbnailResizerPage";
 
 // AUTO-COMPOSED by the per-route native authoring pass — entries are
 // merged per route from each accepted patch; hand edits are overwritten.
@@ -34,5 +35,6 @@ export const nativeRoutes: Record<string, ComponentType<NativeRouteProps>> = {
   "/resize-image-for-youtube-thumbnail/": ResizeForThumbnailPage,
   "/gta-vi-game-awards/": GameAwardsPage,
   "/about/": AboutPage,
+  "/tiktok-thumbnail-resizer/": TikTokThumbnailResizerPage,
 };
 

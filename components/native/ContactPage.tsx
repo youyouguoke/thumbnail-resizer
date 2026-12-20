@@ -12,7 +12,7 @@ export default function ContactPage({ content }: { content: PageContent }) {
     <>
       <SiteHeader config={siteConfig} currentPath="/contact/" />
       <main id="main">
-        <div className="container">
+        <div className="ss-container">
           <div className="page-head">
             <h1>{content.h1}</h1>
             <p className="lede">{mdLinks(content.heroText)}</p>

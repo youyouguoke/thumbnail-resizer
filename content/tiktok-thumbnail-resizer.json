@@ -1,0 +1,163 @@
+{
+  "title": "TikTok Thumbnail Resizer – Free 1080×1920, In Your Browser",
+  "description": "Free TikTok thumbnail resizer: turn any picture into a 1080 × 1920 JPG, PNG or WebP cover in your browser, with crop, pad or stretch, a live preview and no upload.",
+  "h1": "TikTok Thumbnail Resizer",
+  "heroText": "Turn any picture into a 1080 × 1920 cover. Crop, pad or stretch, see the result, then download it as a JPG, PNG or WebP.",
+  "ctas": [
+    {
+      "label": "Resize my image",
+      "href": "/tiktok-thumbnail-resizer/",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "how-to",
+      "title": "How to resize a picture for a TikTok cover",
+      "body": "The tool on this page opens with the 1080 × 1920 preset already filled in. Choose a picture or drop it onto the frame, and the preview shows it the moment it is read, before you touch anything.",
+      "items": [
+        "Choose a picture: JPG, PNG or WebP, any size.",
+        "Drag, zoom or reposition it inside the 9:16 frame.",
+        "Pick crop, pad or stretch, choose JPG, PNG or WebP, then download."
+      ]
+    },
+    {
+      "id": "safe-zone",
+      "title": "Keep your subject inside the safe zone",
+      "body": "On a phone the profile picture, the like and comment buttons sit along the right edge and the caption runs along the bottom. A cover that puts its subject there loses it. Move the picture toward the centre and the top in the preview before you download; the tool's frame marks the 9:16 area the cover fills.",
+      "items": [
+        "Profile, like and comment buttons",
+        "Caption and sound"
+      ]
+    },
+    {
+      "id": "fit-options",
+      "title": "Crop, pad or stretch",
+      "body": "Crop keeps the picture's shape and cuts what falls outside 1080 × 1920: the usual choice for a phone photo taken upright. Pad fits the whole picture and fills the rest with a solid colour. Stretch fills the frame and changes the picture's shape, which only suits patterns and plain backgrounds.",
+      "items": [
+        "Crop: fills the frame, keeps the shape",
+        "Pad: whole picture, solid bars",
+        "Stretch: fills the frame, changes the shape"
+      ]
+    },
+    {
+      "id": "file-types",
+      "title": "JPG, PNG and WebP",
+      "body": "The download defaults to JPG, the smallest of the three for a photo. PNG keeps every pixel sharp and suits flat graphics and text; WebP is small and sharp, and is the choice when the file has to stay under a size limit. The tool shows the file size and the scale it applied to your picture, so you know what you are downloading.",
+      "items": [
+        "JPG: smallest for photos (default)",
+        "PNG: sharp graphics and text",
+        "WebP: small and sharp"
+      ]
+    },
+    {
+      "id": "platform",
+      "title": "About the 1080 × 1920 preset",
+      "body": "1080 × 1920 is the 9:16 size the tool uses for a TikTok cover; it is the tool's preset and the shape a phone screen shows, not a published TikTok specification. This site is not affiliated with TikTok. Nothing is uploaded: the picture is resized in your browser and never leaves your device.",
+      "items": [
+        "Preset: 1080 × 1920 (9:16)",
+        "Resized in your browser, no upload"
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "What size is a TikTok cover?",
+      "answer": "The tool uses 1080 × 1920, a 9:16 frame that fills a phone screen. It is the preset this site uses, not a published TikTok specification."
+    },
+    {
+      "question": "Is the tool free?",
+      "answer": "Yes. Resizing, the preview and the download are free, with no account and no upload."
+    },
+    {
+      "question": "Does it upload my picture?",
+      "answer": "No. The picture is read and resized in your browser and never leaves your device."
+    },
+    {
+      "question": "Which file types can I download?",
+      "answer": "JPG, PNG or WebP. JPG is the default and the smallest for photos; PNG suits graphics and text; WebP is small and sharp."
+    },
+    {
+      "question": "Can I zoom and move my picture?",
+      "answer": "Yes. Use the wheel or the zoom slider, drag the picture in the frame, and use Reset view to start over."
+    },
+    {
+      "question": "Is this site affiliated with TikTok?",
+      "answer": "No. This is an independent tool; TikTok is a trademark of its owner."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebSite",
+        "name": "Thumbnail Resizer",
+        "url": "https://thumbnailresizer.app"
+      },
+      {
+        "@type": "SoftwareApplication",
+        "name": "TikTok Thumbnail Resizer",
+        "applicationCategory": "MultimediaApplication",
+        "operatingSystem": "Any",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What size is a TikTok cover?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The tool uses 1080 × 1920, a 9:16 frame that fills a phone screen. It is the preset this site uses, not a published TikTok specification."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Is the tool free?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Resizing, the preview and the download are free, with no account and no upload."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does it upload my picture?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. The picture is read and resized in your browser and never leaves your device."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Which file types can I download?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "JPG, PNG or WebP. JPG is the default and the smallest for photos; PNG suits graphics and text; WebP is small and sharp."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I zoom and move my picture?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Use the wheel or the zoom slider, drag the picture in the frame, and use Reset view to start over."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Is this site affiliated with TikTok?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. This is an independent tool; TikTok is a trademark of its owner."
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

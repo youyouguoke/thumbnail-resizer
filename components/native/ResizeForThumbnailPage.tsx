@@ -65,7 +65,7 @@ export default function ResizeForThumbnailPage({ content }: { content: PageConte
     <>
       <SiteHeader config={siteConfig} currentPath="/resize-image-for-youtube-thumbnail/" />
       <main id="main">
-        <div className="container">
+        <div className="ss-container">
           <div className="page-head">
             <h1>{content.h1}</h1>
             <p className="lede">{mdLinks(content.heroText)}</p>
