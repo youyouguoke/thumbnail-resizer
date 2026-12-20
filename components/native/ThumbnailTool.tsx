@@ -274,7 +274,7 @@ export default function ThumbnailTool({ strings: t, preset = "youtube" }: { stri
       className={"tool tr-viewfinder" + (tt ? " tool-tall" : "")}
       data-state={state === "ready" ? "idle" : state}
       data-split={tt ? undefined : "bench"}
-      data-capability="resize-1280x720"
+      data-capability={preset === "tiktok" ? "resize-1080x1920" : "resize-1280x720"}
       data-operation="tool-spec"
       data-fit={fit}
       data-format={fmt}

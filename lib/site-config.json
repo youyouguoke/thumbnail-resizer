@@ -1140,7 +1140,6 @@
     "requiresBilling": false
   },
   "publicSalesAllowed": false,
-  "freeFirstLaunch": null,
   "runtimePrivacy": {
     "analytics": "aggregate",
     "requiresConsent": false
@@ -1660,5 +1659,15 @@
       ]
     }
   ],
-  "footerNote": "Thumbnail Resizer is run by its owner and is not affiliated with YouTube or Google. Your pictures are resized in your browser and never uploaded."
+  "footerNote": "Thumbnail Resizer is run by its owner and is not affiliated with YouTube or Google. Your pictures are resized in your browser and never uploaded.",
+  "analyticsTags": {
+    "ga4": "G-BGGRKK2GT6",
+    "clarity": "zqv8dvyay1",
+    "cloudflare": "ec6d8bf23dd544128e21072f29c28c9c",
+    "gtm": "GTM-KQMX3NZ4",
+    "plausible": {
+      "src": "https://plausible.shipsolo.io/js/script.js",
+      "domain": "thumbnailresizer.app"
+    }
+  }
 }
