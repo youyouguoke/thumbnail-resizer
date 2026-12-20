@@ -2,7 +2,7 @@
   "title": "Thumbnail Resizer: About the Site and How We Check Specs",
   "description": "Who runs Thumbnail Resizer, how its browser-based resizer turns a picture into a 1280×720 file, what it leaves out, and how the YouTube specs are checked.",
   "h1": "About Thumbnail Resizer and How We Check Specs",
-  "heroText": "Thumbnail Resizer is a free tool for people who have a picture and need it to fit a YouTube thumbnail. It is run by one person and built to do one job: turn what you have into a file YouTube accepts, without an account.",
+  "heroText": "Thumbnail Resizer is a free tool for people who have a picture and need it to fit a YouTube thumbnail. It is run by one person and built to do one job: turn what you have into a file YouTube accepts, without an account. A second page does the same for TikTok.",
   "ctas": [
     {
       "label": "Resize my thumbnail",
@@ -54,8 +54,8 @@
           "body": "Files are not stored, synced or kept for later. Close the tab and the picture is gone from the page."
         },
         {
-          "title": "No other platform sizes",
-          "body": "The export is the YouTube frame only. The [size guide](/youtube-thumbnail-size/) explains how other platforms differ."
+          "title": "No free sizes",
+          "body": "The exports are the YouTube frame and the TikTok frame only. There is no custom width or height; the [size guide](/youtube-thumbnail-size/) explains how other platforms differ."
         }
       ]
     },

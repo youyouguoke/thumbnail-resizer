@@ -1,4 +1,5 @@
 import type { PageSection } from "@/lib/content";
+import { mdLinks } from "./HomePage";
 
 /**
  * Figures drawn in code for the guide pages: the resizer's three fit methods
@@ -97,5 +98,53 @@ export function SpecTable({ section }: { section: PageSection }) {
         </tbody>
       </table>
     </div>
+  );
+}
+
+/** A content table, wrapped to scroll inside its own box on a phone. */
+export function DataTable({ section }: { section: PageSection }) {
+  const table = section.table;
+  if (!table) return null;
+  return (
+    <div className="table-wrap">
+      {table.lastCheckedAt ? (
+        <p className="checked">Checked <time dateTime={table.lastCheckedAt}>{table.lastCheckedAt}</time></p>
+      ) : null}
+      <table>
+        {table.caption ? <caption>{table.caption}</caption> : null}
+        <thead><tr>{table.columns.map((col) => <th key={col} scope="col">{col}</th>)}</tr></thead>
+        <tbody>
+          {table.rows.map((row, i) => (
+            <tr key={i}>
+              {row.cells.map((cell, j) =>
+                j === 0 ? (
+                  <th key={j} scope="row">{cell}</th>
+                ) : (
+                  <td key={j} data-label={table.columns[j]}>{mdLinks(String(cell))}</td>
+                ),
+              )}
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+  );
+}
+
+/** A numbered sequence of steps, numbered plainly at the size of its text. */
+export function StepsList({ section }: { section: PageSection }) {
+  if (!section.steps) return null;
+  return (
+    <ol className="steps">
+      {section.steps.map((step, i) => (
+        <li key={step.title}>
+          <span className="n" aria-hidden="true">{i + 1}</span>
+          <div>
+            <h3>{step.title}</h3>
+            <p>{mdLinks(step.body)}</p>
+          </div>
+        </li>
+      ))}
+    </ol>
   );
 }

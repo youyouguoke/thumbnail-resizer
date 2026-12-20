@@ -13,6 +13,9 @@ function AwardSection({ section }: { section: PageSection }) {
     <section className="doc-section" id={section.id}>
       <h2>{section.title}</h2>
       {section.body ? <p>{mdLinks(section.body)}</p> : null}
+      {section.table?.lastCheckedAt ? (
+        <p className="checked">Checked <time dateTime={section.table.lastCheckedAt}>{section.table.lastCheckedAt}</time></p>
+      ) : null}
       {section.table ? (
         <div className="ss-scroll">
           <table>

@@ -25,18 +25,84 @@
         "rows": [
           {
             "cells": [
+              "Game of the Year",
+              "Won",
+              "Won on the night"
+            ],
+            "status": "working",
+            "recordKey": "tga2026-0"
+          },
+          {
+            "cells": [
+              "Best Game Direction",
+              "Won",
+              "Won on the night"
+            ],
+            "status": "working",
+            "recordKey": "tga2026-1"
+          },
+          {
+            "cells": [
+              "Best Narrative",
+              "Won",
+              "Won on the night"
+            ],
+            "status": "working",
+            "recordKey": "tga2026-2"
+          },
+          {
+            "cells": [
+              "Best Art Direction",
+              "Nominated",
+              "Lost to The Legend of Zelda: Ocarina of Time"
+            ],
+            "status": "working",
+            "recordKey": "tga2026-3"
+          },
+          {
+            "cells": [
+              "Best Score and Music",
+              "Won",
+              "Won on the night"
+            ],
+            "status": "working",
+            "recordKey": "tga2026-4"
+          },
+          {
+            "cells": [
+              "Best Audio Design",
+              "Won",
+              "Won on the night"
+            ],
+            "status": "working",
+            "recordKey": "tga2026-5"
+          },
+          {
+            "cells": [
+              "Best Performance",
+              "Won",
+              "Won on the night"
+            ],
+            "status": "working",
+            "recordKey": "tga2026-6"
+          },
+          {
+            "cells": [
               "Best Action / Adventure Game",
               "Won",
               "Ahead of 007 First Light, Control Resonant, Ocarina of Time, Pragmata and Resident Evil Requiem"
             ],
             "status": "working",
-            "recordKey": "tga2026-action",
-            "evidenceRefs": [
-              "ev_058",
-              "ev_060"
+            "recordKey": "tga2026-7"
+          },
+          {
+            "cells": [
+              "Players' Voice",
+              "Won",
+              "Won on the night"
             ],
-            "observedAt": "2026-12-19",
-            "sourceUrl": "https://en.wikipedia.org/wiki/The_Game_Awards_2026"
+            "status": "working",
+            "recordKey": "tga2026-8"
           }
         ],
         "lastCheckedAt": "2026-12-19"
@@ -63,12 +129,12 @@
           "body": "The Miami Heat played as Vice City against the Milwaukee Bucks, in Nike-made jerseys made with Rockstar for the game."
         },
         {
-          "title": "20 and 21 November 2026: Album and festival",
-          "body": "Grand Theft Auto VI: The Album came out on 20 November, followed the next day by Grand Theft Auto VI: The Festival in Miami."
-        },
-        {
           "title": "19 November 2026: Release",
           "body": "The game shipped on PlayStation 5 and Xbox Series X|S, as [Rockstar's own page](https://www.rockstargames.com/VI) confirms, with Leonida as its setting."
+        },
+        {
+          "title": "20 and 21 November 2026: Album and festival",
+          "body": "Grand Theft Auto VI: The Album came out on 20 November, followed the next day by Grand Theft Auto VI: The Festival in Miami."
         },
         {
           "title": "10 December 2026: The awards",

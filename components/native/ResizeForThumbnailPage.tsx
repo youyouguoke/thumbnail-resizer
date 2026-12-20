@@ -3,6 +3,7 @@ import type { PageContent, PageSection } from "@/lib/content";
 import { siteConfig } from "@/lib/site-config";
 import { SiteHeader, SiteFooter } from "@/components/site/SiteChrome";
 import { mdLinks } from "./HomePage";
+import { DataTable, StepsList } from "./GuideBits";
 import { FitDiagram, SafeAreaDiagram, SpecTable } from "./GuideBits";
 
 /** The closing section: one line and one action, rendered last so it ends the page. */
@@ -29,6 +30,8 @@ function GuideSection({ section }: { section: PageSection }) {
       {section.body ? <p>{mdLinks(section.body)}</p> : null}
       {section.id === "crop-vs-stretch" ? <FitDiagram /> : null}
       {section.id === "safe-margins" ? <SafeAreaDiagram /> : null}
+      <StepsList section={section} />
+      <DataTable section={section} />
       {section.items ? (
         section.id === "step-by-step" ? (
           <ol className="steps">

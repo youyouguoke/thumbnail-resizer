@@ -207,54 +207,38 @@
           {
             "cells": [
               "Shape",
-              "Horizontal"
+              "Horizontal",
+              "Vertical, 9:16 (a TikTok Studio video must be 720 × 1280 or larger)"
             ],
             "status": "working",
-            "recordKey": "platform-shape",
-            "evidenceRefs": [
-              "ev_049"
-            ],
-            "observedAt": "2026-12-19",
-            "sourceUrl": "https://www.tiktok.com/support/faq_detail?id=7581820704895703564&category=web_account"
+            "recordKey": "platform-shape"
           },
           {
             "cells": [
               "Published size",
-              "A recommended pixel size is given"
+              "A recommended pixel size is given",
+              "No cover pixel size is published; the instructions only describe picking a frame"
             ],
             "status": "working",
-            "recordKey": "platform-published",
-            "evidenceRefs": [
-              "ev_049"
-            ],
-            "observedAt": "2026-12-19",
-            "sourceUrl": "https://www.tiktok.com/support/faq_detail?id=7636670084584479253&category=web_account#2"
+            "recordKey": "platform-published"
           },
           {
             "cells": [
               "Where you set it",
-              "YouTube Studio, in a video's details"
+              "YouTube Studio, in a video's details",
+              "TikTok Studio or the app, when writing the post"
             ],
             "status": "working",
-            "recordKey": "platform-set",
-            "evidenceRefs": [
-              "ev_049"
-            ],
-            "observedAt": "2026-12-19",
-            "sourceUrl": "https://www.tiktok.com/support/faq_detail?id=7636670084584479253&category=web_account#2"
+            "recordKey": "platform-set"
           },
           {
             "cells": [
               "On a profile grid",
-              "Not cropped; shown in the video's card"
+              "Not cropped; shown in the video's card",
+              "Cropped to about 3:4; on a 1080 × 1920 cover roughly 244 px are lost at the top and the same at the bottom"
             ],
             "status": "working",
-            "recordKey": "platform-grid",
-            "evidenceRefs": [
-              "ev_049"
-            ],
-            "observedAt": "2026-12-19",
-            "sourceUrl": "https://thumbglance.com/tiktok-video-size"
+            "recordKey": "platform-grid"
           }
         ],
         "lastCheckedAt": "2026-12-19"

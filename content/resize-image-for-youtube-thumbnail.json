@@ -123,12 +123,12 @@
     {
       "id": "fastest-way",
       "title": "Skip the manual work",
-      "body": "The steps above are simple but slow when you have a dozen videos to dress. Drag and drop the picture onto the [YouTube thumbnail resizer](/) and it fits, converts and shows the file size for download. The full rules, including [YouTube's recommended larger size](/youtube-thumbnail-size/), are in our size guide."
+      "body": "The steps above are simple but slow when you have a dozen videos to dress. Drop the picture onto the [YouTube thumbnail resizer](/) and the 1280 × 720 size is already filled in. Your picture shows in a viewfinder where you zoom with the wheel or the slider and drag to move it, the fit switches between crop, pad and stretch, and the result arrives with its file size and a Yes or No on the 2 MB limit. The full rules, including [YouTube's recommended larger size](/youtube-thumbnail-size/), are in our size guide."
     },
     {
       "id": "closing",
       "title": "Resize your image now",
-      "body": "Six steps by hand, or one drop here."
+      "body": "Pick the picture at the top of the [home page](/#tool) and download a ready 1280 × 720 thumbnail as JPG, PNG or WebP."
     }
   ],
   "faq": [

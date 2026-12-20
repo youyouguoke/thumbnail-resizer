@@ -180,7 +180,7 @@ export default function ThumbnailTool({ strings: t, preset = "youtube" }: { stri
 
   const adjusting = !!file && !!srcSize && !hasResult && state !== "working" && state !== "error";
   const notReady = !file || state === "working";
-  const goLabel = state === "working" ? t.goWorking : file ? label("goDownload").replace("{fmt}", t[("format" + fmt[0].toUpperCase() + fmt.slice(1)) as "formatJpg"]) : label("goNotReady");
+  const goLabel = state === "working" ? t.goWorking : file ? (tt ? t.ttDownload : label("goDownload")).replace("{fmt}", t[("format" + fmt[0].toUpperCase() + fmt.slice(1)) as "formatJpg"]) : label("goNotReady");
   const limitLine = outBytes == null ? "" : out.limit ? (outBytes <= out.limit ? t.underLimit : t.overLimit).replace("{size}", kb(outBytes)) : t.sizeLine.replace("{size}", kb(outBytes));
   const scalePct = srcSize ? Math.round((out.w / srcSize.w) * 100) : null;
 

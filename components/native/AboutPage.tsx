@@ -11,12 +11,22 @@ function AboutSection({ section }: { section: PageSection }) {
     <section className="doc-section" id={section.id}>
       <h2>{section.title}</h2>
       {section.body ? <p>{mdLinks(section.body)}</p> : null}
+      {section.steps ? (
+        <ol className="steps">
+          {section.steps.map((step) => (
+            <li key={step.title}>
+              <strong>{mdLinks(step.title)}</strong>
+              <p>{mdLinks(step.body)}</p>
+            </li>
+          ))}
+        </ol>
+      ) : null}
       {items ? (
         section.id === "three-steps" ? (
           <ol className="steps">
-            {items.map((item) => (
+            {items.map((item, i) => (
               <li key={item.title}>
-                <span className="n" aria-hidden="true">{item.title.slice(0, 1)}</span>
+                <span className="n" aria-hidden="true">{i + 1}</span>
                 <div>
                   <h3>{item.title.replace(/^\d+\.\s*/, "")}</h3>
                   <p>{mdLinks(item.body)}</p>

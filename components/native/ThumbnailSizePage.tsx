@@ -3,6 +3,7 @@ import type { PageContent, PageSection } from "@/lib/content";
 import { siteConfig } from "@/lib/site-config";
 import { SiteHeader, SiteFooter } from "@/components/site/SiteChrome";
 import { mdLinks } from "./HomePage";
+import { DataTable, StepsList } from "./GuideBits";
 import { FitDiagram, SpecTable } from "./GuideBits";
 import { ClosingSection } from "./ResizeForThumbnailPage";
 
@@ -47,6 +48,8 @@ function GuideSection({ section }: { section: PageSection }) {
           ))
         : null}
       {section.id === "size-in-practice" ? <FitDiagram /> : null}
+      <StepsList section={section} />
+      <DataTable section={section} />
       {section.items ? (
         section.id === "the-specs" ? (
           <SpecTable section={section} />
