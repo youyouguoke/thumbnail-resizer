@@ -33,7 +33,7 @@ export function SiteHeader({
     <>
       <a className="skip-link" href="#main">Skip to content</a>
       <header className="site">
-        <div className="container ss-bar">
+        <div className="ss-container ss-bar">
           <Link href="/" className="wordmark" aria-label={config.brandName}>
             {config.brandLogo ? (
               <img src={config.brandLogo} alt="" width={28} height={28} className="brand-logo" />

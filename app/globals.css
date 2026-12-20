@@ -127,7 +127,7 @@ footer.site .ss-footer-small { max-width: 74ch; line-height: 1.5; }
 
 /* ── Tool-first first screen: one compact title line, the tool centred and large. ── */
 .tool-page { display: flex; flex-direction: column; align-items: center; padding: 20px 0 8px; }
-.tool-page .tool { width: 100%; max-width: 1080px; }
+.tool-page .tool { width: 100%; max-width: 1056px; margin-inline: auto; }
 .tool-title { margin: 0 0 14px; font-size: clamp(22px, 2.4vw, 30px); line-height: 1.2; text-align: center; text-wrap: balance; max-width: 40ch; }
 .tool-lede { margin: 12px auto 0; max-width: 72ch; text-align: center; }
 @media (max-width: 720px) {
@@ -487,3 +487,42 @@ figure.compare img { width: 100%; height: auto; display: block; border-radius: 8
 .tool.tr-viewfinder .crop { width: 100%; aspect-ratio: 16 / 9; border-radius: 8px; overflow: hidden; position: relative; }
 .tool.tr-viewfinder .preview { aspect-ratio: auto; height: 100%; min-height: 0; }
 .tool.tool-tall .crop { aspect-ratio: 9 / 16; width: min(100%, 225px); margin: 0 auto; }
+
+/* One content edge: the page head, the tool block and the footer columns start where sections do. */
+.page-head { box-sizing: border-box; inline-size: min(var(--ss-feature), 100% - 2 * var(--ss-gutter)); margin-inline: auto; }
+footer.site .ss-footer-cols { padding-left: 0; }
+@media (max-width: 767px) {
+  .tool-page { padding-inline: var(--ss-gutter); }
+  .page-head { padding-top: 28px; }
+}
+
+/* Readable on the ink drop zone; the zoom row reads label · value, then the slider, then reset. */
+.tool .drop { color: #fff; background: var(--surface-2); }
+.tool .drop :is(small, .drop-hint, .file-name, span, p:not(.btn)) { color: #c4c9d6; }
+.tool .drop :is(svg, img) { color: #fff; }
+.tool .drop .btn, .tool .drop .primary, .tool .drop button:not(.file-input) { color: var(--on-accent); }
+.tool fieldset.adjust { display: grid; grid-template-columns: 1fr auto; gap: 0 12px; }
+.tool fieldset.adjust > output { grid-column: 2; grid-row: 1; text-align: right; }
+.tool fieldset.adjust > input[type="range"] { grid-column: 1 / -1; grid-row: 2; width: 100%; }
+.tool fieldset.adjust > button { grid-column: 1 / -1; grid-row: 3; justify-self: start; min-height: 44px; }
+/* The tool card is the ink viewfinder frame: every rail label, hint and status reads light on it. */
+.tool.tr-viewfinder :is(.rail label, .rail .field label, .rail legend, .rail output, .rail summary) { color: #fff; }
+.tool.tr-viewfinder :is(.rail .hint, .rail small, .rail .status, .rail .field-hint, .rail p) { color: #b9bfcd; }
+.tool.tr-viewfinder :is(.rail select, .rail input[type="text"], .rail input[type="number"]) { color: #fff; background: #2a3245; border-color: #6b7386; }
+.tool.tr-viewfinder :is(.rail select, .rail input[type="text"]):focus-visible { border-color: var(--accent); }
+.tool.tr-viewfinder .preview .dims.badge { font-size: 13px; max-width: calc(100% - 16px); overflow-wrap: anywhere; color: var(--text); background: rgba(255,255,255,.92); }
+.tool.tr-viewfinder .btn-secondary { color: var(--text); }
+.tool.tr-viewfinder .rail .placeholder { color: #b9bfcd; }
+/* The file chip and the result readout keep their own ink: both sit on a light fill, not the frame. */
+.tool.tr-viewfinder .rail .choose {
+  display: flex; align-items: center; gap: 10px; width: 100%; min-height: 44px; padding: 10px 14px;
+  background: #2a3245; color: #fff; border: 1px solid #6b7386; border-radius: 10px;
+  font: inherit; font-size: 15px; text-align: left; cursor: pointer; overflow-wrap: anywhere;
+}
+.tool.tr-viewfinder .rail .choose svg { flex: none; color: #fff; }
+.tool.tr-viewfinder .rail .choose:hover { border-color: var(--accent); background: #333c52; }
+.tool.tr-viewfinder .rail .choose:active { background: #1f2739; }
+.tool.tr-viewfinder .rail .choose:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.tool.tr-viewfinder .rail .result-line, .tool.tr-viewfinder .rail p.result-line { color: var(--text); }
+.tool.tr-viewfinder .rail .result-line span:first-child { font-weight: 600; }
+.tool.tr-viewfinder .rail .result-line span[data-over] { color: var(--accent); font-weight: 600; }

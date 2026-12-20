@@ -272,10 +272,10 @@ export default function ThumbnailTool({ strings: t, preset = "youtube" }: { stri
   return (
     <section
       className={"tool tr-viewfinder" + (tt ? " tool-tall" : "")}
-      data-state={state}
+      data-state={state === "ready" ? "idle" : state}
       data-split={tt ? undefined : "bench"}
       data-capability="resize-1280x720"
-      data-operation="file-transform"
+      data-operation="tool-spec"
       data-fit={fit}
       data-format={fmt}
       data-error={state === "error" ? "bad-file" : undefined}
@@ -346,6 +346,7 @@ export default function ThumbnailTool({ strings: t, preset = "youtube" }: { stri
           type="file"
           id="source"
           name="image"
+          data-tool-input="source"
           accept="image/jpeg,image/png,image/webp,image/*"
           aria-label={label("dropTitle")}
           onChange={(e) => pick(e.target.files?.[0] ?? null)}
@@ -363,7 +364,7 @@ export default function ThumbnailTool({ strings: t, preset = "youtube" }: { stri
 
         <div className="field">
           <label>{t.fitLabel}</label>
-          <select id="fit" name="fit" value={fit} data-fit={fit} onChange={(e) => changeFit(e.target.value as Fit)}>
+          <select id="fit" name="fit" value={fit} data-tool-input="fit" data-fit={fit} onChange={(e) => changeFit(e.target.value as Fit)}>
             <option value="crop">{t.fitCrop}</option>
             <option value="pad">{t.fitPad}</option>
             <option value="stretch">{t.fitStretch}</option>
@@ -372,7 +373,7 @@ export default function ThumbnailTool({ strings: t, preset = "youtube" }: { stri
 
         <div className="field">
           <label htmlFor="format">{t.formatLabel}</label>
-          <select id="format" name="format" value={fmt} onChange={(e) => setFmt(e.target.value as Fmt)}>
+          <select id="format" name="format" data-tool-input="format" value={fmt} onChange={(e) => setFmt(e.target.value as Fmt)}>
             <option value="jpg">{t.formatJpg}</option>
             <option value="png">{t.formatPng}</option>
             <option value="webp">{t.formatWebp}</option>
@@ -391,7 +392,7 @@ export default function ThumbnailTool({ strings: t, preset = "youtube" }: { stri
 
         <div className="field">
           <label htmlFor="thumb-name">{t.filenameLabel}</label>
-          <input id="thumb-name" name="filename" type="text" value={name} maxLength={80} onChange={(e) => setName(e.target.value)} spellCheck={false} />
+          <input id="thumb-name" name="filename" data-tool-input="filename" type="text" value={name} maxLength={80} onChange={(e) => setName(e.target.value)} spellCheck={false} />
         </div>
 
         <button type="button" className="primary" data-jtbd-action="run" aria-disabled={notReady ? "true" : undefined} aria-busy={state === "working"} onClick={onGo}>
