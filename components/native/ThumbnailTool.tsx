@@ -354,22 +354,40 @@ export default function ThumbnailTool({ strings: t, preset = "youtube" }: { stri
       </div>
 
       <div className="rail">
-        <button type="button" className="choose" onClick={() => inputRef.current?.click()}>
+        <label
+          className="choose"
+          htmlFor="source"
+          tabIndex={0}
+          onKeyDown={(e) => {
+            if (e.key === "Enter" || e.key === " ") {
+              e.preventDefault();
+              inputRef.current?.click();
+            }
+          }}
+        >
           <svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true" focusable="false">
             <path d="M10 13V3m0 0L6 7m4-4 4 4" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" />
             <path d="M3 13v3a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-3" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" />
           </svg>
           {file ? file.name : label("dropTitle")}
-        </button>
+        </label>
 
-        <div className="field">
-          <label htmlFor="fit">{t.fitLabel}</label>
-          <select id="fit" name="fit" value={fit} data-tool-input="fit" data-fit={fit} onChange={(e) => changeFit(e.target.value as Fit)}>
-            <option value="crop">{t.fitCrop}</option>
-            <option value="pad">{t.fitPad}</option>
-            <option value="stretch">{t.fitStretch}</option>
-          </select>
-        </div>
+        <fieldset className="field fit" data-tool-input="fit" data-fit={fit}>
+          <legend>{t.fitLabel}</legend>
+          <div className="chips">
+            {(["crop", "pad", "stretch"] as Fit[]).map((f) => (
+              <label
+                key={f}
+                className="chip"
+                data-fit={f}
+                aria-pressed={fit === f}
+              >
+                <input type="radio" name="fit" value={f} checked={fit === f} onChange={() => changeFit(f)} />
+                                {f === "crop" ? t.fitCrop : f === "pad" ? t.fitPad : t.fitStretch}
+              </label>
+            ))}
+          </div>
+        </fieldset>
 
         <div className="field">
           <label htmlFor="format">{t.formatLabel}</label>
