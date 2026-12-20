@@ -363,7 +363,7 @@ export default function ThumbnailTool({ strings: t, preset = "youtube" }: { stri
         </button>
 
         <div className="field">
-          <label>{t.fitLabel}</label>
+          <label htmlFor="fit">{t.fitLabel}</label>
           <select id="fit" name="fit" value={fit} data-tool-input="fit" data-fit={fit} onChange={(e) => changeFit(e.target.value as Fit)}>
             <option value="crop">{t.fitCrop}</option>
             <option value="pad">{t.fitPad}</option>
