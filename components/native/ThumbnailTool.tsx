@@ -360,7 +360,7 @@ export default function ThumbnailTool({ strings: t, preset = "youtube" }: { stri
       </div>
 
       <div className="rail">
-        <button type="button" className="choose" onClick={() => inputRef.current?.click()}>
+        <button type="button" className="choose" aria-controls="source" onClick={() => inputRef.current?.click()}>
           <svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true" focusable="false">
             <path d="M10 13V3m0 0L6 7m4-4 4 4" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" />
             <path d="M3 13v3a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-3" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" />
@@ -373,14 +373,16 @@ export default function ThumbnailTool({ strings: t, preset = "youtube" }: { stri
           <legend>{t.fitLabel}</legend>
           <div className="chips">
             {(["crop", "pad", "stretch"] as Fit[]).map((f) => (
-              <label
+              <button
                 key={f}
+                type="button"
                 className="chip"
-                data-fit-option={f}
+                data-fit={f}
+                aria-pressed={fit === f}
+                onClick={() => changeFit(f)}
               >
-                <input type="radio" name="fit" value={f} data-fit={f} aria-pressed={fit === f} checked={fit === f} onChange={() => changeFit(f)} />
-                                {f === "crop" ? t.fitCrop : f === "pad" ? t.fitPad : t.fitStretch}
-              </label>
+                {f === "crop" ? t.fitCrop : f === "pad" ? t.fitPad : t.fitStretch}
+              </button>
             ))}
           </div>
         </fieldset>
