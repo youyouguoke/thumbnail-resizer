@@ -360,23 +360,14 @@ export default function ThumbnailTool({ strings: t, preset = "youtube" }: { stri
       </div>
 
       <div className="rail">
-        <label
-          className="choose"
-          htmlFor="source"
-          tabIndex={0}
-          onKeyDown={(e) => {
-            if (e.key === "Enter" || e.key === " ") {
-              e.preventDefault();
-              inputRef.current?.click();
-            }
-          }}
-        >
+        <button type="button" className="choose" onClick={() => inputRef.current?.click()}>
           <svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true" focusable="false">
             <path d="M10 13V3m0 0L6 7m4-4 4 4" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" />
             <path d="M3 13v3a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-3" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" />
           </svg>
-          {file ? file.name : label("dropTitle")}
-        </label>
+          <span className="choose-label">{label("chooseFile")}</span>
+          <span className={file ? "file-name" : "file-name drop-hint"}>{file ? file.name : label("dropTitle")}</span>
+        </button>
 
         <fieldset className="field fit" data-tool-input="fit" data-fit={fit}>
           <legend>{t.fitLabel}</legend>
