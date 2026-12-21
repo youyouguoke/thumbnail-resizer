@@ -282,7 +282,7 @@ export default function ThumbnailTool({ strings: t, preset = "youtube" }: { stri
       data-split={tt ? undefined : "bench"}
       data-capability={preset === "tiktok" ? "resize-1080x1920" : "resize-1280x720"}
       data-operation="tool-spec"
-      data-fit={fit}
+      data-fit-current={fit}
       data-format={fmt}
       data-error={state === "error" ? "bad-file" : undefined}
       aria-label={label("toolLabel")}
@@ -360,35 +360,27 @@ export default function ThumbnailTool({ strings: t, preset = "youtube" }: { stri
       </div>
 
       <div className="rail">
-        <label
-          className="choose"
-          htmlFor="source"
-          tabIndex={0}
-          onKeyDown={(e) => {
-            if (e.key === "Enter" || e.key === " ") {
-              e.preventDefault();
-              inputRef.current?.click();
-            }
-          }}
-        >
+        <button type="button" className="choose" aria-controls="source" onClick={() => inputRef.current?.click()}>
           <svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true" focusable="false">
             <path d="M10 13V3m0 0L6 7m4-4 4 4" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" />
             <path d="M3 13v3a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-3" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" />
           </svg>
-          {file ? file.name : label("dropTitle")}
-        </label>
+          <span className="choose-label">{label("chooseFile")}</span>
+          <span className={file ? "file-name" : "file-name drop-hint"}>{file ? file.name : label("dropTitle")}</span>
+        </button>
 
-        <fieldset className="field fit" data-tool-input="fit" data-fit={fit}>
+        <fieldset className="field fit" data-tool-input="fit">
           <legend>{t.fitLabel}</legend>
           <div className="chips">
             {(["crop", "pad", "stretch"] as Fit[]).map((f) => (
               <label
                 key={f}
                 className="chip"
-                data-fit-option={f}
+                data-fit={f}
+                aria-pressed={fit === f}
               >
-                <input type="radio" name="fit" value={f} data-fit={f} aria-pressed={fit === f} checked={fit === f} onChange={() => changeFit(f)} />
-                                {f === "crop" ? t.fitCrop : f === "pad" ? t.fitPad : t.fitStretch}
+                <input type="radio" name="fit" value={f} checked={fit === f} onChange={() => changeFit(f)} />
+                {f === "crop" ? t.fitCrop : f === "pad" ? t.fitPad : t.fitStretch}
               </label>
             ))}
           </div>

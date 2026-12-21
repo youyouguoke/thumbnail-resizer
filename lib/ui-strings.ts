@@ -31,6 +31,7 @@ const primary = {
   formatJpg: "JPG",
   formatPng: "PNG",
   formatWebp: "WebP",
+  chooseFile: "Choose file",
   goNotReady: "Choose an image to resize",
   goWorking: "Reading your image…",
   goReady: "Resize to 1280 × 720",
@@ -68,6 +69,7 @@ const primary = {
   ttSafeSide: "Profile, like and comment buttons",
   ttSafeBottom: "Caption and sound",
   ttNotReady: "Choose an image for your cover",
+  ttChooseFile: "Choose file",
 } satisfies Record<string, string>;
 
 export type UiStringKey = keyof typeof primary;
