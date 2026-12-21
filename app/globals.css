@@ -594,3 +594,16 @@ form.contact-form input:focus-visible, form.contact-form textarea:focus-visible 
 ol.steps li:not(:has(.n)) { display: block; }
 ol.steps li:not(:has(.n)) > strong { display: block; font-family: var(--font-display); font-size: 18px; }
 ol.steps li:not(:has(.n)) > strong + p { margin-top: 6px; }
+
+/* Guides: equal-width card galleries and the diagrams drawn in code (kept area, trimmed area, cut line). */
+.cards.equal { grid-template-columns: repeat(auto-fit, minmax(min(280px, 100%), 1fr)); align-items: stretch; }
+.doc-section .diagram { margin-top: var(--space-group); }
+.dg-ink { fill: var(--text); }
+.dg-subject { fill: var(--surface-2); }
+.dg-furniture { fill: var(--text-dim); }
+.dg-lost { fill: var(--line); opacity: 0.55; }
+.dg-kept { fill: var(--accent); opacity: 0.12; }
+.dg-line { fill: none; stroke: var(--line-mid); stroke-width: 2; }
+.dg-cut { fill: none; stroke: var(--accent); stroke-width: 2; stroke-dasharray: 6 5; }
+.dg-text { font: 600 13px/1.2 var(--font-sans, sans-serif); text-anchor: middle; fill: var(--text); }
+.dg-small { font-weight: 500; font-size: 12px; fill: var(--text-dim); }

@@ -53,7 +53,7 @@
     {
       "id": "platform",
       "title": "About the 1080 × 1920 preset",
-      "body": "1080 × 1920 is the 9:16 size the tool uses for a TikTok cover; it is the tool's preset and the shape a phone screen shows, not a published TikTok specification. This site is not affiliated with TikTok. Nothing is uploaded: the picture is resized in your browser and never leaves your device.",
+      "body": "1080 × 1920 is the 9:16 size the tool uses for a TikTok cover; it is the tool's preset and the shape a phone screen shows, not a published TikTok specification. The dimensions, the profile grid crop and the safe zone are set out in [TikTok thumbnail size](/tiktok-thumbnail-size/). This site is not affiliated with TikTok. Nothing is uploaded: the picture is resized in your browser and never leaves your device.",
       "items": [
         "Preset: 1080 × 1920 (9:16)",
         "Resized in your browser, no upload"

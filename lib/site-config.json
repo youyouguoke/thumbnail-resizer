@@ -301,6 +301,17 @@
       ],
       "verdict": "not_applicable",
       "lastModified": "2026-12-19"
+    },
+    {
+      "path": "/tiktok-thumbnail-size/",
+      "contentKey": "tiktok-thumbnail-size",
+      "role": "guide",
+      "title": "TikTok Thumbnail Size: 1080 × 1920 and the Cover Safe Zone",
+      "description": "The TikTok cover is a video frame at 1080 × 1920 (9:16), and the profile grid crops it again. The dimensions, the safe zone and how to resize a picture.",
+      "index": true,
+      "navLabel": "TikTok thumbnail size",
+      "lastModified": "2026-12-21",
+      "canonical": "/tiktok-thumbnail-size/"
     }
   ],
   "nav": [
@@ -311,6 +322,10 @@
     {
       "label": "TikTok Resizer",
       "href": "/tiktok-thumbnail-resizer/"
+    },
+    {
+      "label": "TikTok Thumbnail Size",
+      "href": "/tiktok-thumbnail-size/"
     }
   ],
   "navGroups": [
@@ -328,6 +343,10 @@
         {
           "label": "GTA 6 Awards",
           "href": "/gta-vi-game-awards/"
+        },
+        {
+          "label": "TikTok Thumbnail Size",
+          "href": "/tiktok-thumbnail-size/"
         }
       ]
     }
@@ -1625,6 +1644,10 @@
         {
           "label": "GTA 6 at the Game Awards",
           "href": "/gta-vi-game-awards/"
+        },
+        {
+          "label": "TikTok Thumbnail Size",
+          "href": "/tiktok-thumbnail-size/"
         }
       ]
     },

@@ -1,0 +1,119 @@
+{
+  "title": "TikTok Thumbnail Size: 1080 × 1920 and the Cover Safe Zone",
+  "description": "The TikTok cover is a video frame at 1080 × 1920 (9:16), and the profile grid crops it again. The dimensions, the safe zone and how to resize a picture.",
+  "h1": "TikTok Thumbnail Size: 1080 × 1920 and the Safe Zone",
+  "heroText": "A TikTok cover works at 1080 × 1920 pixels (9:16) — the full video frame. That is this site's preset, not a published TikTok spec: TikTok has not published pixel dimensions for covers, and its [cover instructions](https://www.tiktok.com/support/faq_detail?id=7636670084584479253&category=web_account#2) as last read in December 2026 only say the cover is a frame chosen from the video. This page covers why the video frame is the cover size, how the profile grid and the feed crop it, and how to resize a picture to 1080 × 1920 with the [TikTok thumbnail resizer](/tiktok-thumbnail-resizer/).",
+  "ctas": [
+    {
+      "label": "Resize my TikTok cover",
+      "href": "/tiktok-thumbnail-resizer/",
+      "primary": true
+    },
+    {
+      "label": "YouTube thumbnail size instead",
+      "href": "/youtube-thumbnail-size/"
+    }
+  ],
+  "sections": [
+    {
+      "id": "no-separate-spec",
+      "title": "Why there is no separate cover spec",
+      "body": "TikTok has not published pixel dimensions for the cover, because a cover is not a file you make: it is a frame picked from the video itself. Whatever size the video is, that frame is the cover. So the cover size follows the video frame size, and this site's default of 1080 × 1920 — a 9:16 vertical frame — is a sensible frame to work in, not a number TikTok published.",
+      "items": [
+        {
+          "title": "Official statements",
+          "body": "TikTok's own guidance only describes choosing a cover frame from the video. It gives no pixel size for that frame, and none should be quoted as official."
+        },
+        {
+          "title": "This site's default",
+          "body": "1080 × 1920 is the preset the [resizer on this site](/tiktok-thumbnail-resizer/) exports: a full-quality 9:16 frame that survives the crops described below. It is marked as a site default everywhere it appears."
+        }
+      ]
+    },
+    {
+      "id": "profile-grid-crop",
+      "title": "How the profile grid crops a cover",
+      "body": "The cover you choose is a full 9:16 frame, but on your profile it appears in a much smaller grid tile that crops that frame. The top and bottom of the picture can be lost there. Treat the tile's exact proportions as a third-party approximation — TikTok has not published a figure — and keep the subject in the middle of the frame so it survives the crop.",
+      "items": [
+        {
+          "title": "What the tile keeps",
+          "body": "The centre band of the frame. A face or title placed there reads clearly even in a small tile."
+        },
+        {
+          "title": "What the tile loses",
+          "body": "The extreme top and bottom. Text or a subject near either edge may disappear on the profile grid even though it shows in the feed."
+        }
+      ]
+    },
+    {
+      "id": "safe-zone",
+      "title": "Keep the subject clear of the buttons and caption",
+      "body": "In the feed, the right-side action buttons and the bottom caption overlay sit on top of the video frame and its cover. This is safe-zone guidance, not an official number: keep the subject centred and away from the edges, and no platform furniture will sit on top of it.",
+      "items": [
+        {
+          "title": "Right edge",
+          "body": "The like, comment and share buttons run down the right side. Do not put a face or a headline under them."
+        },
+        {
+          "title": "Bottom third",
+          "body": "The caption and the account name cover the lower part of the frame. Keep important detail above it."
+        },
+        {
+          "title": "Centre wins",
+          "body": "A subject in the centre of the frame clears the feed overlays and the profile grid crop at the same time."
+        }
+      ]
+    },
+    {
+      "id": "photo-posts",
+      "title": "Photo posts use the same frame",
+      "body": "Photo posts on TikTok use the same 9:16 frame as videos, so a cover made at 1080 × 1920 with this site's preset also fits photo posts. One export serves both."
+    },
+    {
+      "id": "check-first",
+      "title": "Check a picture before posting",
+      "body": "Before you resize anything, check what you have. Open the [TikTok thumbnail resizer](/tiktok-thumbnail-resizer/), drop the picture in, and read the size and ratio the tool shows. Then judge the crop in the frame preview: if the subject sits where the profile tile or the caption overlay will land, reposition it before you export."
+    },
+    {
+      "id": "resize",
+      "title": "Resize it to 1080 × 1920",
+      "body": "When the picture is the wrong size or shape, the tool's 1080 × 1920 preset does the work. If your picture is a horizontal 1280 × 720 YouTube thumbnail instead, the [YouTube thumbnail size guide](/youtube-thumbnail-size/) is the page for that job.",
+      "items": [
+        {
+          "title": "Add the picture",
+          "body": "Drop your file onto the [resizer](/tiktok-thumbnail-resizer/) or pick it from your device. It never leaves your browser."
+        },
+        {
+          "title": "Choose Crop or Pad",
+          "body": "Crop trims the edges to reach 9:16; Pad keeps the whole picture and fills the space beside it. Pick Crop when the subject is centred, Pad when nothing can be cut."
+        },
+        {
+          "title": "Position the subject inside the safe zone",
+          "body": "Drag the picture in the preview until the subject sits in the centre band, clear of the right-side buttons and the bottom caption area."
+        },
+        {
+          "title": "Download",
+          "body": "Export as JPG, PNG or WebP, with the file weight shown beside the download button before you save."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "Is 1080 × 1920 TikTok's official cover spec?",
+      "answer": "No. TikTok has not published pixel dimensions for covers. 1080 × 1920 is this site's default preset, chosen because it is a full 9:16 video frame."
+    },
+    {
+      "question": "Are the cover size and the video size the same?",
+      "answer": "Yes. The cover is a frame chosen from the video, so whatever size the video frame is, the cover is that size too."
+    },
+    {
+      "question": "Can I upload a separate cover image?",
+      "answer": "No. A TikTok cover is selected from the video's own frames; there is no separate cover file to upload. To control the cover, make the frame you want to pick look right — which is what resizing to 1080 × 1920 helps with."
+    },
+    {
+      "question": "Which format should I download?",
+      "answer": "JPG for photos, PNG for graphics and text with flat colours, and WebP when you want the smallest file at the same visible quality. The tool offers all three, with the file weight shown before you download."
+    }
+  ]
+}
