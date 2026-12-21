@@ -147,7 +147,13 @@ export default function ThumbnailTool({ strings: t, preset = "youtube" }: { stri
   /* Render the frame and hand it to the browser as a download. */
   const run = useCallback(
     async (download: boolean) => {
-      if (!file || state === "working") return;
+      if (state === "working") return;
+      if (!file) {
+        setState("error");
+        setStatusKind("error");
+        setStatus(label("goNotReady"));
+        return;
+      }
       setState("working");
       setStatusKind("info");
       setStatus(t.statusReading);
@@ -179,7 +185,7 @@ export default function ThumbnailTool({ strings: t, preset = "youtube" }: { stri
   );
 
   const adjusting = !!file && !!srcSize && !hasResult && state !== "working" && state !== "error";
-  const notReady = !file || state === "working";
+  const notReady = state === "working";
   const goLabel = state === "working" ? t.goWorking : file ? (tt ? t.ttDownload : label("goDownload")).replace("{fmt}", t[("format" + fmt[0].toUpperCase() + fmt.slice(1)) as "formatJpg"]) : label("goNotReady");
   const limitLine = outBytes == null ? "" : out.limit ? (outBytes <= out.limit ? t.underLimit : t.overLimit).replace("{size}", kb(outBytes)) : t.sizeLine.replace("{size}", kb(outBytes));
   const scalePct = srcSize ? Math.round((out.w / srcSize.w) * 100) : null;
@@ -379,10 +385,9 @@ export default function ThumbnailTool({ strings: t, preset = "youtube" }: { stri
               <label
                 key={f}
                 className="chip"
-                data-fit={f}
-                aria-pressed={fit === f}
+                data-fit-option={f}
               >
-                <input type="radio" name="fit" value={f} checked={fit === f} onChange={() => changeFit(f)} />
+                <input type="radio" name="fit" value={f} data-fit={f} aria-pressed={fit === f} checked={fit === f} onChange={() => changeFit(f)} />
                                 {f === "crop" ? t.fitCrop : f === "pad" ? t.fitPad : t.fitStretch}
               </label>
             ))}

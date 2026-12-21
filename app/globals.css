@@ -367,12 +367,12 @@ form .field label { color: var(--text-dim); font-size: 14px; font-weight: 600; }
 .spec-table td:last-child { min-width: 40%; }
 
 /* Figures drawn in code on the guide pages */
-.diagram { margin: 0 0 var(--space-group); padding: 20px; border: 1px solid var(--border); border-radius: 14px; background: var(--surface); }
+.cards.equal .diagram { margin: 0 0 var(--space-group); padding: 20px; border: 1px solid var(--border); border-radius: 14px; background: var(--surface); }
 .diagram-row { display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: center; gap: 24px 32px; margin: 0; }
 figure.compare .diagram-row > div { flex: 1 1 240px; max-width: 420px; }
 figure.compare img { width: 100%; height: auto; display: block; border-radius: 8px; border: 1px solid var(--border); }
 .diagram-row > div { display: flex; flex-direction: column; align-items: center; gap: 10px; margin: 0; }
-.diagram figcaption { font-size: 0.85rem; color: var(--ink-soft); text-align: center; max-width: 220px; }
+.cards.equal .diagram figcaption { font-size: 0.85rem; color: var(--ink-soft); text-align: center; max-width: 220px; }
 .dg-src, .dg-frame { fill: none; stroke: var(--ink); stroke-width: 1.5; }
 .dg-kept { fill: var(--accent); opacity: 0.18; }
 .dg-pad { fill: var(--ink); opacity: 0.06; }
@@ -594,3 +594,16 @@ form.contact-form input:focus-visible, form.contact-form textarea:focus-visible 
 ol.steps li:not(:has(.n)) { display: block; }
 ol.steps li:not(:has(.n)) > strong { display: block; font-family: var(--font-display); font-size: 18px; }
 ol.steps li:not(:has(.n)) > strong + p { margin-top: 6px; }
+
+/* Guides: equal-width card galleries and the diagrams drawn in code (kept area, trimmed area, cut line). */
+.cards.equal { grid-template-columns: repeat(auto-fit, minmax(min(280px, 100%), 1fr)); align-items: stretch; }
+.doc-section .diagram { margin-top: var(--space-group); }
+.grid-crop .dg-ink, .tt-safe-zone .dg-ink, .photo-post .dg-ink { fill: var(--text); }
+.grid-crop .dg-subject, .tt-safe-zone .dg-subject, .photo-post .dg-subject { fill: var(--surface-2); }
+.grid-crop .dg-furniture, .tt-safe-zone .dg-furniture, .photo-post .dg-furniture { fill: var(--text-dim); }
+.grid-crop .dg-lost, .tt-safe-zone .dg-lost, .photo-post .dg-lost { fill: var(--line); opacity: 0.55; }
+.grid-crop .dg-kept, .tt-safe-zone .dg-kept, .photo-post .dg-kept { fill: var(--accent); opacity: 0.12; }
+.grid-crop .dg-line, .tt-safe-zone .dg-line, .photo-post .dg-line { fill: none; stroke: var(--line-mid); stroke-width: 2; }
+.grid-crop .dg-cut, .tt-safe-zone .dg-cut, .photo-post .dg-cut { fill: none; stroke: var(--accent); stroke-width: 2; stroke-dasharray: 6 5; }
+.grid-crop .dg-text, .tt-safe-zone .dg-text, .photo-post .dg-text { font: 600 13px/1.2 var(--font-sans, sans-serif); text-anchor: middle; fill: var(--text); }
+.grid-crop .dg-small, .tt-safe-zone .dg-small, .photo-post .dg-small { font-weight: 500; font-size: 12px; fill: var(--text-dim); }

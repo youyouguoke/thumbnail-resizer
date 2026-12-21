@@ -196,7 +196,7 @@
     {
       "id": "platform",
       "title": "YouTube thumbnail versus TikTok cover",
-      "body": "A vertical video needs a different picture. The table sets the two side by side, using [TikTok's cover instructions](https://www.tiktok.com/support/faq_detail?id=7636670084584479253&category=web_account#2) for the TikTok column.",
+      "body": "A vertical video needs a different picture. The table sets the two side by side, using [TikTok's cover instructions](https://www.tiktok.com/support/faq_detail?id=7636670084584479253&category=web_account#2) for the TikTok column. The TikTok side, with its grid crop and safe zone, is covered in [TikTok thumbnail size](/tiktok-thumbnail-size/).",
       "table": {
         "caption": "YouTube thumbnail and TikTok cover compared",
         "columns": [
