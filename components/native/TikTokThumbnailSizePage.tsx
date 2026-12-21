@@ -42,7 +42,7 @@ function GridCropFigure() {
 /** The feed furniture over the frame: the right-side buttons and the bottom caption. */
 function SafeZoneFigure() {
   return (
-    <figure className="diagram safe-zone">
+    <figure className="diagram tt-safe-zone">
       <div className="diagram-row">
         <div>
           <svg viewBox="0 0 120 214" width="150" height="268" role="img" aria-label="A 9 to 16 frame with the action buttons down the right edge and the caption over the bottom third">
