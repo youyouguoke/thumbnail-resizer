@@ -497,10 +497,12 @@ figure.compare img { width: 100%; height: auto; display: block; border-radius: 8
 .tool .rail .primary { min-height: 54px; font-size: 17px; width: 100%; }
 /* The fit choice is one row of quiet links under the frame, not three buttons beside the primary: text only, underlined, no fill or border. */
 .tool.tr-viewfinder fieldset.fit .chips { gap: 4px 18px; flex-wrap: wrap; }
-.tool.tr-viewfinder fieldset.fit button.chip { flex: 0 1 auto; min-height: 24px; padding: 0; border: 0; border-radius: 0; background: none; color: #fff; font-weight: 500; text-decoration: underline; text-underline-offset: 4px; text-decoration-color: rgba(255,255,255,.55); }
-.tool.tr-viewfinder fieldset.fit button.chip:hover { color: #fff; text-decoration-color: var(--accent); }
-.tool.tr-viewfinder fieldset.fit button.chip[aria-pressed="true"] { color: #fff; font-weight: 700; text-decoration-color: var(--accent); }
-.tool.tr-viewfinder fieldset.fit button.chip:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.tool.tr-viewfinder fieldset.fit label.chip { flex: 0 1 auto; display: inline-flex; align-items: center; gap: 6px; min-height: 24px; padding: 0; border: 0; border-radius: 0; background: none; color: #fff; font-weight: 500; text-decoration: underline; text-underline-offset: 4px; text-decoration-color: rgba(255,255,255,.55); }
+.tool.tr-viewfinder fieldset.fit label.chip:hover { color: #fff; text-decoration-color: var(--accent); }
+.tool.tr-viewfinder fieldset.fit label.chip[aria-pressed="true"] { color: #fff; font-weight: 700; text-decoration-color: var(--accent); }
+.tool.tr-viewfinder fieldset.fit label.chip input[type="radio"] { flex: none; width: 10px; height: 10px; margin: 0; border-radius: 50%; border: 1.5px solid rgba(255,255,255,.6); background: transparent; box-shadow: none; cursor: pointer; }
+.tool.tr-viewfinder fieldset.fit label.chip[aria-pressed="true"] input[type="radio"] { background: var(--accent); border-color: var(--accent); box-shadow: none; }
+.tool.tr-viewfinder fieldset.fit label.chip:focus-within { outline: 2px solid var(--accent); outline-offset: 2px; }
 .tool .result-line { display: flex; flex-wrap: wrap; gap: 4px 14px; margin: 0; padding: 10px 12px; border-radius: 10px; background: #e9ebee; font-size: 14px; font-variant-numeric: tabular-nums; }
 .tool .rail .hint { margin: 0; font-size: 13px; }
 .tool .status:not(:empty) { color: var(--text-dim); font-size: 14px; }
@@ -513,7 +515,7 @@ figure.compare img { width: 100%; height: auto; display: block; border-radius: 8
   .tool .rail select, .tool .rail input, .tool .rail button { width: 100%; white-space: normal; overflow-wrap: anywhere; }
   /* One line, button height: the phone rail is narrow and the label must not wrap into a banner. */
   .tool .rail .primary { min-height: 48px; padding: 10px 12px; font-size: 15px; line-height: 1.25; }
-  .tool.tr-viewfinder fieldset.fit button.chip { min-height: 24px; }
+  .tool.tr-viewfinder fieldset.fit label.chip { min-height: 24px; }
   /* On a phone the choose control stays one button-high: the drop hint is hidden, the file name stays. */
   .tool.tr-viewfinder .rail .choose { min-height: 48px; height: auto; }
   .tool.tr-viewfinder .rail .choose .drop-hint { display: none; }

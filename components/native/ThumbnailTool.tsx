@@ -282,7 +282,7 @@ export default function ThumbnailTool({ strings: t, preset = "youtube" }: { stri
       data-split={tt ? undefined : "bench"}
       data-capability={preset === "tiktok" ? "resize-1080x1920" : "resize-1280x720"}
       data-operation="tool-spec"
-      data-fit={fit}
+      data-fit-current={fit}
       data-format={fmt}
       data-error={state === "error" ? "bad-file" : undefined}
       aria-label={label("toolLabel")}
@@ -369,20 +369,19 @@ export default function ThumbnailTool({ strings: t, preset = "youtube" }: { stri
           <span className={file ? "file-name" : "file-name drop-hint"}>{file ? file.name : label("dropTitle")}</span>
         </button>
 
-        <fieldset className="field fit" data-tool-input="fit" data-fit={fit}>
+        <fieldset className="field fit" data-tool-input="fit">
           <legend>{t.fitLabel}</legend>
           <div className="chips">
             {(["crop", "pad", "stretch"] as Fit[]).map((f) => (
-              <button
+              <label
                 key={f}
-                type="button"
                 className="chip"
                 data-fit={f}
                 aria-pressed={fit === f}
-                onClick={() => changeFit(f)}
               >
+                <input type="radio" name="fit" value={f} checked={fit === f} onChange={() => changeFit(f)} />
                 {f === "crop" ? t.fitCrop : f === "pad" ? t.fitPad : t.fitStretch}
-              </button>
+              </label>
             ))}
           </div>
         </fieldset>
