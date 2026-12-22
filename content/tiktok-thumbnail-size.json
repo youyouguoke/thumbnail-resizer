@@ -96,6 +96,67 @@
           "body": "Export as JPG, PNG or WebP, with the file weight shown beside the download button before you save."
         }
       ]
+    },
+    {
+      "id": "worked-example",
+      "title": "A worked example: a 1920 × 1080 landscape photo",
+      "body": "Take a photo that is 1920 × 1080 — the landscape shape phones and cameras shoot by default. The target is 1080 × 1920, so the picture is 9:16 the wrong way round: it is wider than it is tall, and the cover needs the opposite.",
+      "items": [
+        {
+          "title": "What goes in",
+          "body": "The landscape photo, dropped onto the resizer. The tool reads it as 1920 × 1080, a 16:9 frame, and shows it inside the 9:16 cover frame so you can see how much will change."
+        },
+        {
+          "title": "What the tool does with Crop",
+          "body": "At 9:16, a 1080-pixel-tall crop keeps a slice about 608 pixels wide, so roughly two thirds of the landscape width goes and the subject has to be near the middle to survive."
+        },
+        {
+          "title": "What comes out",
+          "body": "Either way the export is 1080 × 1920. With Pad the whole 1920-pixel width is kept and the frame fills above and below; with Crop the kept slice is exported at full 1080 × 1920 quality."
+        }
+      ]
+    },
+    {
+      "id": "crop-or-pad-choice",
+      "title": "Crop or pad: how to decide",
+      "body": "Both modes reach the same 1080 × 1920 export; they differ in what they do with the picture you already have. Decide from the subject, not from the mode list.",
+      "items": [
+        {
+          "title": "Choose Crop when",
+          "body": "The subject sits near the centre and the edges carry nothing you need — sky, background or letterboxing. Crop keeps the subject large in the frame, which reads best in the small profile tile."
+        },
+        {
+          "title": "Choose Pad when",
+          "body": "Any cut would remove something that matters: a group where people stand near the sides, a poster, a screenshot, a graphic with text running to the margins. Pad keeps every pixel and adds neutral space instead."
+        },
+        {
+          "title": "Choose either when",
+          "body": "The subject is centred and the picture already has room above and below. Preview both, then keep whichever puts the subject deeper in the centre band the profile grid keeps."
+        }
+      ]
+    },
+    {
+      "id": "troubleshooting",
+      "title": "When the exported cover looks wrong",
+      "body": "Most cover problems come from one of four places. Each fix below is done in the resizer before you export again, and none of them needs the picture re-shot.",
+      "items": [
+        {
+          "title": "The subject is cut in half",
+          "body": "Crop trimmed into the subject instead of around it. Switch to Pad, or drag the picture inside the preview until the subject sits fully inside the centre band."
+        },
+        {
+          "title": "Text is unreadable in the profile tile",
+          "body": "The tile is small, so fine text dies. Export again with the headline larger inside the frame, or drop secondary text — only one line needs to survive the grid crop."
+        },
+        {
+          "title": "The export is blurry",
+          "body": "The source was smaller than the frame and was stretched to fill it. Start from the largest version of the picture you have; a 1080 × 1920 cover cannot be sharper than what went in."
+        },
+        {
+          "title": "The file is too heavy",
+          "body": "Export as JPG or WebP instead of PNG for a photograph. The tool shows the file weight beside the download button, so compare formats before saving."
+        }
+      ]
     }
   ],
   "faq": [
@@ -114,6 +175,14 @@
     {
       "question": "Which format should I download?",
       "answer": "JPG for photos, PNG for graphics and text with flat colours, and WebP when you want the smallest file at the same visible quality. The tool offers all three, with the file weight shown before you download."
+    },
+    {
+      "question": "Why does my cover look different in the profile grid?",
+      "answer": "The profile grid shows a square crop of the cover, taken from its centre. Content near the top or bottom of the 1080 × 1920 frame disappears there, which is why the guide keeps the subject in the centre band."
+    },
+    {
+      "question": "Does the cover have to be exactly 1080 × 1920?",
+      "answer": "TikTok scales covers to fit its 9:16 frame, so any picture with the same 9:16 shape works. 1080 × 1920 is the largest frame the app displays, so exporting at that size keeps the cover sharp everywhere it shows."
     }
   ]
 }

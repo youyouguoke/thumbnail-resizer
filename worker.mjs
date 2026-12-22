@@ -110,6 +110,59 @@ export function cacheControlFor(pathname, status) {
   return (status === 200 || status === 304) && (pathname.startsWith("/_next/static/") || pathname.startsWith("/__shipsite/static/")) ? "public, max-age=31536000, immutable" : null;
 }
 
+// - Production only: a static public page opened on the www twin of
+//   NEXT_PUBLIC_SITE_URL (the domain zone, thumbnailresizer.app) moves once
+//   to the canonical host. Only clean GET/HEAD page URLs redirect: nothing
+//   with a session, token or payment query, nothing under an api, auth or
+//   checkout path, no port, no non-https request, no workers.dev or other
+//   host that is not the twin, and only when the configured site URL is a
+//   publishable https host. The preview never redirects, and every /api,
+//   sign-in, payment and webhook path keeps answering where it was asked.
+export function publicHostRedirect(request, env) {
+  if (env.SHIPSITE_ENVIRONMENT !== "production" || !["GET", "HEAD"].includes(request.method)) return null;
+  const url = new URL(request.url);
+  let site;
+  try { site = new URL(env.NEXT_PUBLIC_SITE_URL); } catch { return null; }
+  if (site.protocol !== "https:" || site.port || site.pathname !== "/" || url.port || url.protocol !== "https:" ||
+      !site.hostname.includes(".") || /(?:^|\.)(?:workers\.dev|pages\.dev|localhost)$/.test(site.hostname)) return null;
+  const twin = site.hostname.startsWith("www.") ? site.hostname.slice(4) : "www." + site.hostname;
+  if (url.hostname !== twin || !/^\/(?:[a-z0-9-]+\/)*[a-z0-9-]*$|^\/(?:robots\.txt|sitemap\.xml)$/i.test(url.pathname) ||
+      /\/(?:api|auth|oauth|callback|login|logout|sign-?in|sign-?up|account|billing|checkout|pay|payment|webhook|admin)(?:\/|$)/i.test(url.pathname) ||
+      /(?:^|[?&])(?:code|token|state|session_id)=/i.test(url.search)) return null;
+  url.hostname = site.hostname;
+  return url.href;
+}
+
+// - Production only: a deploy swap can briefly answer 404 for a hashed
+//   stylesheet an older cached page still asks for. The previous public copy
+//   (marked X-Shipsite-Style when it was stored) is served back for that
+//   exact URL, so the visitor's page keeps its styles, and each fresh 200 is
+//   stored for the next gap. Search strings, authorized or ranged requests
+//   and every non-production environment are passed straight through; a
+//   cache that is unavailable never blocks asset delivery.
+export async function retainedStyle(request, response, env, ctx) {
+  const url = new URL(request.url);
+  if (env.SHIPSITE_ENVIRONMENT !== "production" || request.method !== "GET" || url.search ||
+      request.headers.has("Authorization") || request.headers.has("Range") ||
+      !/^\/(?:_next\/static\/(?:chunks|css)|__shipsite\/static)\/(?:recipe\.)?[a-z0-9_-]{8,}\.css$/i.test(url.pathname)) return response;
+  try {
+    const cache = globalThis.caches?.default;
+    if (!cache) return response;
+    if (response.status === 404) {
+      const old = await cache.match(url.href);
+      if (old?.status === 200 && old.headers.get("X-Shipsite-Style") === "1" && /^text\/css\b/i.test(old.headers.get("Content-Type"))) return old;
+    }
+    if (ctx?.waitUntil && response.status === 200 && /^text\/css\b/i.test(response.headers.get("Content-Type")) &&
+        !response.headers.has("Set-Cookie") && !/private|no-store/i.test(response.headers.get("Cache-Control"))) {
+      const copy = new Response(response.clone().body, { headers: {
+        "Content-Type": "text/css; charset=utf-8", "Cache-Control": "public, max-age=2592000, immutable", "X-Shipsite-Style": "1",
+      } });
+      ctx.waitUntil(cache.put(url.href, copy).catch(() => {}));
+    }
+  } catch { /* Cache availability never blocks asset delivery. */ }
+  return response;
+}
+
 // Contact form. Each message lands in the D1 table shipsite_contact_messages
 // (owner-accounts.md): id "msg_" + 16 lowercase hex chars, path the page it
 // was sent from, payload a JSON object with name, email, message and any
@@ -215,13 +268,23 @@ async function handleEvents(request, env) {
 }
 
 export default {
-  async fetch(request, env) {
+  async fetch(request, env, ctx) {
     const secureUrl = httpsRedirectFor(request.url);
     if (secureUrl) return new Response(null, { status: httpsRedirectStatus(request.method), headers: { Location: secureUrl, "Cache-Control": "public, max-age=3600" } });
     const { pathname } = new URL(request.url);
     if (pathname === "/api/_site/contact") return handleContact(request, env);
     if (pathname === "/api/_site/events") return handleEvents(request, env);
-    const response = await env.ASSETS.fetch(request);
+    // Production only: a static public page landing on the www twin of the
+    // canonical site URL moves once to the canonical host. API routes, sign-in,
+    // checkout and anything carrying an auth or payment query keep answering
+    // where they were asked, and the preview never redirects.
+    const hostRedirect = publicHostRedirect(request, env);
+    if (hostRedirect) return new Response(null, { status: 308, headers: { Location: hostRedirect, "Cache-Control": "public, max-age=3600" } });
+    let response = await env.ASSETS.fetch(request);
+    // Production only: keep the exact hashed public stylesheet in the edge
+    // cache, and on a 404 from a deploy boundary serve the cached copy back.
+    // Never blocks or rewrites the asset itself.
+    response = await retainedStyle(request, response, env, ctx);
     const headers = new Headers(response.headers);
     const cacheControl = cacheControlFor(new URL(request.url).pathname, response.status);
     if (cacheControl) headers.set("Cache-Control", cacheControl);

@@ -334,8 +334,13 @@ export default function ThumbnailTool({ strings: t, preset = "youtube" }: { stri
                 }}
               />
             ) : (
-              <button type="button" className="placeholder" onClick={() => inputRef.current?.click()}>
-                {t.previewEmpty}
+              <button
+                type="button"
+                className={"placeholder" + (state === "error" ? " placeholder-error" : "")}
+                onClick={() => inputRef.current?.click()}
+                data-kind={state === "error" ? "error" : undefined}
+              >
+                {state === "error" && status ? status : t.previewEmpty}
               </button>
             )}
             {tt && adjusting && (
