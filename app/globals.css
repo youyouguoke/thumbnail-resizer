@@ -141,8 +141,8 @@ footer.site a:hover { color: var(--text); }
 footer.site .ss-footer-small { max-width: 74ch; line-height: 1.5; }
 
 /* ── Tool-first first screen: one compact title line, the tool centred and large. ── */
-.tool-page { display: flex; flex-direction: column; align-items: center; padding: 20px 0 8px; }
-.tool-page .tool { width: 100%; max-width: 1056px; margin-inline: auto; }
+.tool-page { display: flex; flex-direction: column; align-items: stretch; padding: 20px 0 8px; }
+.tool-page .tool { width: 100%; max-width: 1056px; margin-inline: 0; }
 .tool-title { margin: 0 0 14px; font-size: clamp(22px, 2.4vw, 30px); line-height: 1.2; text-align: center; text-wrap: balance; max-width: 40ch; }
 .tool-lede { margin: 12px auto 0; max-width: 72ch; text-align: center; }
 @media (max-width: 720px) {
@@ -533,7 +533,7 @@ figure.compare img { width: 100%; height: auto; display: block; border-radius: 8
 .table-wrap caption { caption-side: top; text-align: left; white-space: normal; width: auto; }
 .table-wrap table { width: 100%; }
 /* One content edge: the page head, the tool block and the footer columns start where sections do. */
-.page-head { box-sizing: border-box; inline-size: min(var(--ss-feature), 100% - 2 * var(--ss-gutter)); margin-inline: auto; }
+.page-head { box-sizing: border-box; inline-size: 100%; margin-inline: 0; }
 footer.site .ss-footer-cols { padding-left: 0; }
 @media (max-width: 767px) {
   .tool-page { padding-inline: var(--ss-gutter); }

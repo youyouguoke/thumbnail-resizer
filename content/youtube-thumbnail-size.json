@@ -177,29 +177,47 @@
     {
       "id": "fit",
       "title": "Crop, pad or stretch a picture into the frame",
-      "body": "Most pictures are not 16:9 to begin with, so something has to give. There are three honest ways to fit one, and the resizer on the home page does each on request.",
-      "steps": [
-        {
-          "title": "Crop",
-          "body": "The picture is trimmed top and bottom (a phone photo) or left and right (a tall crop) until it matches the frame. Nothing is added; the edges are lost. Best when the subject sits in the centre."
-        },
-        {
-          "title": "Pad",
-          "body": "The whole picture is kept and solid bars fill the empty space above and below it, or beside it. Best for a screenshot or a logo you cannot cut. Match the bar colour to the picture and it reads as a design choice."
-        },
-        {
-          "title": "Stretch",
-          "body": "The picture is pulled to the frame's shape. A small correction of a few percent is invisible; more than that makes faces look wrong. Use it last."
-        }
-      ]
+      "body": "Most pictures are not 16:9 to begin with, so something has to give. There are three honest ways to fit one, and the resizer on the home page does each on request. Whichever you pick, the YouTube thumbnail size stays 1280 × 720 — only what happens at the edges changes.",
+      "table": {
+        "caption": "The three ways to fit a picture into the frame",
+        "columns": [
+          "Fit",
+          "What happens to the picture",
+          "Best when"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Crop",
+              "Trimmed top and bottom (a phone photo) or left and right (a tall crop) until it matches the frame. Nothing is added; the edges are lost.",
+              "The subject sits in the centre"
+            ]
+          },
+          {
+            "cells": [
+              "Pad",
+              "The whole picture is kept and solid bars fill the empty space above and below it, or beside it. Match the bar colour to the picture and it reads as a design choice.",
+              "A screenshot or a logo you cannot cut"
+            ]
+          },
+          {
+            "cells": [
+              "Stretch",
+              "Pulled to the frame's shape. A small correction of a few percent is invisible; more than that makes faces look wrong.",
+              "Nothing else will do — use it last"
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "platform",
       "title": "YouTube thumbnail versus TikTok cover",
-      "body": "A vertical video needs a different picture. The table sets the two side by side, using [TikTok's cover instructions](https://www.tiktok.com/support/faq_detail?id=7636670084584479253&category=web_account#2) for the TikTok column. The TikTok side, with its grid crop and safe zone, is covered in [TikTok thumbnail size](/tiktok-thumbnail-size/).",
+      "body": "A vertical video needs a different picture. The table sets the two side by side, using [TikTok's cover instructions](https://www.tiktok.com/support/faq_detail?id=7636670084584479253&category=web_account#2) for the TikTok column. The TikTok side, with its grid crop and safe zone, is covered in [TikTok thumbnail size](/tiktok-thumbnail-size/). Where TikTok publishes no pixel size for covers, the YouTube thumbnail size is fixed at 1280 × 720.",
       "table": {
         "caption": "YouTube thumbnail and TikTok cover compared",
         "columns": [
+          "What",
           "YouTube thumbnail",
           "TikTok cover"
         ],
@@ -247,7 +265,7 @@
     {
       "id": "closing",
       "title": "Ready to fit your picture?",
-      "body": "Bring any JPG, PNG or WebP on your device and leave with a 1280 × 720 file and its size shown."
+      "body": "Bring any JPG, PNG or WebP on your device and leave with a 1280 × 720 file and its size shown — the YouTube thumbnail size the platform expects, ready to upload."
     }
   ],
   "faq": [
@@ -257,7 +275,7 @@
     },
     {
       "question": "Is 1280 × 720 the same as 720p?",
-      "answer": "Yes. The 720 in 720p is the number of pixel rows, so 1280 × 720 is a 720p frame. It is the size a standard YouTube player shows, which is why it is treated as the standard thumbnail size."
+      "answer": "Yes. The 720 in 720p is the number of pixel rows, so 1280 × 720 is a 720p frame. It is the size a standard YouTube player shows, which is why it is treated as the standard thumbnail size. The YouTube thumbnail size has stayed 1280 × 720 on every device, so one export serves the app, Studio and the cards."
     },
     {
       "question": "What happens if my thumbnail is over 2 MB?",
