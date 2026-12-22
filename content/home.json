@@ -68,6 +68,11 @@
       }
     },
     {
+      "id": "worked-example",
+      "title": "A worked example you can check with a calculator",
+      "body": "A typical phone photo is 4:3, e.g. 3024×2268 pixels, and a 16:9 thumbnail is 1280×720, so the two shapes do not match and something has to give. Crop keeps the width: the frame uses all 3024 pixels across and 3024 × 9 ÷ 16 = 1701 pixels of height, which cuts away 2268 − 1701 = 567 pixels of height in total, about 283 pixels from the top and the bottom if the crop is centred. Nothing is stretched; you just lose the top and bottom strips. Pad keeps the whole photo: scaled to fit the height, the photo becomes 720 pixels tall and 720 × 4 ÷ 3 = 960 pixels wide, so the frame adds (1280 − 960) ÷ 2 = 160-pixel bars on the left and the right. Either way the exported file is exactly 1280×720. Want the step-by-step version? See [how to resize an image for a YouTube thumbnail](/resize-image-for-youtube-thumbnail/)."
+    },
+    {
       "id": "where-it-shows",
       "title": "Where the thumbnail shows",
       "body": "The 1280×720 frame is what YouTube shows on the video page, in search results, in the suggested column and on the phone home feed. Text that reads in the frame here is the text viewers will see, at the same crop."
