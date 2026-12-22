@@ -33,7 +33,7 @@
     {
       "id": "file-types",
       "title": "JPG, PNG or WebP",
-      "body": "The download menu offers JPG, PNG and WebP; JPG is selected because it is the smallest for photos and the format YouTube recommends. Choose PNG for a graphic with sharp text, or WebP when you want the same look at a lower weight. The output size is always 1280×720 whatever format you pick.",
+      "body": "The download menu offers JPG, PNG and WebP; JPG is selected because it is the smallest for photos and the format YouTube recommends. Choose PNG for a graphic with sharp text, or WebP when you want the same look at a lower weight — Google's [WebP pages](https://developers.google.com/speed/webp) measure it at about a quarter smaller than a JPG of the same picture. The output size is always 1280×720 whatever format you pick.",
       "table": {
         "caption": "What each file type suits",
         "columns": [
@@ -63,8 +63,7 @@
               "Older desktop software may not open it"
             ]
           }
-        ],
-        "lastCheckedAt": "2026-12-19"
+        ]
       }
     },
     {
@@ -75,7 +74,7 @@
     {
       "id": "where-it-shows",
       "title": "Where the thumbnail shows",
-      "body": "The 1280×720 frame is what YouTube shows on the video page, in search results, in the suggested column and on the phone home feed. Text that reads in the frame here is the text viewers will see, at the same crop."
+      "body": "The 1280×720 frame is what YouTube shows on the video page, in search results, in the suggested column and on the phone home feed — [YouTube's thumbnail guidance](https://support.google.com/youtube/answer/72431) lists the same dimensions and the same 2 MB limit this guide covers. Text that reads in the frame here is the text viewers will see, at the same crop."
     },
     {
       "id": "design",
@@ -105,6 +104,10 @@
       "id": "limits",
       "title": "Limits",
       "body": "Pictures up to 24 megapixels load and resize in a browser; the resizing runs on your device, so nothing is uploaded and no account is needed. The tool makes one 1280×720 file from one picture; it does not add text, arrows or effects, which most creators do in their own editor first."
+    },
+    {
+      "id": "faq",
+      "title": "Questions about resizing a thumbnail"
     },
     {
       "id": "closing",

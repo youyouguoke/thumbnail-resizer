@@ -19,7 +19,7 @@
     {
       "id": "dimensions",
       "title": "The dimensions YouTube asks for",
-      "body": "Three rules decide whether a custom thumbnail is accepted, and they come from [YouTube's own thumbnail guidance](https://support.google.com/youtube/answer/72431?hl=en) as last read in September 2026. That guidance now suggests a larger 4K file; 1280 × 720 stays the standard because it is the size the player shows.",
+      "body": "Three rules decide whether a custom thumbnail is accepted, and they come from [YouTube's own thumbnail guidance](https://support.google.com/youtube/answer/72431?hl=en) as last read in September 2026. That guidance now suggests a larger 4K file; 1280 × 720 stays the standard because it is the size the player shows. Design in that YouTube thumbnail size and the file still reads when a channel page or search result shows the card at a fraction of those pixels.",
       "items": [
         {
           "title": "The ratio matters more than the pixel count",
@@ -111,7 +111,7 @@
     {
       "id": "file-size",
       "title": "The 2 MB file size limit",
-      "body": "YouTube's guidance limits a thumbnail uploaded from a phone to 2 MB. A desktop upload is not held to that figure, but a file under 2 MB is the safe rule everywhere, and a 1280 × 720 export rarely comes close.",
+      "body": "YouTube's guidance limits a thumbnail uploaded from a phone to 2 MB. A desktop upload is not held to that figure, but a file under 2 MB is the safe rule everywhere, and a 1280 × 720 export rarely comes close. The cap does not grow with the video either: because the YouTube thumbnail size is fixed at 1280 × 720, a ten-hour stream and a short clip take the same picture.",
       "items": [
         {
           "title": "You see the size before you upload",

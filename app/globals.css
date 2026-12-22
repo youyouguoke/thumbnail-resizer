@@ -617,6 +617,8 @@ ol.steps li:not(:has(.n)) > strong + p { margin-top: 6px; }
 /* Guides: equal-width card galleries and the diagrams drawn in code (kept area, trimmed area, cut line). */
 .cards.equal { grid-template-columns: repeat(auto-fit, minmax(min(280px, 100%), 1fr)); align-items: stretch; }
 .doc-section .diagram { margin-top: var(--space-group); }
+/* The how-to example photo: a tall source shown cropped to the wide frame the tool exports. */
+figure.how-to-example img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; }
 .grid-crop .dg-ink, .tt-safe-zone .dg-ink, .photo-post .dg-ink { fill: var(--text); }
 .grid-crop .dg-subject, .tt-safe-zone .dg-subject, .photo-post .dg-subject { fill: var(--surface-2); }
 .grid-crop .dg-furniture, .tt-safe-zone .dg-furniture, .photo-post .dg-furniture { fill: var(--text-dim); }

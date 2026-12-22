@@ -152,6 +152,11 @@ export default function TikTokThumbnailSizePage({ content }: { content: PageCont
           <div className="page-head">
             <h1>{content.h1}</h1>
             <p className="lede">{mdLinks(content.heroText)}</p>
+            {content.lastModified ? (
+              <p className="checked">
+                Last updated <time dateTime={content.lastModified}>{content.lastModified}</time>
+              </p>
+            ) : null}
             {ctas.length ? (
               <p className="page-ctas">
                 {ctas.map((cta) => (

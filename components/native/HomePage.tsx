@@ -101,6 +101,20 @@ function SectionBlock({ section }: { section: PageSection }) {
           ))}
         </ol>
       ) : null}
+      {section.id === "how-to" ? (
+        <figure className="diagram how-to-example">
+          <img
+            src="/images/sample-photo.png"
+            srcSet="/images/derived/sample-photo.w480.webp 480w, /images/sample-photo.png 867w"
+            sizes="(max-width: 720px) 90vw, 640px"
+            width={867}
+            height={1300}
+            alt="A tall photograph of a person standing on a rocky coast at dusk, shown cropped to a wide frame"
+            loading="lazy"
+          />
+          <figcaption>The sample picture: a tall photo cropped into the 1280×720 frame the tool exports</figcaption>
+        </figure>
+      ) : null}
       {section.compare ? (
         <figure className="diagram compare">
           <div className="diagram-row">

@@ -1,6 +1,7 @@
 {
   "title": "TikTok Thumbnail Size: 1080 × 1920 and the Cover Safe Zone",
   "description": "The TikTok cover is a video frame at 1080 × 1920 (9:16), and the profile grid crops it again. The dimensions, the safe zone and how to resize a picture.",
+  "lastModified": "2026-12-19",
   "h1": "TikTok Thumbnail Size: 1080 × 1920 and the Safe Zone",
   "heroText": "A TikTok cover works at 1080 × 1920 pixels (9:16) — the full video frame. That is this site's preset, not a published TikTok spec: TikTok has not published pixel dimensions for covers, and its [cover instructions](https://www.tiktok.com/support/faq_detail?id=7636670084584479253&category=web_account#2) as last read in December 2026 only say the cover is a frame chosen from the video. This page covers why the video frame is the cover size, how the profile grid and the feed crop it, and how to resize a picture to 1080 × 1920 with the [TikTok thumbnail resizer](/tiktok-thumbnail-resizer/).",
   "ctas": [
@@ -166,7 +167,7 @@
     },
     {
       "question": "Are the cover size and the video size the same?",
-      "answer": "Yes. The cover is a frame chosen from the video, so whatever size the video frame is, the cover is that size too."
+      "answer": "Yes, and the reverse follows: a video recorded in a different shape has a cover of that shape. If you want a 9:16 cover, edit or record the video at 9:16 — a 1080 × 1920 frame — so the frame you pick as the cover already reads well in the profile grid."
     },
     {
       "question": "Can I upload a separate cover image?",
