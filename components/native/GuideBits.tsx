@@ -142,6 +142,13 @@ export function StepsList({ section }: { section: PageSection }) {
           <div>
             <h3>{step.title}</h3>
             <p>{mdLinks(step.body)}</p>
+            {step.points?.length ? (
+              <ul className="step-points">
+                {step.points.map((point, j) => (
+                  <li key={j}>{mdLinks(point)}</li>
+                ))}
+              </ul>
+            ) : null}
           </div>
         </li>
       ))}

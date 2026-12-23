@@ -143,7 +143,7 @@ footer.site .ss-footer-small { max-width: 74ch; line-height: 1.5; }
 /* ── Tool-first first screen: one compact title line, the tool centred and large. ── */
 .tool-page { display: flex; flex-direction: column; align-items: stretch; padding: 20px 0 8px; }
 .tool-page .tool { width: 100%; max-width: 1056px; margin-inline: 0; }
-.tool-title { margin: 0 0 14px; font-size: clamp(22px, 2.4vw, 30px); line-height: 1.2; text-align: center; text-wrap: balance; max-width: 40ch; }
+.tool-title { margin: 0 0 14px; line-height: 1.15; text-align: center; text-wrap: balance; max-width: 40ch; }
 .tool-lede { margin: 12px auto 0; max-width: 72ch; text-align: center; }
 @media (max-width: 720px) {
   .tool-page { padding-top: 10px; }
@@ -301,7 +301,7 @@ section.tool > fieldset.opts .field.fit { display: grid; grid-template-columns: 
 /* ── Sections below ── */
 .two { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(24px, 4vw, 48px); align-items: start; }
 ol.steps { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 20px; counter-reset: step; }
-ol.steps li { counter-increment: step; display: grid; grid-template-columns: 32px minmax(0, 1fr); gap: 12px; align-items: start; }
+ol.steps > li { counter-increment: step; display: grid; grid-template-columns: 32px minmax(0, 1fr); gap: 12px; align-items: start; }
 ol.steps .n {
   width: 32px; height: 32px; border-radius: 50%;
   background: var(--surface-2); border: 1px solid var(--line);
@@ -610,8 +610,11 @@ form.contact-form input:focus-visible, form.contact-form textarea:focus-visible 
 .doc-section .steps .step-label, .about-steps .step-label { display: block; margin: 0 0 4px; }
 
 /* numbered steps: only a list item that carries a number badge uses the two-column grid */
-ol.steps li:not(:has(.n)) { display: block; }
-ol.steps li:not(:has(.n)) > strong { display: block; font-family: var(--font-display); font-size: 18px; }
+ol.steps > li:not(:has(.n)) { display: block; }
+/* Short supporting points under a step's lead line: compact, dimmer, easily scanned. */
+ol.steps .step-points { margin: 4px 0 0; padding: 0 0 0 16px; list-style: disc; display: grid; gap: 2px; }
+ol.steps .step-points li { display: list-item; counter-increment: none; }
+ol.steps > li:not(:has(.n)) > strong { display: block; font-family: var(--font-display); font-size: 18px; }
 ol.steps li:not(:has(.n)) > strong + p { margin-top: 6px; }
 
 /* Guides: equal-width card galleries and the diagrams drawn in code (kept area, trimmed area, cut line). */

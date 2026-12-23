@@ -215,7 +215,7 @@ export default function HomePage({ route, content, preset = "youtube" }: Props) 
       <main id="main">
         <div className="ss-container">
           <div className={"tool-page" + (preset === "tiktok" ? " tool-tall" : "")} id="tool">
-            <h1 className="tool-title">{content.h1}</h1>
+            <h1 className="tool-title text-display">{content.h1}</h1>
             <ThumbnailTool strings={t} preset={preset} />
           </div>
           <p className="lede tool-lede">{mdLinks(content.heroText)}</p>

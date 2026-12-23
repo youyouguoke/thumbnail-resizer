@@ -23,27 +23,51 @@
       "steps": [
         {
           "title": "Start with the largest version you have",
-          "body": "A screenshot or a photo straight from the camera keeps more detail than an image already shrunk for chat or social media."
+          "body": "Bigger sources keep more detail through the resize.",
+          "points": [
+            "A screenshot or camera photo beats an image already shrunk for chat",
+            "Every extra share and save loses detail you cannot get back"
+          ]
         },
         {
           "title": "Check the shape",
-          "body": "YouTube's frame is 16:9, so 1920×1080 and 4000×2250 sources need no reshaping. A 1080x1920 phone video still is 9:16 and will lose top and bottom when cropped."
+          "body": "YouTube's frame is 16:9.",
+          "points": [
+            "1920×1080 and 4000×2250 sources need no reshaping",
+            "A 1080x1920 phone video is 9:16 and loses top and bottom when cropped"
+          ]
         },
         {
           "title": "Set the canvas to 1280 by 720",
-          "body": "In the editor's canvas or image size dialog, enter those two numbers in pixels. Make sure it resamples the picture rather than only changing a print resolution."
+          "body": "Enter those two numbers in pixels.",
+          "points": [
+            "Use the editor's canvas or image size dialog",
+            "Make sure it resamples the picture, not just the print resolution"
+          ]
         },
         {
           "title": "Choose crop, pad or stretch",
-          "body": "Crop trims the edges, pad adds plain bars, stretch distorts. A face near the edge survives better with pad."
+          "body": "Each fit treats the edges differently.",
+          "points": [
+            "Crop trims the edges, pad adds plain bars, stretch distorts",
+            "A face near the edge survives better with pad"
+          ]
         },
         {
           "title": "Export as JPG, PNG or WebP",
-          "body": "Pick JPG or WebP for photos, PNG for flat graphics with text. Lower the quality a step if the upload is refused for size."
+          "body": "Match the format to the picture.",
+          "points": [
+            "JPG or WebP for photos, PNG for flat graphics with text",
+            "Lower the quality a step if the upload is refused for size"
+          ]
         },
         {
           "title": "Upload and check the result",
-          "body": "In YouTube Studio the thumbnail is added under the video's details. Look at it at phone size before you publish; [YouTube's own guidance](https://support.google.com/youtube/answer/72431?hl=en) explains each refusal."
+          "body": "Add it under the video's details in YouTube Studio.",
+          "points": [
+            "Look at it at phone size before you publish",
+            "[YouTube's own guidance](https://support.google.com/youtube/answer/72431?hl=en) explains each refusal"
+          ]
         }
       ]
     },

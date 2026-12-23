@@ -415,7 +415,7 @@ export default function ThumbnailTool({ strings: t, preset = "youtube" }: { stri
           <input id="thumb-name" name="filename" data-tool-input="filename" type="text" value={name} maxLength={80} onChange={(e) => setName(e.target.value)} spellCheck={false} />
         </div>
 
-        <button type="button" className="primary" data-jtbd-action="run" aria-disabled={notReady ? "true" : undefined} aria-busy={state === "working"} onClick={onGo}>
+        <button type="button" className="primary" data-jtbd-action="run" data-tool-download={fmt} aria-disabled={notReady ? "true" : undefined} aria-busy={state === "working"} onClick={onGo}>
           {goLabel}
         </button>
         <p className="status" role="status" aria-live="polite" data-kind={statusKind}>
