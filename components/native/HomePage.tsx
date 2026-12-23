@@ -219,6 +219,14 @@ export default function HomePage({ route, content, preset = "youtube" }: Props) 
             <ThumbnailTool strings={t} preset={preset} />
           </div>
           <p className="lede tool-lede">{mdLinks(content.heroText)}</p>
+          {currentPath === "/" && (content.lastModified ?? siteConfig.routes.find((page) => page.path === "/")?.lastModified) ? (
+            <p className="checked">
+              Last updated{" "}
+              <time dateTime={content.lastModified ?? siteConfig.routes.find((page) => page.path === "/")?.lastModified}>
+                {content.lastModified ?? siteConfig.routes.find((page) => page.path === "/")?.lastModified}
+              </time>
+            </p>
+          ) : null}
           {content.sections.map((section) => (
             section.id === "start-now" ? null : <SectionBlock key={section.id} section={section} />
           ))}
