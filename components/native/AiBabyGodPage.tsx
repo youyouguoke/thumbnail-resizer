@@ -63,7 +63,8 @@ export default function AiBabyGodPage({ content }: { content: PageContent }) {
             </section>
           ) : null}
           <p className="related">
-            Related: <Link className="btn-secondary" href="/resize-image-for-youtube-thumbnail/">Resize guide for YouTube thumbnails</Link>
+            Related: <Link className="btn-secondary" href="/resize-image-for-youtube-thumbnail/">Resize guide for YouTube thumbnails</Link> ·{" "}
+            <Link className="btn-secondary" href="/ai-blog-post-image-generator/">Blog post image resizer</Link>
           </p>
           {closing ? (
             <section className="closing" id={closing.id}>

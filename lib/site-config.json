@@ -323,6 +323,17 @@
       "navLabel": "AI Baby God Picture Size",
       "lastModified": "2026-12-24",
       "canonical": "/ai-baby-god-image-generator/"
+    },
+    {
+      "path": "/ai-blog-post-image-generator/",
+      "contentKey": "ai-blog-post-image-generator",
+      "role": "tool_adjacent",
+      "title": "AI Blog Post Image Generator: Make & Resize a Hero",
+      "description": "Generate a blog hero image with any AI tool, then resize it to a 1280×720 featured-image size in your browser and download a JPG, PNG or WebP.",
+      "index": true,
+      "navLabel": "Blog post image resizer",
+      "lastModified": "2026-12-24",
+      "canonical": "/ai-blog-post-image-generator/"
     }
   ],
   "nav": [
@@ -362,6 +373,10 @@
         {
           "label": "AI Baby God Picture Size",
           "href": "/ai-baby-god-image-generator/"
+        },
+        {
+          "label": "Blog post image resizer",
+          "href": "/ai-blog-post-image-generator/"
         }
       ]
     }
