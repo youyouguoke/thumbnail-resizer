@@ -112,7 +112,7 @@
     {
       "id": "studio",
       "title": "Check the result in YouTube Studio",
-      "body": "",
+      "body": "YouTube's own [thumbnail and title tips](https://support.google.com/youtube/answer/12340300) put the same point first: the thumbnail works as a small preview before anyone reads the title, so the image has to hold up at every size. That is what the checks below are for.",
       "steps": [
         {
           "title": "Upload it",
