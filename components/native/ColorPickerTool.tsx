@@ -250,6 +250,8 @@ export default function ColorPickerTool({ strings: t }: { strings: UiStrings }) 
         type="file"
         accept="image/*"
         className="ss-file-input"
+        name="file"
+        data-tool-input="file"
           aria-label="Choose an image to pick colors from"
         onChange={(e) => pickFile(e.target.files?.[0])}
       />

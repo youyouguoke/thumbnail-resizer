@@ -369,8 +369,8 @@ export default function ThumbnailTool({ strings: t, preset = "youtube" }: { stri
           ref={inputRef}
           type="file"
           id={"source-" + preset}
-          name="image"
-          data-tool-input="source"
+          name="file"
+          data-tool-input="file"
           accept="image/jpeg,image/png,image/webp,image/*"
           aria-label={label("dropTitle")}
           onChange={(e) => pick(e.target.files?.[0] ?? null)}
