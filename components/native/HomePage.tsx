@@ -232,13 +232,13 @@ export default function HomePage({ route, content, preset = "youtube" }: Props) 
             section.id === "start-now" ? null : <SectionBlock key={section.id} section={section} />
           ))}
 
-          {faqSection && content.faq && content.faq.length ? (
-            <section className="doc-section" id={faqSection.id}>
-              <h2>{faqSection.title}</h2>
-              {faqSection.body ? <p>{mdLinks(faqSection.body)}</p> : null}
+          {content.faq?.length ? (
+            <section className="doc-section" id="faq">
+              <h2>{faqSection?.title ?? "Frequently asked questions"}</h2>
+              {faqSection?.body ? <p>{mdLinks(faqSection.body)}</p> : null}
               <div className="faq-list">
                 {content.faq.map((item) => (
-                  <details key={item.question}>
+                  <details key={item.question} open={preset === "tiktok"}>
                     <summary>{item.question}</summary>
                     <p>{mdLinks(item.answer)}</p>
                   </details>
@@ -247,14 +247,26 @@ export default function HomePage({ route, content, preset = "youtube" }: Props) 
             </section>
           ) : null}
 
-          {startNow ? (
-            <section className="closing" id={startNow.id}>
-              <h2>{startNow.title}</h2>
-              <p>{mdLinks(startNow.body ?? "")}</p>
+          {startNow || content.ctas.length ? (
+            <section className="closing" id={startNow?.id}>
+              {startNow ? (
+                <>
+                  <h2>{startNow.title}</h2>
+                  <p>{mdLinks(startNow.body ?? "")}</p>
+                </>
+              ) : null}
               <p>
-                <Link className="primary closing-cta" href="#tool">
-                  {content.ctas[0]?.label ?? "Resize my image"}
-                </Link>
+                {content.ctas.slice(0, 2).map((cta, i) =>
+                  i === 0 ? (
+                    <Link key={cta.href + i} className="primary closing-cta" href="#tool">
+                      {cta.label}
+                    </Link>
+                  ) : (
+                    <Link key={cta.href + i} className="secondary closing-cta" href={cta.href}>
+                      {cta.label}
+                    </Link>
+                  ),
+                )}
               </p>
             </section>
           ) : null}

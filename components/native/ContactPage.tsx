@@ -16,9 +16,12 @@ export default function ContactPage({ content }: { content: PageContent }) {
           <div className="page-head">
             <h1>{content.h1}</h1>
             <p className="lede">{mdLinks(content.heroText)}</p>
-            {content.lastModified ? (
-              <p className="checked">Last updated <time dateTime={content.lastModified}>{content.lastModified}</time></p>
-            ) : null}
+            {(() => {
+              const lastModified = content.lastModified ?? siteConfig.routes.find((page) => page.path === "/contact/")?.lastModified;
+              return lastModified ? (
+                <p className="checked">Last updated <time dateTime={lastModified}>{lastModified}</time></p>
+              ) : null;
+            })()}
             {content.ctas.length ? (
               <p className="page-ctas">
                 {content.ctas.map((cta) => (
