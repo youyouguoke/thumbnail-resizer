@@ -16,6 +16,7 @@ import GameAwardsPage from "./GameAwardsPage";
 import TikTokThumbnailResizerPage from "./TikTokThumbnailResizerPage";
 import TikTokThumbnailSizePage from "./TikTokThumbnailSizePage";
 import AiBabyGodPage from "./AiBabyGodPage";
+import AiBlogPostImagePage from "./AiBlogPostImagePage";
 
 // AUTO-COMPOSED by the per-route native authoring pass — entries are
 // merged per route from each accepted patch; hand edits are overwritten.
@@ -40,5 +41,6 @@ export const nativeRoutes: Record<string, ComponentType<NativeRouteProps>> = {
   "/tiktok-thumbnail-resizer/": TikTokThumbnailResizerPage,
   "/tiktok-thumbnail-size/": TikTokThumbnailSizePage,
   "/ai-baby-god-image-generator/": AiBabyGodPage,
+  "/ai-blog-post-image-generator/": AiBlogPostImagePage,
 };
 
