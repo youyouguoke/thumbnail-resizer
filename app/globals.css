@@ -586,10 +586,22 @@ footer.site .ss-footer-cols { padding-left: 0; }
 .doc-section .ss-scroll table { width: 100%; border-collapse: collapse; font-size: 15px; line-height: 1.5; font-variant-numeric: tabular-nums; }
 .doc-section .ss-scroll caption { text-align: left; font-weight: 600; color: var(--text-dim); padding: 0 0 12px; }
 .doc-section .ss-scroll th, .doc-section .ss-scroll td { text-align: left; vertical-align: top; padding: 12px 16px 12px 0; border-bottom: 1px solid var(--line); }
+.doc-section .ss-scroll th + td, .doc-section .ss-scroll td + td { border-left: 1px solid var(--line); padding-left: 16px; }
+.doc-section .ss-scroll tbody tr:nth-child(even) > * { background: color-mix(in srgb, var(--text) 4%, transparent); }
 .doc-section .ss-scroll thead th { color: var(--text-dim); font-weight: 600; font-size: 14px; border-bottom-color: var(--text); }
 .doc-section .ss-scroll tbody th { font-weight: 600; }
 .doc-section .ss-scroll tr:last-child > * { border-bottom: 0; }
 .doc-section .ss-scroll tbody tr > *:last-child { padding-right: 0; }
+/* same readable table treatment for page tables in .table-wrap */
+.table-wrap table { border-collapse: collapse; font-variant-numeric: tabular-nums; }
+.table-wrap th, .table-wrap td { text-align: left; vertical-align: top; border-bottom: 1px solid var(--line); }
+.table-wrap th + td, .table-wrap td + td { border-left: 1px solid var(--line); padding-left: 16px; }
+.table-wrap tbody tr:nth-child(even) > * { background: color-mix(in srgb, var(--text) 4%, transparent); }
+.table-wrap thead th { color: var(--text-dim); font-weight: 600; font-size: 14px; border-bottom-color: var(--text); }
+.table-wrap tr:last-child > * { border-bottom: 0; }
+@media (max-width: 720px) {
+  .table-wrap th + td, .table-wrap td + td { border-left: 0; padding-left: 0; }
+}
 form.contact-form { max-width: 640px; }
 form.contact-form .field { margin-bottom: 20px; }
 form.contact-form label { display: block; margin-bottom: 8px; font-weight: 600; }
@@ -597,6 +609,7 @@ form.contact-form label { display: block; margin-bottom: 8px; font-weight: 600; 
 @media (max-width: 720px) {
   .doc-section .ss-scroll { overflow-x: auto; }
   .doc-section .ss-scroll th, .doc-section .ss-scroll td { padding: 10px 12px 10px 0; }
+  .doc-section .ss-scroll th + td, .doc-section .ss-scroll td + td { padding-left: 12px; }
 }
 
 /* contact form, about steps */
