@@ -415,6 +415,10 @@ figure.compare img { width: 100%; height: auto; display: block; border-radius: 8
 .table-wrap tbody tr:last-child { border-bottom: 0; }
 .table-wrap a { color: var(--text); }
 .related { margin: var(--space-group) 0 0; padding-top: 16px; border-top: 1px solid var(--line); color: var(--text-dim); font-size: 15px; }
+/* When the related buttons wrap onto their own lines, the group keeps one width. */
+@media (max-width: 520px) {
+  .related .btn-secondary { display: block; width: 100%; text-align: center; margin-top: 8px; }
+}
 
 /* Reading pages (legal, contact) */
 .doc h2 { margin-top: 0; }
