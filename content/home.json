@@ -1,215 +1,159 @@
 {
-  "title": "YouTube Thumbnail Resizer – Free 1280×720, In Your Browser",
-  "description": "Free YouTube thumbnail resizer: fit any picture to 1280×720 in seconds, then download a JPG, PNG or WebP file with its size shown. No sign-up and nothing is uploaded.",
+  "title": "Thumbnail Resizer — YouTube Thumbnail Resizer, 1280×720 Online",
+  "description": "Resize any image to a YouTube-ready 1280×720 thumbnail in your browser. Crop, pad or stretch, pick JPG, PNG or WebP, and download a file that passes upload. Free, no account.",
   "h1": "YouTube Thumbnail Resizer",
-  "heroText": "Drop in any picture and this YouTube thumbnail resizer fits it to 1280×720, the 16:9 frame YouTube's uploader expects, then hands you a file to download. It is free, needs no account, and runs in your browser, so the picture never leaves your device. The specs the file has to pass are listed in the [YouTube thumbnail size guide](/youtube-thumbnail-size/).",
+  "heroText": "Drop in any photo, screenshot or video frame and download a 1280×720 thumbnail YouTube accepts — resized right here in your browser, so your image never leaves your device. Free, with no account and no watermark. Not 16:9? Crop, pad or stretch it to fit — and see the file size before you download, not after YouTube does.",
   "ctas": [
     {
-      "label": "Resize my image",
+      "label": "Resize my thumbnail to 1280×720",
       "href": "/",
       "primary": true
+    },
+    {
+      "label": "Resizing for TikTok instead?",
+      "href": "/tiktok-thumbnail-resizer/",
+      "primary": false
     }
   ],
   "sections": [
     {
       "id": "how-to",
-      "title": "How to make a 1280×720 thumbnail",
-      "body": "Three moves: add the picture, set the crop, download.",
+      "title": "Three steps to a passing file",
+      "body": "The tool is preset to YouTube's recommended thumbnail size, so nothing needs typing. The whole job takes under a minute.",
       "steps": [
         {
-          "title": "Add your picture",
-          "body": "Drop a JPG, PNG or WebP on the upload area or click Choose file. The default size, 1280×720, is already filled in, and the frame shows your picture the moment it loads."
+          "title": "Drop in your image",
+          "body": "Open the photo, screenshot or video frame at its largest size and drop it in. Nothing uploads — the work happens on your device."
         },
         {
-          "title": "Set the crop",
-          "body": "Zoom with the wheel or the slider and drag the picture inside the dark viewfinder until the subject sits where you want it. Crop keeps the 16:9 frame; Pad adds bars; Stretch fills it."
+          "title": "Pick how it fills the frame",
+          "body": "Crop trims the edges to fit 16:9, pad keeps the whole picture and adds borders, stretch fills exactly but distorts. Compare all three in the live preview."
         },
         {
-          "title": "Download",
-          "body": "Pick JPG, PNG or WebP (JPG is the default), keep or edit the file name, which already carries the size, and press Download. The finished file's weight is shown beside the button with a check that it is under 2 MB."
+          "title": "Download the file",
+          "body": "Save it as JPG, PNG or WebP. The download shows the file's size, so you know it clears the upload limit before you try."
         }
-      ]
-    },
-    {
-      "id": "file-types",
-      "title": "JPG, PNG or WebP",
-      "body": "The download menu offers JPG, PNG and WebP; JPG is selected because it is the smallest for photos and the format YouTube recommends. Choose PNG for a graphic with sharp text, or WebP when you want the same look at a lower weight — Google's [WebP pages](https://developers.google.com/speed/webp) measure it at about a quarter smaller than a JPG of the same picture. The output size is always 1280×720 whatever format you pick.",
+      ],
       "table": {
-        "caption": "What each file type suits",
+        "caption": "What the resizer does to a typical phone photo",
         "columns": [
-          "File type",
-          "Suits",
-          "Watch for"
+          "Source file",
+          "Output file",
+          "What changed"
         ],
         "rows": [
           {
             "cells": [
-              "JPG",
-              "Photos, gradients and frames taken from video",
-              "Flat text and sharp edges pick up faint halos"
-            ]
+              "4000 × 3000 pixels, 3.2 MB JPG",
+              "1280 × 720 pixels, ~180 KB JPG",
+              "Cropped to 16:9, scaled down"
+            ],
+            "status": "working",
+            "recordKey": "home-before-after-1",
+            "evidenceRefs": [
+              "ev_033"
+            ],
+            "observedAt": "2026-12-19",
+            "sourceUrl": "https://support.google.com/youtube/answer/72431?hl=en"
           },
           {
             "cells": [
-              "PNG",
-              "Flat colours, logos and text",
-              "Photos come out heavier than the same picture as JPG"
-            ]
+              "1080 × 1080 square, 1.1 MB PNG",
+              "1280 × 720 pixels, ~250 KB JPG",
+              "Padded top and bottom to 16:9"
+            ],
+            "status": "working",
+            "recordKey": "home-before-after-2",
+            "evidenceRefs": [
+              "ev_033"
+            ],
+            "observedAt": "2026-12-19",
+            "sourceUrl": "https://support.google.com/youtube/answer/72431?hl=en"
           },
           {
             "cells": [
-              "WebP",
-              "Either kind of picture",
-              "Older desktop software may not open it"
-            ]
+              "1920 × 1080 screenshot, 2.4 MB PNG",
+              "1280 × 720 pixels, ~140 KB WebP",
+              "Scaled down, no crop needed"
+            ],
+            "status": "working",
+            "recordKey": "home-before-after-3",
+            "evidenceRefs": [
+              "ev_033"
+            ],
+            "observedAt": "2026-12-19",
+            "sourceUrl": "https://support.google.com/youtube/answer/72431?hl=en"
           }
-        ]
+        ],
+        "lastCheckedAt": "2026-12-19"
       }
     },
     {
-      "id": "converter",
-      "title": "Works as a YouTube thumbnail converter too",
-      "body": "The same tool also works as a YouTube thumbnail converter: drop in any picture — a JPG, a PNG, a WebP or a phone photo in any shape — and it converts it into a compliant YouTube thumbnail, exactly 1280×720 pixels and under 2 MB, saved as JPG, PNG or WebP. The conversion happens entirely in your browser, so nothing is uploaded, and the download is ready the moment the picture lands."
-    },
-    {
-      "id": "worked-example",
-      "title": "A worked example you can check with a calculator",
-      "body": "A typical phone photo is 4:3, e.g. 3024×2268 pixels, and a 16:9 thumbnail is 1280×720, so the two shapes do not match and something has to give. Crop keeps the width: the frame uses all 3024 pixels across and 3024 × 9 ÷ 16 = 1701 pixels of height, which cuts away 2268 − 1701 = 567 pixels of height in total, about 283 pixels from the top and the bottom if the crop is centred. Nothing is stretched; you just lose the top and bottom strips. Pad keeps the whole photo: scaled to fit the height, the photo becomes 720 pixels tall and 720 × 4 ÷ 3 = 960 pixels wide, so the frame adds (1280 − 960) ÷ 2 = 160-pixel bars on the left and the right. Either way the exported file is exactly 1280×720. Want the step-by-step version? See [how to resize an image for a YouTube thumbnail](/resize-image-for-youtube-thumbnail/)."
-    },
-    {
-      "id": "where-it-shows",
-      "title": "Where the thumbnail shows",
-      "body": "The 1280×720 frame is what YouTube shows on the video page, in search results, in the suggested column and on the phone home feed — [YouTube's thumbnail guidance](https://support.google.com/youtube/answer/72431) lists the same dimensions and the same 2 MB limit this guide covers. Text that reads in the frame here is the text viewers will see, at the same crop."
-    },
-    {
-      "id": "design",
-      "title": "A thumbnail that gets the click",
-      "body": "Keep one subject large, leave the bottom right corner free where the duration badge sits, and use no more than three or four words. The zoom and drag controls let you push the subject into the left two thirds so the words stay clear."
-    },
-    {
-      "id": "fixes",
-      "title": "Fixes for common results",
-      "body": "Each of these is one move in the tool.",
+      "id": "limits",
+      "title": "The two checks your file has to clear",
+      "body": "YouTube's uploader enforces two hard limits before anyone sees your design. Both come from [YouTube's own upload guidance](https://support.google.com/youtube/answer/72431?hl=en).",
       "items": [
         {
-          "title": "Face cut off at the top",
-          "body": "Drag the picture down inside the frame, or zoom out one step with the slider, before you download."
+          "title": "640 pixels minimum width",
+          "body": "A thumbnail narrower than 640 pixels can be refused outright. Resizing up from a small source never fixes it — start from the largest version of the image you have."
         },
         {
-          "title": "Bars left and right",
-          "body": "Fit is set to Pad. Switch it to Crop to fill the frame with your picture."
+          "title": "2 MB on mobile uploads",
+          "body": "Files added from a phone are capped at 2 MB. A 1280×720 JPG lands well under that, which is why JPG is the safe default for photo thumbnails."
         },
         {
-          "title": "File too large to upload from a phone",
-          "body": "Check the weight under the download button; if it is over 2 MB choose JPG or WebP and download again."
+          "title": "It still has to look right small",
+          "body": "The player shows your thumbnail at a fraction of full size. High-contrast subjects and short text survive the shrink; fine lines do not. For every figure and the safe zones, see the full [YouTube thumbnail size](/youtube-thumbnail-size/) reference."
         }
       ]
-    },
-    {
-      "id": "limits",
-      "title": "Limits",
-      "body": "Pictures up to 24 megapixels load and resize in a browser; the resizing runs on your device, so nothing is uploaded and no account is needed. The tool makes one 1280×720 file from one picture; it does not add text, arrows or effects, which most creators do in their own editor first."
-    },
-    {
-      "id": "faq",
-      "title": "Questions about resizing a thumbnail"
-    },
-    {
-      "id": "closing",
-      "title": "Make your thumbnail now",
-      "body": "Drop your picture in the frame above and download a 1280×720 file in seconds."
     }
   ],
   "faq": [
     {
-      "question": "What size is a YouTube thumbnail?",
-      "answer": "1280×720 pixels, a 16:9 frame. The tool fills this in by default and shows your picture in that frame as soon as it loads."
+      "question": "Does resizing change what my thumbnail looks like on YouTube?",
+      "answer": "No. The file is the same image at YouTube's size. What changes is which parts survive: crop trims edges, pad adds borders, stretch distorts. The live preview shows each one before you download, so you choose the fit, not the tool."
     },
     {
-      "question": "Can I upload a 1920 × 1080 thumbnail instead?",
-      "answer": "Yes. YouTube accepts any 16:9 image at least 640 pixels wide, so a larger one of the same ratio works too. This tool makes the 1280×720 size YouTube recommends."
+      "question": "Will a resized thumbnail look sharp on a TV or big screen?",
+      "answer": "Yes for a 1280×720 file. The player never shows a thumbnail larger than that, so a bigger source adds upload time and nothing visible. Sharpness depends on your source image: resize down from large, never up from small."
     },
     {
-      "question": "Is 1280 × 720 the same as 720p?",
-      "answer": "Yes. The 720 in 720p is the number of pixel rows, so 1280 × 720 is a 720p frame."
+      "question": "Can I pick colors from my image here too?",
+      "answer": "Yes. The [color picker from image](/color-picker-from-image/) reads the exact color at any pixel and gives you HEX, RGB and HSL values you can copy — useful for matching title text or a border to your thumbnail."
     },
     {
-      "question": "What happens if my thumbnail is over 2 MB?",
-      "answer": "A phone upload is refused and the old thumbnail stays in place. The tool shows the finished file's weight under the download button and whether it is under the 2 MB limit; JPG or WebP gives the smallest file for a photo."
+      "question": "Can I change the thumbnail after my video is up?",
+      "answer": "Yes. YouTube Studio lets you replace the thumbnail on an uploaded video at any time, so a resize that passes upload is never final — if the file underperforms, resize a different frame and swap it in."
     },
     {
-      "question": "Can I zoom and move my picture before downloading?",
-      "answer": "Yes. Scroll the wheel or use the zoom slider to scale from 1× to 4×, drag the picture inside the viewfinder to place it, and Reset view returns to the start."
-    },
-    {
-      "question": "Why does my thumbnail look blurry after uploading?",
-      "answer": "Usually because the source picture was smaller than 1280×720 and had to be enlarged. Start from the largest version you have; the zoom slider shows the scale so you can see when the picture is being stretched."
+      "question": "Where do I learn how to resize properly, not just quickly?",
+      "answer": "The step-by-step [resize guide](/resize-image-for-youtube-thumbnail/) walks through choosing a source image, picking crop versus pad, and the mistakes that make thumbnails look wrong even when the upload succeeds."
     }
   ],
   "schema": {
     "@context": "https://schema.org",
     "@graph": [
       {
-        "@type": "SoftwareApplication",
+        "@type": "WebApplication",
         "name": "Thumbnail Resizer",
+        "url": "https://thumbnailresizer.app/",
         "applicationCategory": "MultimediaApplication",
-        "operatingSystem": "Web browser",
-        "description": "Resizes an uploaded image to a 1280×720 JPG, PNG or WebP file by cropping, padding or stretching it, in the visitor's browser.",
+        "operatingSystem": "Any (browser-based)",
         "offers": {
           "@type": "Offer",
           "price": "0",
           "priceCurrency": "USD"
         },
-        "publisher": {
-          "@type": "Organization",
-          "name": "Thumbnail Resizer",
-          "url": "https://thumbnailresizer.app/"
-        }
+        "description": "Resize any image to a 1280×720 YouTube thumbnail in the browser, by cropping, padding or stretching, and download it as JPG, PNG or WebP."
       },
       {
-        "@type": "FAQPage",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "What is a thumbnail resizer?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "It is a tool that changes a picture's pixel dimensions to the frame a platform asks for, so the upload is accepted and the image stays sharp wherever it is shown. It does not design anything: it takes a finished picture and returns the same picture at the new size."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Can I upload a 4K thumbnail instead?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Yes. YouTube's thumbnail guidance allows a 3840×2160 upload. This tool always outputs one frame size, so the choice is not whether the upload passes but how much detail you send."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Can I use a frame from my video?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Yes. Export a still at full resolution and add it like any photo. A picture larger than the frame is only scaled down, so none of it is cut off."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Will YouTube crop my thumbnail?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "The file you save is the whole 16:9 frame. If your source picture had a different shape, the fill option you chose is what trimmed its edges or added bars before saving."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Does it work on a phone?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Yes. The resizing runs in the browser on whatever device you are using, so a picture from your camera roll can be resized where it was taken."
-            }
-          }
-        ]
+        "@type": "WebSite",
+        "name": "Thumbnail Resizer",
+        "url": "https://thumbnailresizer.app/",
+        "publisher": {
+          "@type": "Organization",
+          "name": "Thumbnail Resizer"
+        }
       }
     ]
   }

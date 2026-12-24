@@ -1,75 +1,45 @@
 {
-  "title": "Thumbnail Resizer Privacy Policy",
-  "description": "What Thumbnail Resizer collects (almost nothing: images stay on your device), the cookies and ads third parties may set, and how to ask for your data to be deleted.",
+  "title": "Privacy Policy — Thumbnail Resizer",
+  "description": "How Thumbnail Resizer handles your images and messages: resizing runs in your browser and images are never uploaded. Read the full privacy policy.",
   "h1": "Privacy Policy",
-  "heroText": "Your pictures are resized in your browser and never uploaded to Thumbnail Resizer. This page explains the little that is collected when you visit.",
-  "ctas": [
-    {
-      "label": "Back to the resizer",
-      "href": "/",
-      "primary": true
-    }
-  ],
+  "heroText": "Thumbnail Resizer is built so there is as little to protect as possible. Your images are processed in your browser and never sent anywhere, and the only thing the site keeps is what you deliberately send it.",
+  "ctas": [],
   "sections": [
     {
       "id": "images",
-      "title": "Your images",
-      "body": "Resizing runs on your device. The picture you drop on the tool is read, resized and offered back as a download without being sent to us, so we never store it.",
-      "items": [
-        {
-          "title": "No upload",
-          "body": "Because nothing is transmitted, there is nothing for us to keep, sell or lose."
-        },
-        {
-          "title": "No account",
-          "body": "The tool needs no sign-in, so we hold no name, password or profile for it."
-        }
-      ]
-    },
-    {
-      "id": "contact",
-      "title": "Messages you send",
-      "body": "If you write to us through the [contact page](/contact/), we receive the address you type and your message. We use them only to reply and delete them when the matter is closed.",
-      "items": [
-        {
-          "title": "What to send",
-          "body": "Describe your question. Leave out anything sensitive that the message does not need."
-        },
-        {
-          "title": "Server logs",
-          "body": "Like most websites, our host keeps short-lived request logs such as IP address and browser type, used to keep the site secure."
-        }
-      ]
-    },
-    {
-      "id": "cookies",
-      "title": "Cookies and advertising",
-      "body": "The site may show ads and use cookies or similar storage to make them relevant. Third-party vendors, including Google, may set these and measure clicks. You can limit them in your browser settings; the details are on our [cookies page](/cookies/)."
-    },
-    {
-      "id": "rights",
-      "title": "Your choices",
-      "body": "You can clear cookies in your browser at any time. To ask what we hold about you or to have it deleted, write through the [contact form](/contact/) and we will answer."
-    },
-    {
-      "id": "closing",
-      "title": "Resize a picture",
-      "body": "Nothing you resize is sent to us."
+      "title": "Your images stay on your device",
+      "body": "Resizing and color picking run entirely in your browser. An image you open in the tools is never uploaded, never stored and never seen by anyone; when you close the page, it is gone."
     },
     {
       "id": "your-files",
       "title": "Your Files",
-      "body": "Processing that runs on your device uploads no file. The site records only an anonymous summary of each job (such as its length, format and whether it succeeded), never a file's content or name."
+      "body": "Processing that runs on your device uploads no file. The site records only an anonymous summary of each job (which tool ran and the size of the output) so use can be counted without keeping your images."
+    },
+    {
+      "id": "messages",
+      "title": "Messages you send",
+      "body": "A message sent through the contact form is kept so it can be answered and so repeated requests or bugs can be acted on. To have a message deleted, say so through the same form and it will be removed."
+    },
+    {
+      "id": "cookies",
+      "title": "Cookies",
+      "body": "The site keeps its own use of cookies and similar storage minimal. The Cookies Policy lists what is set and why."
+    },
+    {
+      "id": "sharing",
+      "title": "What is never done with your data",
+      "body": "Nothing collected here is sold, rented or shared for advertising, and the site has no accounts or sign-in, so there are no user profiles to build. If this ever changes, this page changes first."
+    },
+    {
+      "id": "changes",
+      "title": "Changes to this policy",
+      "body": "This policy may be updated as the site's features change, and the newest version always lives on this page. Questions about it go through the contact form."
     }
   ],
   "schema": {
     "@context": "https://schema.org",
     "@type": "WebPage",
     "name": "Privacy Policy",
-    "publisher": {
-      "@type": "Organization",
-      "name": "Thumbnail Resizer",
-      "url": "https://thumbnailresizer.app/"
-    }
+    "url": "https://thumbnailresizer.app/privacy/"
   }
 }

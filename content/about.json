@@ -1,148 +1,57 @@
 {
-  "title": "Thumbnail Resizer: About the Site and How We Check Specs",
-  "description": "Who runs Thumbnail Resizer, how its browser-based resizer turns a picture into a 1280×720 file, what it leaves out, and how the YouTube specs are checked.",
-  "h1": "About Thumbnail Resizer and How We Check Specs",
-  "heroText": "Thumbnail Resizer is a free tool for people who have a picture and need it to fit a YouTube thumbnail. It is run by one person and built to do one job: turn what you have into a file YouTube accepts, without an account. A second page does the same for TikTok.",
-  "ctas": [
-    {
-      "label": "Resize my thumbnail",
-      "href": "/",
-      "primary": true
-    },
-    {
-      "label": "See the official dimensions",
-      "href": "/youtube-thumbnail-size/",
-      "primary": false
-    }
-  ],
+  "title": "About Thumbnail Resizer | Thumbnail Resizer",
+  "description": "What Thumbnail Resizer does, how the tools work in your browser, what they deliberately leave out, and who runs the site.",
+  "h1": "About Thumbnail Resizer",
+  "heroText": "Thumbnail Resizer is a small, free set of tools for the moment before upload: turn any image into the exact file a platform accepts, and read exact colors out of images. It is an independent site run by its owner.",
+  "ctas": [],
   "sections": [
     {
-      "id": "how-a-result-is-made",
+      "id": "what-it-does",
+      "title": "What the site does",
+      "body": "Three tools, one job each: resize an image to a 1280×720 YouTube thumbnail, resize one to a 1080×1920 TikTok cover with a profile-grid safe-zone preview, and pick exact colors from any image as HEX, RGB and HSL. Each tool does its one job and nothing else."
+    },
+    {
+      "id": "how-it-works",
       "title": "How a result is made",
-      "body": "The tool reads your picture on your own device. Nothing is sent anywhere.",
-      "steps": [
-        {
-          "title": "Read",
-          "body": "You choose a JPG, PNG or WebP file from your device. The browser decodes it in memory."
-        },
-        {
-          "title": "Fit",
-          "body": "The picture is cropped, padded or stretched to a 1280 × 720 frame, the YouTube thumbnail size described on the [dimensions page](/youtube-thumbnail-size/)."
-        },
-        {
-          "title": "Export",
-          "body": "The browser writes a new JPG, PNG or WebP file at that size and hands it to you with its file size shown."
-        }
-      ]
-    },
-    {
-      "id": "limits",
-      "title": "What follows from running in the browser",
-      "body": "Because the work happens on your device, it needs a recent desktop or mobile browser such as Chrome, Edge, Firefox or Safari. A very old browser, or one with scripts disabled, cannot run it."
-    },
-    {
-      "id": "what-it-leaves-out",
-      "title": "What it does not do",
-      "body": "The tool resizes. It leaves these out on purpose.",
+      "body": "Every tool runs in your browser. When you drop in an image, it is read where it already is — on your device — resized and re-encoded there, and handed back as a download. Nothing is uploaded, no account exists, and nothing is kept after the tab closes.",
       "items": [
         {
-          "title": "No editing",
-          "body": "There are no text layers, stickers, filters or templates. Finish the design in your own editor, then bring the picture here."
+          "title": "What it reads",
+          "body": "The image file you drop in — JPG, PNG or WebP, and the formats your browser can decode for the picker."
         },
         {
-          "title": "No library or cloud copies",
-          "body": "Files are not stored, synced or kept for later. Close the tab and the picture is gone from the page."
+          "title": "What it returns",
+          "body": "A resized file at the platform's size, with the file size shown before you download, or the color values and palette for a pick."
         },
         {
-          "title": "No free sizes",
-          "body": "The exports are the YouTube frame and the TikTok frame only. There is no custom width or height; the [size guide](/youtube-thumbnail-size/) explains how other platforms differ."
+          "title": "Where it runs",
+          "body": "Your browser, on whatever device you opened. A very large source image can be slow on an older phone, because the resizing is your device's work, not a server's."
         }
       ]
     },
     {
-      "id": "how-we-check-specs",
-      "title": "How we check specs",
-      "body": "Every number this site states is checked against the platform's own help page; each row names its source and when it was last read. When a platform changes one, the page and the tool are updated together.",
-      "table": {
-        "caption": "Specs checked against official pages",
-        "columns": [
-          "Spec",
-          "Value",
-          "Source",
-          "Last read"
-        ],
-        "rows": [
-          {
-            "cells": [
-              "YouTube thumbnail size",
-              "3840 × 2160 suggested; 1280 × 720 this site's standard",
-              "[YouTube Help](https://support.google.com/youtube/answer/72431?hl=en)",
-              "2026-12-19"
-            ],
-            "status": "working",
-            "recordKey": "about-spec-size",
-            "evidenceRefs": [
-              "ev_037"
-            ],
-            "observedAt": "2026-12-19",
-            "sourceUrl": "https://support.google.com/youtube/answer/72431?hl=en"
-          },
-          {
-            "cells": [
-              "YouTube minimum width",
-              "640 px",
-              "[YouTube Help](https://support.google.com/youtube/answer/72431?hl=en)",
-              "2026-12-19"
-            ],
-            "status": "working",
-            "recordKey": "about-spec-min",
-            "evidenceRefs": [
-              "ev_037"
-            ],
-            "observedAt": "2026-12-19",
-            "sourceUrl": "https://support.google.com/youtube/answer/72431?hl=en"
-          },
-          {
-            "cells": [
-              "YouTube file size limit",
-              "2 MB, phone uploads",
-              "[YouTube Help](https://support.google.com/youtube/answer/72431?hl=en)",
-              "2026-12-19"
-            ],
-            "status": "working",
-            "recordKey": "about-spec-size-limit",
-            "evidenceRefs": [
-              "ev_037"
-            ],
-            "observedAt": "2026-12-19",
-            "sourceUrl": "https://support.google.com/youtube/answer/72431?hl=en"
-          }
-        ],
-        "lastCheckedAt": "2026-12-19"
-      }
+      "id": "what-it-does-not-do",
+      "title": "What it deliberately does not do",
+      "body": "The site makes no images: no design templates, no AI generation, no text overlays. If a thumbnail needs a design, you bring one made elsewhere and this site makes it the right file size."
     },
     {
       "id": "who-runs-it",
-      "title": "Who runs it and how to reach them",
-      "body": "Thumbnail Resizer is run by its owner and is not affiliated with YouTube or Google. If a result looks wrong or a number here is out of date, write through the [contact form](/contact/)."
+      "title": "Who runs it",
+      "body": "Thumbnail Resizer is an independent site run by its owner, with no company behind it and no affiliation with YouTube, TikTok or any brand named on the pages. Questions, a result that looks wrong, or a missing feature: write through the form on the [contact page](/contact/)."
     }
   ],
   "schema": {
     "@context": "https://schema.org",
-    "@type": "Article",
-    "headline": "About Thumbnail Resizer and How We Check Specs",
-    "author": {
-      "@type": "Organization",
-      "name": "Thumbnail Resizer",
-      "url": "https://thumbnailresizer.app/"
-    },
-    "publisher": {
-      "@type": "Organization",
-      "name": "Thumbnail Resizer",
-      "url": "https://thumbnailresizer.app/"
-    },
-    "mainEntityOfPage": "https://thumbnailresizer.app/about/",
-    "datePublished": "2026-12-19",
-    "dateModified": "2026-12-19"
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "name": "About Thumbnail Resizer",
+        "url": "https://thumbnailresizer.app/about/",
+        "publisher": {
+          "@type": "Organization",
+          "name": "Thumbnail Resizer"
+        }
+      }
+    ]
   }
 }

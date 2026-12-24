@@ -651,3 +651,62 @@ figure.how-to-example img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover
 /* The choose control names its action first, then the file (or the drop hint). */
 .tool.tr-viewfinder .rail .choose .choose-label { flex: none; font-weight: 700; }
 .tool.tr-viewfinder .rail .choose .file-name { min-width: 0; color: #b9bfcd; }
+
+/* ── Color picker from image: ink stage + readout rail ── */
+.tool.cp-tool {
+  display: grid; grid-template-columns: minmax(0, 1fr) 320px; gap: 20px;
+  background: var(--surface); border: 1px solid var(--line-mid); border-radius: var(--radius);
+  padding: 16px; align-items: start;
+}
+.cp-stage-wrap { min-width: 0; display: flex; flex-direction: column; gap: 12px; }
+.cp-stage {
+  position: relative; width: 100%; min-height: 240px; aspect-ratio: 16 / 9;
+  background: var(--surface-2); border: 1px solid var(--line-strong); border-radius: 8px;
+  overflow: hidden; display: grid; place-items: center; cursor: crosshair;
+}
+.cp-stage.has-img { cursor: crosshair; }
+.cp-stage.over { border-color: var(--accent); outline: 2px solid var(--accent); outline-offset: -2px; }
+.cp-stage:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.cp-stage img.cp-img { max-width: 100%; max-height: 100%; object-fit: contain; display: block; }
+.cp-empty { text-align: center; color: #c4c9d6; padding: 24px; }
+.cp-empty .cp-drop-title { margin: 0 0 6px; font-weight: 600; color: #fff; font-size: 16px; }
+.cp-empty .cp-drop-hint { margin: 0; font-size: 14px; color: #b9bfcd; }
+.cp-cursor {
+  position: absolute; width: 16px; height: 16px; border-radius: 50%; transform: translate(-50%, -50%);
+  border: 2px solid #fff; box-shadow: 0 0 0 1px rgba(0,0,0,.55); pointer-events: none;
+}
+.cp-actions { display: flex; flex-wrap: wrap; gap: 10px; }
+.cp-actions .btn-primary.cp-choose { flex: 1 1 auto; min-height: 44px; }
+.cp-actions .btn-secondary.cp-sample { min-height: 44px; }
+.tool-hint { margin: 0; font-size: 14px; color: var(--text-dim); }
+.status-line.error { margin: 0; font-size: 14px; color: var(--accent-text); font-weight: 600; }
+.cp-side { min-width: 0; display: flex; flex-direction: column; gap: 16px; }
+.cp-side-title { margin: 0 0 8px; font-size: 15px; letter-spacing: 0; text-transform: none; }
+.cp-readout { display: grid; gap: 12px; }
+.cp-swatch {
+  display: block; width: 100%; height: 56px; border-radius: 8px; border: 1px solid var(--line-mid);
+}
+.cp-swatch.sm { width: 28px; height: 28px; flex: none; }
+.cp-values { display: grid; gap: 6px; }
+.cp-value { display: flex; align-items: center; gap: 8px; }
+.cp-value-label { flex: none; width: 40px; font-size: 13px; font-weight: 600; color: var(--text-dim); }
+.cp-value-code { flex: 1 1 auto; min-width: 0; font-size: 14px; background: var(--surface-alt); border-radius: 6px; padding: 4px 8px; overflow-wrap: anywhere; }
+.btn-copy {
+  flex: none; min-height: 32px; padding: 4px 10px; font: inherit; font-size: 13px; font-weight: 600;
+  color: var(--text); background: var(--surface); border: 1px solid var(--line-mid); border-radius: 6px; cursor: pointer;
+}
+.btn-copy:hover { border-color: var(--accent); color: var(--accent-text); }
+.cp-readout-empty { margin: 0; font-size: 14px; color: var(--text-dim); }
+.cp-dominant-row { display: flex; flex-wrap: wrap; gap: 8px; }
+.cp-swatch-btn { width: 36px; height: 36px; border-radius: 8px; border: 1px solid var(--line-mid); cursor: pointer; padding: 0; }
+.cp-swatch-btn:hover, .cp-swatch-btn:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }
+.cp-palette-head { display: flex; align-items: baseline; justify-content: space-between; gap: 8px; }
+.cp-palette-head .cp-side-title { margin: 0; }
+.cp-palette-list { margin: 8px 0 0; padding: 0; list-style: none; display: grid; gap: 6px; max-height: 260px; overflow-y: auto; }
+.cp-palette-row { display: flex; align-items: center; gap: 8px; }
+.cp-palette-row .cp-value-code { flex: 1 1 auto; }
+@media (max-width: 860px) {
+  .tool.cp-tool { grid-template-columns: 1fr; }
+  .cp-stage { min-height: 200px; }
+}
+

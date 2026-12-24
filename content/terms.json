@@ -1,8 +1,8 @@
 {
-  "title": "Thumbnail Resizer Terms of Use",
-  "description": "The terms for using Thumbnail Resizer: a free tool provided as is, with no affiliation with YouTube or Google, and what you agree to when you resize and upload an image.",
+  "title": "Thumbnail Resizer — Terms of Use",
+  "description": "The terms under which you use Thumbnail Resizer: a free browser tool that processes your images on your own device. Read the rules, disclaimers and limits of liability.",
   "h1": "Terms of Use",
-  "heroText": "By using Thumbnail Resizer you agree to these terms. They are short and written to be read.",
+  "heroText": "These terms govern your use of Thumbnail Resizer at thumbnailresizer.app. By using the site you accept them.",
   "ctas": [
     {
       "label": "Back to the resizer",
@@ -14,43 +14,44 @@
     {
       "id": "the-service",
       "title": "The service",
-      "body": "Thumbnail Resizer is a free tool that fits an image to 1280×720 on your own device. It is run by its owner and is not affiliated with YouTube or Google; their names are used only to describe the file the tool makes.",
-      "items": [
-        {
-          "title": "Your images",
-          "body": "You keep all rights to the pictures you resize. You confirm you are allowed to use them."
-        },
-        {
-          "title": "Acceptable use",
-          "body": "Do not use the site to prepare images that break the law or another person's rights, or to interfere with how the site works."
-        }
-      ]
+      "body": "Thumbnail Resizer is an independent site run by its owner. It provides free tools that resize and inspect images: a YouTube thumbnail resizer, a TikTok thumbnail resizer and a colour picker. The tools run in your browser. Images you process are never uploaded to a server."
+    },
+    {
+      "id": "acceptable-use",
+      "title": "Acceptable use",
+      "body": "Use the site for lawful purposes only. Do not attempt to break, overload or interfere with the site or its hosting. You are responsible for the images you process and for holding the rights needed to use them."
+    },
+    {
+      "id": "your-content",
+      "title": "Your content",
+      "body": "Your images stay on your device. Because nothing is uploaded, the site stores no copies of anything you process and claims no rights over your files."
     },
     {
       "id": "no-warranty",
       "title": "No warranty",
-      "body": "The tool is provided free and as is. We work to keep it accurate, but we do not promise that a file will be accepted by every platform or available at all times, and we are not liable for losses arising from its use to the extent the law allows."
+      "body": "The site and its tools are provided as is, without warranties of any kind, express or implied, including fitness for a particular purpose or accuracy of results. Always check an exported file before you rely on it."
     },
     {
-      "id": "third-parties",
-      "title": "Other websites",
-      "body": "The site may link to third-party sites and show third-party ads. Those sites have their own terms and privacy rules, which we do not control."
+      "id": "liability",
+      "title": "Limitation of liability",
+      "body": "To the fullest extent the law allows, the site's owner is not liable for any loss or damage arising from your use of, or inability to use, the site or its tools, including lost data, lost revenue or lost profits."
+    },
+    {
+      "id": "third-party-links",
+      "title": "Third-party links",
+      "body": "The site links to other websites, including guides such as [the YouTube thumbnail size reference](/youtube-thumbnail-size/) and external sources like Google's documentation. Those sites are not under our control, and we are not responsible for their content or practices."
     },
     {
       "id": "changes",
-      "title": "Changes and contact",
-      "body": "We may update these terms and will show the date of a change here. Questions about them go through the [contact page](/contact/). How we handle data is in the [privacy policy](/privacy/)."
-    },
-    {
-      "id": "closing",
-      "title": "Ready to resize?",
-      "body": "The terms only cover the free tool."
+      "title": "Changes to these terms",
+      "body": "These terms may be updated as the site changes. The version on this page is the one that applies to your visit. Questions about the terms go through the [contact page](/contact/)."
     }
   ],
   "schema": {
     "@context": "https://schema.org",
     "@type": "WebPage",
     "name": "Terms of Use",
+    "url": "https://thumbnailresizer.app/terms/",
     "publisher": {
       "@type": "Organization",
       "name": "Thumbnail Resizer",

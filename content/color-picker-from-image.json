@@ -1,0 +1,111 @@
+{
+  "title": "Color Picker from Image — Pick Colors Online Free | Thumbnail Resizer",
+  "description": "Pick the exact color at any pixel of an image, free in your browser. Get HEX, RGB and HSL values you can copy, and keep picked colors as a copyable palette. Nothing uploads.",
+  "h1": "Color Picker from Image",
+  "heroText": "Open any image, tap a pixel, and read its exact color as HEX, RGB and HSL — free, in your browser, with nothing uploaded. Every color you pick is kept as a palette you can copy in one go, so matching a thumbnail's title text, border or background to a photo takes seconds.",
+  "ctas": [
+    {
+      "label": "Pick colors from my image",
+      "href": "/color-picker-from-image/",
+      "primary": true
+    },
+    {
+      "label": "Need the image resized first?",
+      "href": "/",
+      "primary": false
+    }
+  ],
+  "sections": [
+    {
+      "id": "how-picking-works",
+      "title": "From pixel to palette in three moves",
+      "body": "The picker reads the pixel under your pointer and reports its color in the three notations designers and editors use. Picking is instant and undoable — just tap somewhere else.",
+      "steps": [
+        {
+          "title": "Open your image",
+          "body": "Drop in a photo, screenshot or thumbnail. The file stays on your device; the colors are read where the image already is."
+        },
+        {
+          "title": "Tap the pixel you want",
+          "body": "Move over the image and the exact color at the pointer shows live. Tap to lock it in. A one-pixel read beats an eyeballed guess."
+        },
+        {
+          "title": "Copy the values or the palette",
+          "body": "Each pick gives you HEX for the web, RGB for editors, and HSL for adjusting lightness and saturation. Every pick joins a palette that copies in one action."
+        }
+      ]
+    },
+    {
+      "id": "what-it-is-for",
+      "title": "Where a pixel-exact read earns its keep",
+      "body": "Color-matching by eye fails on the colors that matter most: near-neutrals and brand tones. A pixel read removes the guess.",
+      "items": [
+        {
+          "title": "Matching thumbnail text to footage",
+          "body": "Pick a color straight from your video frame and use it for the title text, so the thumbnail and the video read as one piece. The resizer's crop preview then shows how it looks at 1280×720."
+        },
+        {
+          "title": "Reading a brand color out of a logo",
+          "body": "Logos are the worst case for eyeballing: a near-black is never pure black. Tap the logo and copy the true HEX into your template."
+        },
+        {
+          "title": "Checking what a file really contains",
+          "body": "Open a screenshot of a design and tap the areas in question to confirm the exact values, instead of trusting a color swatch label."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "What is the difference between HEX, RGB and HSL?",
+      "answer": "They are the same color in three notations. HEX (#1A2B3C) is the web standard used in HTML and CSS. RGB (26, 43, 60) is what most image editors show. HSL (210°, 40%, 17%) expresses hue, saturation and lightness, which makes it the easiest for adjusting a color's mood."
+    },
+    {
+      "question": "Does my image get uploaded anywhere?",
+      "answer": "No. The picker reads pixel colors in your browser, so the image never leaves your device. That also means there is no queue, no file limit and no account — the read happens the moment you tap."
+    },
+    {
+      "question": "Can I pick a color from a JPG, PNG or WebP file?",
+      "answer": "Yes — any of those formats, and the reading is the same regardless of which you open. What matters is the pixel you tap, not the container. If the image is heavily compressed, nearby pixels can vary slightly, so tap the flattest patch of the area you want."
+    },
+    {
+      "question": "Can I use the picked color in my thumbnail?",
+      "answer": "Yes, that is the usual next step. Copy the HEX into whatever you use to add text or borders, then bring the finished image back to the [YouTube thumbnail resizer](/) or the [TikTok cover tool](/tiktok-thumbnail-resizer/) to get it to platform size."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebApplication",
+        "name": "Color Picker from Image",
+        "url": "https://thumbnailresizer.app/color-picker-from-image/",
+        "applicationCategory": "MultimediaApplication",
+        "operatingSystem": "Any (browser-based)",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        },
+        "description": "Read the exact color at any pixel of an uploaded image as HEX, RGB and HSL, and keep picked colors as a copyable palette. Runs in the browser."
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Thumbnail Resizer",
+            "item": "https://thumbnailresizer.app/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Color Picker from Image",
+            "item": "https://thumbnailresizer.app/color-picker-from-image/"
+          }
+        ]
+      }
+    ]
+  }
+}

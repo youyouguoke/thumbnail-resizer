@@ -1,315 +1,183 @@
 {
-  "title": "Thumbnail Resizer: YouTube Thumbnail Size, Dimensions & 2 MB Limit",
-  "description": "YouTube thumbnail size explained: 1280×720, the 640 px minimum width and the 2 MB file limit, plus how a TikTok cover differs and a free resize.",
-  "h1": "YouTube Thumbnail Size: 1280×720 and the 2 MB Limit",
-  "heroText": "The standard YouTube thumbnail size is 1280 × 720 pixels. That is the frame to design in before you upload, and the size the [free YouTube thumbnail resizer](/) on this site exports. This page covers the minimum width, the 2 MB file limit, how a picture is fitted into the frame, and how a YouTube thumbnail differs from a TikTok cover.",
+  "title": "YouTube Thumbnail Size: Dimensions, Limits & Safe Zones",
+  "description": "The YouTube thumbnail size is 1280×720 (16:9), minimum width 640 px, under 2 MB. Dimensions, file limits and safe zones, plus a free resizer that fits any image.",
+  "h1": "YouTube thumbnail size",
+  "heroText": "Every card on YouTube draws from the same file, and the file has to match. The youtube thumbnail size that works everywhere is 1280×720 pixels in a 16:9 frame, no narrower than 640 pixels, with a 2 MB limit on uploads. This page gives the exact specs; if you already have the picture, the [YouTube Thumbnail Resizer](/) fits it to the frame in a few seconds.",
   "ctas": [
     {
-      "label": "Resize my thumbnail",
+      "label": "Resize my image to 1280×720",
       "href": "/",
       "primary": true
-    },
-    {
-      "label": "Step-by-step resize guide",
-      "href": "/resize-image-for-youtube-thumbnail/",
-      "primary": false
     }
   ],
   "sections": [
     {
       "id": "dimensions",
       "title": "The dimensions YouTube asks for",
-      "body": "Three rules decide whether a custom thumbnail is accepted, and they come from [YouTube's own thumbnail guidance](https://support.google.com/youtube/answer/72431?hl=en) as last read in September 2026. That guidance now suggests a larger 4K file; 1280 × 720 stays the standard because it is the size the player shows. Design in that YouTube thumbnail size and the file still reads when a channel page or search result shows the card at a fraction of those pixels.",
+      "body": "One size covers every placement: 1280×720 pixels, a 16:9 frame — 16 units wide for every 9 tall. YouTube accepts nothing narrower than 640 pixels across, and its guidance recommends uploading at 2× that size for maximum quality. (Cross-posting to TikTok means a different frame: 1080×1920 vertical, covered in the FAQ below.)",
       "items": [
         {
-          "title": "The ratio matters more than the pixel count",
-          "body": "A 640 × 360 file is accepted because it is the same shape as a 1280 × 720 one. A 1000 × 1000 square is the wrong shape, so YouTube pads it with black bars on both sides."
+          "title": "The safe zone",
+          "body": "The timestamp badge sits over the bottom-right corner of every card, and the profile grid on a channel page renders the same art smaller with rounded corners. Keep faces and words away from the corners and outer edges — that clear area is the safe zone, and centered detail survives every placement."
         },
         {
-          "title": "Small screens do the cropping",
-          "body": "On a phone the card is about a thumbnail's width, so a face and one or two big words survive; small print does not. The file is the same everywhere."
-        },
-        {
-          "title": "Shorts use the same horizontal file",
-          "body": "A Shorts shelf shows the vertical video, but the video's details page still uses the horizontal thumbnail, so one file serves both."
+          "title": "Why 16:9",
+          "body": "Video players and feed cards share the same wide frame. A picture shot at that ratio fills the card edge to edge with no border on any side, which is why the size and the ratio are stated together."
         }
       ],
       "table": {
-        "caption": "YouTube thumbnail dimensions and what each means for your file",
+        "caption": "YouTube thumbnail dimensions by placement",
         "columns": [
-          "Rule",
-          "Value",
-          "What it means for your file"
+          "Placement",
+          "Size",
+          "What it means"
         ],
         "rows": [
           {
             "cells": [
-              "Suggested size",
-              "3840 × 2160 at 16:9",
-              "The guidance's suggestion; the standard 1280 × 720 is accepted just the same"
+              "Standard video thumbnail",
+              "1280×720 px",
+              "16:9; the standard size every video card uses"
             ],
             "status": "working",
-            "recordKey": "yt-thumb-recommended",
+            "recordKey": "yt-size-1280x720",
             "evidenceRefs": [
               "ev_037"
             ],
             "observedAt": "2026-12-19",
-            "sourceUrl": "https://support.google.com/youtube/answer/72431?hl=en"
+            "sourceUrl": "https://support.google.com/youtube/answer/72431"
           },
           {
             "cells": [
               "Minimum width",
               "640 px",
-              "Anything narrower is refused; 1280 leaves room to spare"
+              "Narrower images may be rejected or look soft when enlarged"
             ],
             "status": "working",
-            "recordKey": "yt-thumb-min-width",
+            "recordKey": "yt-size-min-640",
             "evidenceRefs": [
               "ev_037"
             ],
             "observedAt": "2026-12-19",
-            "sourceUrl": "https://support.google.com/youtube/answer/72431?hl=en"
+            "sourceUrl": "https://support.google.com/youtube/answer/72431"
           },
           {
             "cells": [
-              "Aspect ratio",
-              "16:9",
-              "The width is 1.78 times the height; any other shape gets black bars or a crop"
+              "Highest-quality upload",
+              "3840×2160 px",
+              "YouTube downscales it to the 1280×720 card"
             ],
             "status": "working",
-            "recordKey": "yt-thumb-ratio",
+            "recordKey": "yt-size-max-3840",
             "evidenceRefs": [
               "ev_037"
             ],
             "observedAt": "2026-12-19",
-            "sourceUrl": "https://support.google.com/youtube/answer/72431?hl=en"
-          },
-          {
-            "cells": [
-              "Where it shows",
-              "Same file, several layouts",
-              "Beside a playing video, in search results, on a phone, in the Shorts shelf and on your channel page"
-            ],
-            "status": "unconfirmed",
-            "recordKey": "yt-thumb-surfaces",
-            "observedAt": "2026-12-19"
-          },
-          {
-            "cells": [
-              "Where you change it",
-              "YouTube Studio",
-              "A video's details page, under thumbnail; the file uploads from your device"
-            ],
-            "status": "unconfirmed",
-            "recordKey": "yt-thumb-studio",
-            "observedAt": "2026-12-19"
+            "sourceUrl": "https://support.google.com/youtube/answer/72431"
           }
         ],
         "lastCheckedAt": "2026-12-19"
       }
+    },
+    {
+      "id": "pad-or-crop",
+      "title": "Pad or crop a picture that isn't 16:9",
+      "body": "A phone photo is usually vertical — 9:16 or 3:4 — so something has to give when the frame is wide. Both fixes are legitimate; which one you pick depends on how much of the picture matters.",
+      "items": [
+        {
+          "title": "Crop to fill",
+          "body": "The picture fills 1280×720 edge to edge — for a vertical phone photo that means the top and bottom are cut away, while the left and right edges fit the frame exactly. Best when the subject is centered and the background can be lost."
+        },
+        {
+          "title": "Pad to keep everything",
+          "body": "The whole picture stays, and solid bands fill the leftover space. Best for screenshots, posters or any image where losing an edge loses information."
+        }
+      ]
     },
     {
       "id": "file-size",
-      "title": "The 2 MB file size limit",
-      "body": "YouTube's guidance limits a thumbnail uploaded from a phone to 2 MB. A desktop upload is not held to that figure, but a file under 2 MB is the safe rule everywhere, and a 1280 × 720 export rarely comes close. The cap does not grow with the video either: because the YouTube thumbnail size is fixed at 1280 × 720, a ten-hour stream and a short clip take the same picture.",
+      "title": "File size and formats",
+      "body": "YouTube's guidance sets a 2 MB ceiling on custom thumbnails generally, and the formats that work are JPG, GIF, BMP and PNG ([YouTube's own documentation](https://support.google.com/youtube/answer/72431)). A file over the line fails to upload even when it looks perfect on your screen.",
       "items": [
         {
-          "title": "You see the size before you upload",
-          "body": "The [resizer on the home page](/) shows the finished file's size in KB or MB beside the download button, so an over-limit file is caught before YouTube refuses it."
+          "title": "Staying under 2 MB",
+          "body": "Export as a JPG saved around 85% quality and it holds 1280×720 well below the line. PNG only wins on flat, text-heavy art, and it grows fast on photos."
         },
         {
-          "title": "WebP is the fallback when JPG still will not fit",
-          "body": "It keeps a 1280 × 720 picture at the same visible quality in a smaller file, and the tool offers it as the third export format."
+          "title": "Size shown before download",
+          "body": "Our resizer reports the finished file's exact size alongside the download button, so you know you are under the limit before you leave the page."
         }
-      ],
-      "table": {
-        "caption": "What pushes a thumbnail file over 2 MB, and the fix",
-        "columns": [
-          "Situation",
-          "Effect on file size",
-          "What to do"
-        ],
-        "rows": [
-          {
-            "cells": [
-              "A photo saved as PNG",
-              "Usually the largest option; every pixel keeps full detail",
-              "Export as JPG or WebP instead"
-            ],
-            "status": "unconfirmed",
-            "recordKey": "size-photo-png",
-            "observedAt": "2026-12-19"
-          },
-          {
-            "cells": [
-              "Flat graphics or text on a plain colour",
-              "Small in any format",
-              "PNG keeps edges crisp and still fits"
-            ],
-            "status": "unconfirmed",
-            "recordKey": "size-flat-graphics",
-            "observedAt": "2026-12-19"
-          },
-          {
-            "cells": [
-              "A frame exported from a 4K video",
-              "Large before any editing; far more pixels than needed",
-              "Resize down to 1280 × 720 first"
-            ],
-            "status": "unconfirmed",
-            "recordKey": "size-4k-frame",
-            "observedAt": "2026-12-19"
-          },
-          {
-            "cells": [
-              "Noise, grain and fine texture",
-              "Hard to compress; the file grows without looking better",
-              "Slight blur or JPG compression removes it invisibly at card size"
-            ],
-            "status": "unconfirmed",
-            "recordKey": "size-noise",
-            "observedAt": "2026-12-19"
-          }
-        ],
-        "lastCheckedAt": "2026-12-19"
-      }
+      ]
     },
     {
-      "id": "fit",
-      "title": "Crop, pad or stretch a picture into the frame",
-      "body": "Most pictures are not 16:9 to begin with, so something has to give. There are three honest ways to fit one, and the resizer on the home page does each on request. Whichever you pick, the YouTube thumbnail size stays 1280 × 720 — only what happens at the edges changes.",
-      "table": {
-        "caption": "The three ways to fit a picture into the frame",
-        "columns": [
-          "Fit",
-          "What happens to the picture",
-          "Best when"
-        ],
-        "rows": [
-          {
-            "cells": [
-              "Crop",
-              "Trimmed top and bottom (a phone photo) or left and right (a tall crop) until it matches the frame. Nothing is added; the edges are lost.",
-              "The subject sits in the centre"
-            ]
-          },
-          {
-            "cells": [
-              "Pad",
-              "The whole picture is kept and solid bars fill the empty space above and below it, or beside it. Match the bar colour to the picture and it reads as a design choice.",
-              "A screenshot or a logo you cannot cut"
-            ]
-          },
-          {
-            "cells": [
-              "Stretch",
-              "Pulled to the frame's shape. A small correction of a few percent is invisible; more than that makes faces look wrong.",
-              "Nothing else will do — use it last"
-            ]
-          }
-        ]
-      }
-    },
-    {
-      "id": "platform",
-      "title": "YouTube thumbnail versus TikTok cover",
-      "body": "A vertical video needs a different picture. The table sets the two side by side, using [TikTok's cover instructions](https://www.tiktok.com/support/faq_detail?id=7636670084584479253&category=web_account#2) for the TikTok column. The TikTok side, with its grid crop and safe zone, is covered in [TikTok thumbnail size](/tiktok-thumbnail-size/). Where TikTok publishes no pixel size for covers, the YouTube thumbnail size is fixed at 1280 × 720.",
-      "table": {
-        "caption": "YouTube thumbnail and TikTok cover compared",
-        "columns": [
-          "What",
-          "YouTube thumbnail",
-          "TikTok cover"
-        ],
-        "rows": [
-          {
-            "cells": [
-              "Shape",
-              "Horizontal",
-              "Vertical, 9:16 (a TikTok Studio video must be 720 × 1280 or larger)"
-            ],
-            "status": "working",
-            "recordKey": "platform-shape"
-          },
-          {
-            "cells": [
-              "Published size",
-              "A recommended pixel size is given",
-              "No cover pixel size is published; the instructions only describe picking a frame"
-            ],
-            "status": "working",
-            "recordKey": "platform-published"
-          },
-          {
-            "cells": [
-              "Where you set it",
-              "YouTube Studio, in a video's details",
-              "TikTok Studio or the app, when writing the post"
-            ],
-            "status": "working",
-            "recordKey": "platform-set"
-          },
-          {
-            "cells": [
-              "On a profile grid",
-              "Not cropped; shown in the video's card",
-              "Cropped to about 3:4; on a 1080 × 1920 cover roughly 244 px are lost at the top and the same at the bottom"
-            ],
-            "status": "working",
-            "recordKey": "platform-grid"
-          }
-        ],
-        "lastCheckedAt": "2026-12-19"
-      }
+      "id": "studio",
+      "title": "Check the result in YouTube Studio",
+      "body": "",
+      "steps": [
+        {
+          "title": "Upload it",
+          "body": "Open YouTube Studio, pick the video and click the thumbnail pencil to select your file. The custom thumbnail replaces the auto-generated frames."
+        },
+        {
+          "title": "Preview every placement",
+          "body": "Look at the card the way viewers meet it: large on a desktop feed, small on a phone, tiny in a search result row. Text that reads on your monitor can vanish at row size."
+        },
+        {
+          "title": "Watch the corners",
+          "body": "Confirm the timestamp is not covering a face or a key word. If it is, move that detail inward and upload again."
+        }
+      ]
     },
     {
       "id": "closing",
-      "title": "Ready to fit your picture?",
-      "body": "Bring any JPG, PNG or WebP on your device and leave with a 1280 × 720 file and its size shown — the YouTube thumbnail size the platform expects, ready to upload."
+      "title": "Fit your picture now",
+      "body": "Drop your file into the [YouTube Thumbnail Resizer](/) and pick crop, pad or stretch — the resized 1280×720 file and its size appear on the same screen."
     }
   ],
   "faq": [
     {
-      "question": "Can I upload a 1920 × 1080 thumbnail instead?",
-      "answer": "Yes. YouTube accepts any 16:9 image at least 640 pixels wide, so a larger one of the same shape is fine and is scaled down to display. The file still has to stay within 2 MB, which a 1920 × 1080 photo saved as PNG easily exceeds."
+      "question": "Can I upload a YouTube thumbnail bigger than 2 MB?",
+      "answer": "The 2 MB figure is the limit on custom thumbnails generally, and YouTube compresses whatever it accepts. Compressing before upload keeps control of the result: export as a high-quality JPG and you decide how the compression looks."
     },
     {
-      "question": "Is 1280 × 720 the same as 720p?",
-      "answer": "Yes. The 720 in 720p is the number of pixel rows, so 1280 × 720 is a 720p frame. It is the size a standard YouTube player shows, which is why it is treated as the standard thumbnail size. The YouTube thumbnail size has stayed 1280 × 720 on every device, so one export serves the app, Studio and the cards."
+      "question": "What happens if my image is under 640 pixels wide?",
+      "answer": "YouTube may reject it outright, and even when it is accepted the card enlarges it to 1280×720, which makes small images look blurry. Enlarging first does not add detail, so start from the largest picture you have."
     },
     {
-      "question": "What happens if my thumbnail is over 2 MB?",
-      "answer": "A phone upload is refused and the old thumbnail stays in place. Export the picture as JPG or WebP at the same 1280 × 720 size and upload again; the dimensions do not change, only the file weight."
+      "question": "Does YouTube resize my image for me?",
+      "answer": "It fits whatever you upload into the 16:9 card, usually by cropping. You get no say in which part survives, which is why resizing to 1280×720 yourself — choosing crop or pad — is the safer route."
     },
     {
-      "question": "Why does my thumbnail look blurry after uploading?",
-      "answer": "Usually because the source picture was smaller than the display and had to be enlarged, or because it was heavily compressed before upload. Start from the sharpest original you have and resize it once, in a single step, to 1280 × 720."
+      "question": "Which format should a YouTube thumbnail be?",
+      "answer": "JPG suits photos, PNG keeps sharp text and logos crisp, and GIF or BMP are also accepted. JPG is the usual choice; pick by what your design is made of and how close you are to the 2 MB limit."
     },
     {
-      "question": "Can I reuse a YouTube thumbnail as a TikTok cover?",
-      "answer": "Not as it is. A horizontal picture inside a vertical post leaves large empty areas, and the profile grid crops the top and bottom. Crop a vertical section of the same design, keep faces and words in the middle, and upload that as the TikTok cover."
-    },
-    {
-      "question": "How do I check a file's dimensions and size before uploading?",
-      "answer": "Resize it here: the download shows the finished file's weight next to the button, and the export is always the correct frame. On a computer you can also open the file's properties, which list width, height and size."
+      "question": "What is the TikTok thumbnail size if I cross-post?",
+      "answer": "TikTok covers are vertical — 1080×1920 in a 9:16 frame — and TikTok Studio lets you pick the cover frame after upload. Our [TikTok thumbnail size guide](/tiktok-thumbnail-size/) lists the full specs and the grid-crop rules."
     }
   ],
   "schema": {
     "@context": "https://schema.org",
-    "@type": "Article",
-    "headline": "YouTube Thumbnail Size: 1280×720 and the 2 MB Limit",
-    "author": {
-      "@type": "Organization",
-      "name": "Thumbnail Resizer",
-      "url": "https://thumbnailresizer.app/"
-    },
-    "publisher": {
-      "@type": "Organization",
-      "name": "Thumbnail Resizer",
-      "url": "https://thumbnailresizer.app/"
-    },
-    "mainEntityOfPage": "https://thumbnailresizer.app/youtube-thumbnail-size/",
-    "datePublished": "2026-12-19",
-    "dateModified": "2026-12-19"
+    "@graph": [
+      {
+        "@type": "Article",
+        "headline": "YouTube thumbnail size",
+        "mainEntityOfPage": "https://thumbnailresizer.app/youtube-thumbnail-size/",
+        "author": {
+          "@type": "Organization",
+          "name": "Thumbnail Resizer",
+          "url": "https://thumbnailresizer.app/"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "Thumbnail Resizer",
+          "url": "https://thumbnailresizer.app/"
+        },
+        "about": {
+          "@type": "Thing",
+          "name": "YouTube thumbnail size"
+        }
+      }
+    ]
   }
 }

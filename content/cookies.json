@@ -1,49 +1,47 @@
 {
-  "title": "Cookies and Advertising – Thumbnail Resizer",
-  "description": "Thumbnail Resizer sets no advertising or tracking cookies. The tool runs in your browser and your settings are not recorded. What that means for you.",
-  "h1": "Cookies and Advertising",
-  "heroText": "Thumbnail Resizer sets no advertising cookies and no tracking cookies. Nothing on this site follows you from page to page or from here to another website.",
+  "title": "Thumbnail Resizer — Cookies Policy",
+  "description": "How Thumbnail Resizer uses cookies and browser storage: a browser-based tool with no accounts. Learn what is kept on your device and how to control it.",
+  "h1": "Cookies Policy",
+  "heroText": "This page explains what Thumbnail Resizer stores on your device and how you can control it.",
   "ctas": [
     {
-      "label": "Resize your thumbnail now",
+      "label": "Back to the resizer",
       "href": "/",
       "primary": true
     }
   ],
   "sections": [
     {
-      "id": "what-the-site-sets",
-      "title": "What the site sets",
-      "body": "The resizing tool does its work inside your browser, so the image you drop in and the size, crop and pad you choose stay on your device. Those choices are not recorded, counted or shared."
+      "id": "what-cookies-are",
+      "title": "What cookies are",
+      "body": "Cookies are small files a website places in your browser. They remember things between visits, such as a sign-in or a preference. Browsers also offer related storage, such as local storage, that pages use for the same purpose."
     },
     {
-      "id": "what-is-kept",
-      "title": "What is kept",
-      "body": "The tool keeps nothing about your visit. The one exception is a message you send through the form on the [contact page](/contact/), and how that message is stored is described in the [privacy policy](/privacy/)."
+      "id": "what-this-site-stores",
+      "title": "What this site stores",
+      "body": "Thumbnail Resizer has no accounts and no sign-in. The tools process your images on your own device and keep no server-side record of them. Any setting a tool remembers between visits stays in your own browser's storage on your device, and clearing your browser's site data removes it."
     },
     {
-      "id": "advertising",
-      "title": "Advertising",
-      "body": "This site shows no ads and sells nothing, so there is no ad network placing a cookie on your browser when you open a page."
+      "id": "third-parties",
+      "title": "Third parties",
+      "body": "Pages may load resources or services operated by third parties, and those services can set their own cookies under their own policies. To see exactly what a page stored, open your browser's site-data or developer settings while on the page."
     },
     {
-      "id": "your-choices",
-      "title": "Your choices",
-      "body": "Because no tracking cookies are set, there is nothing here to opt out of. Your browser's own cookie settings still apply to any other website you reach from here."
+      "id": "controlling-cookies",
+      "title": "Controlling cookies",
+      "body": "Every browser lets you block or delete cookies and site data, per site or altogether, in its privacy settings. If you clear this site's data, any tool preference you had set is simply reset; nothing else breaks."
+    },
+    {
+      "id": "questions",
+      "title": "Questions",
+      "body": "If something on this page is unclear, write to us through the [contact page](/contact/) and say which page and which tool you were using."
     }
   ],
   "schema": {
     "@context": "https://schema.org",
     "@type": "WebPage",
-    "@id": "https://thumbnailresizer.app/cookies/",
+    "name": "Cookies Policy",
     "url": "https://thumbnailresizer.app/cookies/",
-    "name": "Cookies and Advertising – Thumbnail Resizer",
-    "inLanguage": "en",
-    "isPartOf": {
-      "@type": "WebSite",
-      "name": "Thumbnail Resizer",
-      "url": "https://thumbnailresizer.app/"
-    },
     "publisher": {
       "@type": "Organization",
       "name": "Thumbnail Resizer",
