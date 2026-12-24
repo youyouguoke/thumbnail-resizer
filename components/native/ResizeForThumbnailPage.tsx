@@ -92,7 +92,8 @@ export default function ResizeForThumbnailPage({ content }: { content: PageConte
           <p className="related">
             Related: <Link className="btn-secondary" href="/youtube-thumbnail-size/">YouTube thumbnail size guide</Link> ·{" "}
             <Link className="btn-secondary" href="/">Resize a thumbnail</Link> ·{" "}
-            <Link className="btn-secondary" href="/about/">About this site</Link>
+            <Link className="btn-secondary" href="/about/">About this site</Link> ·{" "}
+            <Link className="btn-secondary" href="/ai-baby-god-image-generator/">AI baby god picture size</Link>
           </p>
             {content.lastModified ? (
               <p className="checked">
