@@ -545,7 +545,6 @@ figure.compare img { width: 100%; height: auto; display: block; border-radius: 8
 .page-head { box-sizing: border-box; inline-size: 100%; margin-inline: 0; }
 footer.site .ss-footer-cols { padding-left: 0; }
 @media (max-width: 767px) {
-  .tool-page { padding-inline: var(--ss-gutter); }
   .page-head { padding-top: 28px; }
 }
 
