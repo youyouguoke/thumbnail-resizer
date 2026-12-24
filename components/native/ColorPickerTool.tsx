@@ -229,7 +229,7 @@ export default function ColorPickerTool({ strings: t }: { strings: UiStrings }) 
     <section
       className="tool cp-tool"
       data-state={img ? (err ? "error" : "ready") : err ? "error" : "idle"}
-      data-capability="pick-color-from-image"
+      data-capability="color-picker-from-image"
       data-operation="tool-spec"
       data-error={err ? "bad-file" : undefined}
       aria-label={s.cpToolLabel}
@@ -288,6 +288,7 @@ export default function ColorPickerTool({ strings: t }: { strings: UiStrings }) 
             {s.cpSample}
           </button>
         </div>
+        <small className="sample-credit" data-shipsite-example-credit>{s.cpSampleCredit}</small>
         <p className="tool-hint">{s.cpHint}</p>
         {err ? (
           <p className="status-line error" role="alert">
