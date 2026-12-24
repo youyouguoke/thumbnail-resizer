@@ -32,18 +32,18 @@ const inputs = [["synthetic 3000x2000", syn, 3000, 2000]];
 const photo = fixtures();
 if (photo) inputs.push(["photo water lilies", photo, 4000, 3000]);
 
-for (const [route, label, cap, [w, h]] of [["/", "youtube 1280x720", "yt-thumbnail-resize", [1280, 720]], ["/tiktok-thumbnail-resizer/", "tiktok 1080x1920", "tiktok-thumbnail-resize", [1080, 1920]]]) {
+for (const [route, label, [w, h]] of [["/", "youtube 1280x720", [1280, 720]], ["/tiktok-thumbnail-resizer/", "tiktok 1080x1920", [1080, 1920]]]) {
   for (const [iname, file, iw, ih] of inputs) {
     await page.goto(URL_ + route);
-    const root = page.locator(`[data-capability="${cap}"]`).first();
+    const root = page.locator('[data-capability="resize-1280x720"]').first();
     await root.locator('input[data-tool-input="source"]').setInputFiles(file);
     await page.waitForSelector('[data-tool-output][data-state="ready"]');
     // default output size shown before any preset click
     const dims = (await root.locator(".preview .dims").first().innerText()).replace(/\s/g, "");
     m(`${label} default size shown on load (${iname})`, dims === `${w}×${h}`, dims, "px", `${w}x${h}`);
-    const fits = await root.locator('fieldset[data-tool-input="fit"] input[type="radio"]').evaluateAll((o) => o.map((x) => x.value));
+    const fits = await root.locator('select[data-tool-input="fit"] option').evaluateAll((o) => o.map((x) => x.value));
     for (const fit of fits) for (const fmt of ["jpg", "png", "webp"]) {
-      await root.locator(`fieldset[data-tool-input="fit"] input[type="radio"][value="${fit}"]`).check();
+      await root.locator('select[data-tool-input="fit"]').selectOption(fit);
       await root.locator('select[data-tool-input="format"]').selectOption(fmt);
       const dp = page.waitForEvent("download");
       await root.locator("button.primary").click();
@@ -56,12 +56,12 @@ for (const [route, label, cap, [w, h]] of [["/", "youtube 1280x720", "yt-thumbna
       const want = fmt === "jpg" ? "JPEG" : fmt.toUpperCase();
       m(`${label} ${fit} ${fmt} export (${iname})`, size[0] === w && size[1] === h && magic === want && !(label.startsWith("youtube") && fmt === "jpg" && b.length >= 2 * 1024 * 1024), `${size[0]}x${size[1]} ${magic}`, "px", `${(b.length / 1024).toFixed(0)} KB, expect ${w}x${h} ${want}${label.startsWith("youtube") ? ", JPG < 2048 KB" : ""}`);
     }
-    await root.locator(`fieldset[data-tool-input="fit"] input[type="radio"][value="${fits[0]}"]`).check();
+    await root.locator('select[data-tool-input="fit"]').selectOption(fits[0]);
     await root.locator('select[data-tool-input="format"]').selectOption("jpg");
     await root.locator("button.primary").click();
     await page.waitForSelector("[data-result]");
     const line = (await root.locator("[data-result]").innerText()).replace(/\s+/g, " ");
-    const expectPct = Math.round((w / iw) * 100);
+    const expectPct = Math.round((w / iw) * 1000) / 10;
     m(`${label} scale line (${iname})`, line.includes(`${expectPct}%`) && line.includes(`${iw} × ${ih}`), line, "text", `expects ${expectPct}% of ${iw} × ${ih}`);
   }
 }

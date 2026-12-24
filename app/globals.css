@@ -216,7 +216,6 @@ figure.sample figcaption { color: var(--text-dim); font-size: 14px; margin-top: 
 .preview.stage { position: relative; display: block; touch-action: none; user-select: none; -webkit-user-select: none; cursor: grab; }
 .preview.stage:active { cursor: grabbing; }
 .preview img.placed { position: absolute; transform: translate(-50%, -50%); max-width: none; }
-.preview .dims:not(.badge) { padding: 4px 12px; }
 .preview .dims.badge {
   position: absolute; left: 8px; bottom: 8px; margin: 0; padding: 2px 8px; border-radius: 6px;
   font-size: 15px; background: color-mix(in srgb, var(--surface) 82%, transparent); pointer-events: none;

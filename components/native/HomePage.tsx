@@ -4,7 +4,6 @@ import { siteConfig } from "@/lib/site-config";
 import { uiStringsFor } from "@/lib/ui-strings";
 import { SiteHeader, SiteFooter } from "@/components/site/SiteChrome";
 import ThumbnailTool from "./ThumbnailTool";
-import ColorPickerTool from "./ColorPickerTool";
 
 /** Render the [label](href) links the approved copy carries inline. */
 export function mdLinks(text: string): React.ReactNode[] {
@@ -246,26 +245,6 @@ export default function HomePage({ route, content, preset = "youtube" }: Props) 
                 ))}
               </div>
             </section>
-          ) : null}
-
-          {currentPath === "/" ? (
-            <>
-              <section className="doc-section" id="tiktok-resizer">
-                <h2>TikTok Thumbnail Resizer</h2>
-                <p>
-                  The same resizer preset to TikTok&apos;s cover size, 1080 × 1920, with the
-                  profile-grid safe zone drawn on the preview.
-                </p>
-                <ThumbnailTool strings={t} preset="tiktok" />
-              </section>
-              <section className="doc-section" id="color-picker">
-                <h2>Color Picker from Image</h2>
-                <p>
-                  Pick the exact color at any pixel of your image and copy it as HEX, RGB or HSL.
-                </p>
-                <ColorPickerTool strings={t} />
-              </section>
-            </>
           ) : null}
 
           {startNow ? (

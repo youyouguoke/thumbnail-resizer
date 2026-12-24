@@ -185,7 +185,7 @@ export default function ThumbnailTool({ strings: t, preset = "youtube" }: { stri
   );
 
   const adjusting = !!file && !!srcSize && !hasResult && state !== "working" && state !== "error";
-  const notReady = !file && state !== "working";
+  const notReady = state === "working";
   const goLabel = state === "working" ? t.goWorking : file ? (tt ? t.ttDownload : label("goDownload")).replace("{fmt}", t[("format" + fmt[0].toUpperCase() + fmt.slice(1)) as "formatJpg"]) : label("goNotReady");
   const limitLine = outBytes == null ? "" : out.limit ? (outBytes <= out.limit ? t.underLimit : t.overLimit).replace("{size}", kb(outBytes)) : t.sizeLine.replace("{size}", kb(outBytes));
   const scalePct = srcSize ? Math.round((out.w / srcSize.w) * 100) : null;
@@ -266,22 +266,9 @@ export default function ThumbnailTool({ strings: t, preset = "youtube" }: { stri
     };
   }
 
-  async function loadSample() {
-    try {
-      const r = await fetch("/images/sample-photo.png");
-      const b = await r.blob();
-      pick(new File([b], "sample-photo.png", { type: "image/png" }));
-    } catch {
-      setStatusKind("error");
-      setStatus(t.statusError);
-    }
-  }
-
   function onGo() {
     if (state === "working") return;
     if (!file) {
-      setStatusKind("info");
-      setStatus(t.goNotReady);
       inputRef.current?.click();
       return;
     }
@@ -293,7 +280,7 @@ export default function ThumbnailTool({ strings: t, preset = "youtube" }: { stri
       className={"tool tr-viewfinder" + (tt ? " tool-tall" : "")}
       data-state={state === "ready" ? "idle" : state}
       data-split={tt ? undefined : "bench"}
-      data-capability={preset === "tiktok" ? "tiktok-thumbnail-resize" : "yt-thumbnail-resize"}
+      data-capability={preset === "tiktok" ? "resize-1080x1920" : "resize-1280x720"}
       data-operation="tool-spec"
       data-fit-current={fit}
       data-format={fmt}
@@ -368,9 +355,9 @@ export default function ThumbnailTool({ strings: t, preset = "youtube" }: { stri
         <input
           ref={inputRef}
           type="file"
-          id={"source-" + preset}
-          name="file"
-          data-tool-input="file"
+          id="source"
+          name="image"
+          data-tool-input="source"
           accept="image/jpeg,image/png,image/webp,image/*"
           aria-label={label("dropTitle")}
           onChange={(e) => pick(e.target.files?.[0] ?? null)}
@@ -378,7 +365,7 @@ export default function ThumbnailTool({ strings: t, preset = "youtube" }: { stri
       </div>
 
       <div className="rail">
-        <button type="button" className="choose" aria-controls={"source-" + preset} onClick={() => inputRef.current?.click()}>
+        <button type="button" className="choose" aria-controls="source" onClick={() => inputRef.current?.click()}>
           <svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true" focusable="false">
             <path d="M10 13V3m0 0L6 7m4-4 4 4" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" />
             <path d="M3 13v3a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-3" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" />
@@ -386,16 +373,6 @@ export default function ThumbnailTool({ strings: t, preset = "youtube" }: { stri
           <span className="choose-label">{label("chooseFile")}</span>
           <span className={file ? "file-name" : "file-name drop-hint"}>{file ? file.name : label("dropTitle")}</span>
         </button>
-
-        <div className="example-row">
-          <button type="button" className="btn-secondary" data-shipsite-example onClick={() => void loadSample()}>
-            {label("trySample")}
-          </button>
-          <small className="sample-credit" data-shipsite-example-credit>
-  {label("sampleCredit")}{" "}
-  <a href="/images/sample-photo.png">View the sample picture</a>
-</small>
-        </div>
 
         <fieldset className="field fit" data-tool-input="fit">
           <legend>{t.fitLabel}</legend>
@@ -406,7 +383,7 @@ export default function ThumbnailTool({ strings: t, preset = "youtube" }: { stri
                 className="chip"
                 data-fit={f}
               >
-                <input type="radio" name={"fit-" + preset} value={f} checked={fit === f} onChange={() => changeFit(f)} />
+                <input type="radio" name="fit" value={f} checked={fit === f} onChange={() => changeFit(f)} />
                 {f === "crop" ? t.fitCrop : f === "pad" ? t.fitPad : t.fitStretch}
               </label>
             ))}
@@ -414,8 +391,8 @@ export default function ThumbnailTool({ strings: t, preset = "youtube" }: { stri
         </fieldset>
 
         <div className="field">
-          <label htmlFor={"format-" + preset}>{t.formatLabel}</label>
-          <select id={"format-" + preset} name="format" data-tool-input="format" value={fmt} onChange={(e) => setFmt(e.target.value as Fmt)}>
+          <label htmlFor="format">{t.formatLabel}</label>
+          <select id="format" name="format" data-tool-input="format" value={fmt} onChange={(e) => setFmt(e.target.value as Fmt)}>
             <option value="jpg">{t.formatJpg}</option>
             <option value="png">{t.formatPng}</option>
             <option value="webp">{t.formatWebp}</option>
@@ -425,9 +402,9 @@ export default function ThumbnailTool({ strings: t, preset = "youtube" }: { stri
         {adjusting && fit !== "stretch" && (
           <fieldset className="adjust">
             <legend className="sr-only">{t.zoomLabel}</legend>
-            <label htmlFor={"thumb-zoom-" + preset}>{t.zoomLabel}</label>
-            <input id={"thumb-zoom-" + preset} type="range" min={ZOOM_MIN[fit]} max={ZOOM_MAX} step={0.01} value={view.zoom} onChange={(e) => setZoom(Number(e.target.value))} />
-            <output htmlFor={"thumb-zoom-" + preset} aria-live="off">{view.zoom.toFixed(2)}×</output>
+            <label htmlFor="thumb-zoom">{t.zoomLabel}</label>
+            <input id="thumb-zoom" type="range" min={ZOOM_MIN[fit]} max={ZOOM_MAX} step={0.01} value={view.zoom} onChange={(e) => setZoom(Number(e.target.value))} />
+            <output htmlFor="thumb-zoom" aria-live="off">{view.zoom.toFixed(2)}×</output>
             <button type="button" className="btn-secondary" onClick={resetView}>{t.resetLabel}</button>
           </fieldset>
         )}
@@ -447,7 +424,7 @@ export default function ThumbnailTool({ strings: t, preset = "youtube" }: { stri
           <p className="result-line" data-result>
             <span>{out.dims.replace("×", " × ")}</span>
             <span>{limitLine}</span>
-            {srcSize && <span>{(fit === "crop" ? t.fitCropLine : fit === "pad" ? t.fitPadLine : fit === "stretch" ? t.fitStretchLine : t.scaleLine).replace("{from}", `${srcSize.w} × ${srcSize.h}`).replace("{pct}", String(scalePct))}</span>}
+            {srcSize && <span>{t.scaleLine.replace("{from}", `${srcSize.w} × ${srcSize.h}`).replace("{pct}", String(scalePct))}</span>}
           </p>
         )}
         <p className="hint">{t.hint}</p>

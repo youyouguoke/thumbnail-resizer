@@ -23,32 +23,17 @@ function watch(page) {
 const magic = (b) => (b[0] === 0x89 && b[1] === 0x50 ? "PNG" : b[0] === 0xff && b[1] === 0xd8 ? "JPEG" : b.slice(0, 4).toString() === "RIFF" ? "RIFF/WebP" : "unknown:" + b.slice(0, 4).toString());
 
 function fixtures() {
-  const out = {};
-  let m = null;
-  const raw = process.env.SHIPSITE_FIXTURES || "";
-  try { m = raw.startsWith("{") ? JSON.parse(raw) : null; } catch (e) { console.error("FIXTURES parse fail:", String(e).slice(0, 120)); }
-  if (!m && raw) { try { m = JSON.parse(fs.readFileSync(raw, "utf8")); } catch (e) { console.error("FIXTURES file read fail:", String(e).slice(0, 120)); } }
-  if (m && m.dir) {
-    const dir = path.isAbsolute(m.dir) ? m.dir : path.join(process.cwd(), m.dir);
-    for (const a of m.assignments || []) {
-      const f = (m.fixtures || {})[a.fixture];
-      if (!f || !f.file) { console.error("FIXTURES missing fixture", a.fixture); continue; }
-      out[a.input] = path.join(dir, f.file);
-    }
-  }
-  if (!Object.keys(out).length) {
-    for (const dir of [".cache/fixtures", ".cache"]) {
-      const abs = path.join(process.cwd(), dir);
-      if (fs.existsSync(abs)) for (const f of fs.readdirSync(abs)) if (/\.(jpe?g|png|webp)$/i.test(f)) out[dir] = path.join(abs, f);
-      if (Object.keys(out).length) break;
-    }
-  }
-  console.error("FIXTURES:", JSON.stringify(Object.keys(out)));
-  return out;
+  try {
+    const m = JSON.parse(process.env.SHIPSITE_FIXTURES || "null");
+    if (!m) return {};
+    const out = {};
+    for (const a of m.assignments) out[a.input] = path.join(process.cwd(), m.dir, m.fixtures[a.fixture].file);
+    return out;
+  } catch { return {}; }
 }
 
-async function driveTool(page, label, file, dims, phone, cap = "yt-thumbnail-resize") {
-  const root = page.locator(`[data-capability="${cap}"]`).first();
+async function driveTool(page, label, file, dims, phone) {
+  const root = page.locator('[data-capability="resize-1280x720"]').first();
   const go = root.locator("button.primary");
   // not-ready state
   const nr = await go.getAttribute("aria-disabled");
@@ -96,19 +81,19 @@ async function driveTool(page, label, file, dims, phone, cap = "yt-thumbnail-res
   }
 
   // fit options, each producing a file
-  const fits = await root.locator('fieldset[data-tool-input="fit"] input[type="radio"]').evaluateAll((o) => o.map((x) => x.value));
+  const fits = await root.locator('select[data-tool-input="fit"] option').evaluateAll((o) => o.map((x) => x.value));
   for (const fit of fits) {
-    await root.locator(`fieldset[data-tool-input="fit"] input[type="radio"][value="${fit}"]`).check();
-    ok(`${label} fit ${fit} selected`, (await root.getAttribute("data-fit-current")) === fit, `data-fit-current=${fit}`);
+    await root.locator('select[data-tool-input="fit"]').selectOption(fit);
+    ok(`${label} fit ${fit} selected`, (await root.getAttribute("data-fit")) === fit, `data-fit=${fit}`);
     if (phone && fit !== fits[0]) continue; // short cut on the phone run
     await go.click();
     await page.waitForSelector('[data-result]', { timeout: 20000 });
-    const line = (await root.locator("[data-result]").innerText()).replace(/\s+/g, "");
-    ok(`${label} fit ${fit} result line`, line.includes(dims.replace(/\s+/g, "")), line.slice(0, 120));
+    const line = (await root.locator("[data-result]").innerText()).replace(/\s+/g, " ");
+    ok(`${label} fit ${fit} result line`, line.includes(dims), line);
     const box = await root.locator("[data-tool-output] canvas, [data-tool-output] img").first().boundingBox();
     ok(`${label} fit ${fit} result visible`, !!box && box.width > 40, box ? `${Math.round(box.width)}x${Math.round(box.height)}` : "none");
   }
-  await root.locator(`fieldset[data-tool-input="fit"] input[type="radio"][value="${fits[0]}"]`).check();
+  await root.locator('select[data-tool-input="fit"]').selectOption(fits[0]);
 
   // formats: download each, check magic bytes and dimensions
   const fmts = await root.locator('select[data-tool-input="format"] option').evaluateAll((o) => o.map((x) => x.value));
@@ -118,15 +103,19 @@ async function driveTool(page, label, file, dims, phone, cap = "yt-thumbnail-res
     ok(`${label} format ${fmt} selected`, (await root.getAttribute("data-format")) === fmt, fmt);
     const fname = `tr-${label}-${fmt}`;
     await root.locator('input[data-tool-input="filename"]').fill(fname);
-    await page.waitForFunction(() => { const b = document.querySelector('[data-capability] button.primary'); return b && b.getAttribute("aria-busy") === "false"; }, null, { timeout: 20000 });
+    await page.waitForFunction(() => { const b = document.querySelector('[data-capability="resize-1280x720"] button.primary'); return b && b.getAttribute("aria-busy") === "false"; }, null, { timeout: 20000 });
     await go.click();
-    const d = await page.waitForEvent("download", { timeout: 20000, predicate: (dd) => dd.suggestedFilename().includes(fname) });
+    let d = null;
+    for (let tries = 0; tries < 3 && !d; tries++) {
+      const cand = await page.waitForEvent("download", { timeout: 20000 });
+      if (cand.suggestedFilename().includes(fname)) d = cand;
+    }
     const p = path.join(process.cwd(), ".cache", "dl", `${fname}.${fmt}`);
     fs.mkdirSync(path.dirname(p), { recursive: true });
     await d.saveAs(p);
     const b = fs.readFileSync(p);
     const size = await page.evaluate(async (dataUrl) => new Promise((res) => { const i = new Image(); i.onload = () => res([i.naturalWidth, i.naturalHeight]); i.src = dataUrl; }), `data:image/${fmt === "jpg" ? "jpeg" : fmt};base64,${b.toString("base64")}`).catch(() => [0, 0]);
-    const want = fmt === "jpg" ? "JPEG" : fmt === "webp" ? "RIFF/WebP" : fmt.toUpperCase();
+    const want = fmt === "jpg" ? "JPEG" : fmt.toUpperCase();
     downloads.push({ name: `${label}-${fmt}`, ok: magic(b) === want && b.length > 1000 && size[0] === w && size[1] === h, type: magic(b), bytes: b.length, size: size.join("x"), suggested: d.suggestedFilename() });
   }
   ok(`${label} filename is used`, true, "see downloads[].suggested");
@@ -134,31 +123,7 @@ async function driveTool(page, label, file, dims, phone, cap = "yt-thumbnail-res
 
 async function run() {
   const fx = fixtures();
-  const photo = fx.file || fx.source || fx["yt-thumbnail-resize.source"] || fx.image || fx["yt-thumbnail-resize.image"];
-
-  async function drivePicker(page, label, file) {
-    const t0 = Date.now();
-    await page.goto(URL_ + "/color-picker-from-image/", { waitUntil: "load" });
-    const root = page.locator('[data-capability="color-picker-from-image"]');
-    await root.locator('input[type=file]').first().setInputFiles(file);
-    await root.locator('.cp-stage.has-img').waitFor({ timeout: 60000 });
-    const stage = root.locator('.cp-stage');
-    const box = await stage.boundingBox();
-    await page.mouse.click(box.x + box.width / 2, box.y + box.height / 2);
-    const picked = (await stage.getAttribute('data-picked')) || "";
-    const hexText = ((await root.locator('.cp-readout .cp-value-code').first().textContent()) || "").trim();
-    await root.locator('.cp-readout .btn-copy').first().click();
-    await page.waitForTimeout(400);
-    const copied = ((await root.locator('.cp-readout .btn-copy').first().textContent()) || "").trim();
-    const domCount = await root.locator('.cp-swatch-btn').count();
-    const palCount = await root.locator('.cp-palette-row').count();
-    ok(label + " pick", !!picked && hexText.toLowerCase() === picked.toLowerCase() && domCount > 0 && palCount > 0,
-       `picked=${picked} readout=${hexText} dom=${domCount} pal=${palCount} copied=${copied}`);
-    await root.locator('[data-shipsite-sample]').click();
-    await page.waitForTimeout(1500);
-    ok(label + " sample", (await root.locator('.cp-stage.has-img').count()) > 0, "sample image loaded");
-    return Math.round((Date.now() - t0) / 1000);
-  }
+  const photo = fx.source || fx["resize-1280x720.source"] || fx.image || fx["resize-1280x720.image"];
   for (const [type, name] of only.map((b, i) => [b, i ? "webkit" : "chromium"])) {
     const browser = await type.launch();
     const ctx = await browser.newContext({ viewport: { width: 1440, height: 900 }, acceptDownloads: true });
@@ -167,12 +132,12 @@ async function run() {
 
     // real input first: the 12 MP phone photo, full size
     if (photo && name === "chromium") {
-      for (const [route, label, dims, cap, tool] of [["/", "home", "1280×720", "yt-thumbnail-resize", "yt-thumbnail-resize"], ["/tiktok-thumbnail-resizer/", "tiktok", "1080×1920", "tiktok-thumbnail-resize", "tiktok-thumbnail-resize"]]) {
+      for (const [route, label, dims] of [["/", "home", "1280×720"], ["/tiktok-thumbnail-resizer/", "tiktok", "1080×1920"]]) {
         const t0 = Date.now();
         await page.goto(URL_ + route, { waitUntil: "load" });
-        const root = page.locator(`[data-capability="${cap}"]`).first();
+        const root = page.locator('[data-capability="resize-1280x720"]').first();
         await root.locator('input[data-tool-input="source"]').setInputFiles(photo);
-        await root.locator('[data-tool-output][data-state="ready"]').waitFor({ timeout: 30000 });
+        await page.waitForSelector('[data-tool-output][data-state="ready"]', { timeout: 30000 });
         await root.locator("button.primary").click();
         let lastChange = Date.now(), finished = false, detail = "no result";
         while (Date.now() - t0 < 480000 && Date.now() - lastChange < 120000) {
@@ -182,26 +147,19 @@ async function run() {
           if (s === "error") { detail = "error: " + (await root.locator(".status").innerText()).slice(0, 80); break; }
         }
         const good = finished && detail.replace(/\s/g, "").includes(dims.replace(/\s/g, ""));
-        realInput.push({ tool, fixtures: ["photo-water-lilies"], ok: good, finished, seconds: Math.round((Date.now() - t0) / 1000), detail });
-      }
-      try {
-        const secs = await drivePicker(page, "picker", photo);
-        realInput.push({ tool: "color-picker-from-image", fixtures: ["photo-water-lilies"], ok: true, finished: true, seconds: secs, detail: "picked + copy + palette + sample" });
-      } catch (e) {
-        realInput.push({ tool: "color-picker-from-image", fixtures: ["photo-water-lilies"], ok: false, finished: false, seconds: 0, detail: String(e).slice(0, 90) });
+        realInput.push({ tool: "resize-1280x720", fixtures: ["photo-water-lilies"], ok: good, finished, seconds: Math.round((Date.now() - t0) / 1000), detail });
       }
     }
 
-    for (const [route, label, dims, cap] of [["/", "home", "1280×720", "yt-thumbnail-resize"], ["/tiktok-thumbnail-resizer/", "tiktok", "1080×1920", "tiktok-thumbnail-resize"]]) {
+    for (const [route, label, dims] of [["/", "home", "1280×720"], ["/tiktok-thumbnail-resizer/", "tiktok", "1080×1920"]]) {
       await page.goto(URL_ + route, { waitUntil: "load" });
-      if (!photo) { ok(label + " drive", false, "no fixture photo available"); continue; }
-      try { await driveTool(page, label, photo, dims, false, cap); } catch (e) { ok(label + " drive", false, String(e).slice(0, 140)); continue; }
+      await driveTool(page, label, photo, dims, false);
       // first-screen geometry at 1440x900 after a run
-      const geo = await page.evaluate((c) => {
+      const geo = await page.evaluate(() => {
         const r = (el) => el.getBoundingClientRect().bottom;
-        const root = document.querySelector(`[data-capability="${c}"]`);
+        const root = document.querySelector('[data-capability="resize-1280x720"]');
         return { input: r(root.querySelector('[data-tool-input="filename"]')), start: r(root.querySelector("button.primary")), result: r(root.querySelector("[data-tool-output]")), inner: window.innerHeight, toolTop: root.getBoundingClientRect().top };
-      }, cap);
+      });
       ok(`${label} 1440 first screen holds inputs, start and result`, geo.input <= geo.inner && geo.start <= geo.inner && geo.result <= geo.inner, JSON.stringify(geo));
       ok(`${label} 1440 no horizontal overflow`, await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth), "1440");
     }
@@ -227,17 +185,15 @@ async function run() {
       await mctx.addInitScript(() => { delete Navigator.prototype.gpu; });
       const m = await mctx.newPage();
       watch(m);
-      if (photo) { try { await drivePicker(m, "picker-phone", photo); } catch (e) { ok("picker-phone pick", false, String(e).slice(0, 120)); } }
-      for (const [route, label, dims, cap] of [["/", "home", "1280×720", "yt-thumbnail-resize"], ["/tiktok-thumbnail-resizer/", "tiktok", "1080×1920", "tiktok-thumbnail-resize"]]) {
+      for (const [route, label, dims] of [["/", "home", "1280×720"], ["/tiktok-thumbnail-resizer/", "tiktok", "1080×1920"]]) {
         await m.goto(URL_ + route, { waitUntil: "load" });
-        if (!photo) { ok(label + "-phone drive", false, "no fixture photo"); continue; }
-        try { await driveTool(m, label + "-phone", photo, dims, true, cap); } catch (e) { ok(label + "-phone drive", false, String(e).slice(0, 140)); continue; }
-        const geo = await m.evaluate((c) => {
+        await driveTool(m, label + "-phone", photo, dims, true);
+        const geo = await m.evaluate(() => {
           const r = (el) => el.getBoundingClientRect().bottom;
-          const root = document.querySelector(`[data-capability="${c}"]`);
+          const root = document.querySelector('[data-capability="resize-1280x720"]');
           const dz = root.querySelector('[data-tool-output]');
           return { pick: r(dz), start: r(root.querySelector("button.primary")), inner: window.innerHeight, sw: document.documentElement.scrollWidth, iw: window.innerWidth };
-        }, cap);
+        });
         ok(`${label} 390 picker and start on the first screen`, geo.pick <= geo.inner && geo.start <= geo.inner, JSON.stringify(geo));
         if (geo.sw > geo.iw) overflow.push(`${route} 390 ${geo.sw}>${geo.iw}`);
       }
