@@ -52,7 +52,7 @@ export function SiteHeader({
                   {item.label}
                 </Link>
               );
-            })}
+            }).reduce((acc, node, i) => (i === 0 ? [node] : [...acc, " ", node]), [] as React.ReactNode[])}
           </nav>
           {/* Phone: the same links in one short row behind a menu button. */}
           <details className="ss-header-menu">
@@ -70,7 +70,7 @@ export function SiteHeader({
                     {item.label}
                   </Link>
                 );
-              })}
+              }).reduce((acc, node, i) => (i === 0 ? [node] : [...acc, " ", node]), [] as React.ReactNode[])}
             </div>
           </details>
         </div>
