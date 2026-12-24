@@ -1,7 +1,7 @@
 {
   "name": "Thumbnail Resizer",
   "short_name": "Thumbnail Resizer",
-  "description": "Resize an image to a YouTube or TikTok thumbnail size in your browser. Free, no sign-up, and your image never leaves your device.",
+  "description": "Free browser tools to resize images to YouTube thumbnail (1280×720) and TikTok cover (1080×1920) specs, plus a color picker from image. No upload, no account.",
   "start_url": "/",
   "display": "browser",
   "background_color": "#f1f2f4",

@@ -1,68 +1,54 @@
 {
-  "title": "Thumbnail Resizer: Contact",
-  "description": "Write to the person behind Thumbnail Resizer about a wrong result, a missing feature or a spec that changed, and what to include so it can be fixed.",
+  "title": "Contact Thumbnail Resizer — Write to the Site's Owner",
+  "description": "Write to Thumbnail Resizer about a resize result, a missing size or feature, or a privacy request. The message form on this page reaches the site's owner directly.",
   "h1": "Contact Thumbnail Resizer",
-  "heroText": "Use the form on this page to write to the person who runs Thumbnail Resizer. Every message is read by them, and a reply goes to the address you give.",
-  "ctas": [
-    {
-      "label": "Resize my thumbnail",
-      "href": "/",
-      "primary": true
-    }
-  ],
+  "heroText": "The message form on this page goes straight to the site's owner. Whatever you are writing about, the notes below say what to include so it can be acted on in one round.",
+  "ctas": [],
   "sections": [
     {
-      "id": "what-to-write",
-      "title": "What to write about and what to include",
-      "body": "The more exact a message is, the faster it can be acted on.",
+      "id": "write-about",
+      "title": "What you can write about",
+      "body": "",
       "items": [
         {
           "title": "A result that looks wrong",
-          "body": "Name the file type, its original pixel size, which fit you chose (crop, pad or stretch) and what you expected instead. A screenshot of the before and after helps most."
+          "body": "Say what you uploaded (the image type and its original size), which preset you used, and what you expected to get. Images never leave your device, so describe what you saw rather than attaching it."
         },
         {
-          "title": "A spec that changed",
-          "body": "If YouTube published a new thumbnail size or limit, link the official page that states it, so the [size guide](/youtube-thumbnail-size/) and the tool can be checked against it."
+          "title": "A missing size, format or feature",
+          "body": "Name the exact size or format you needed and what you were trying to do with it. Requests like this decide what gets built next."
         },
         {
-          "title": "A missing feature",
-          "body": "Describe the job, not the button: for example, a vertical cover for TikTok Studio. Say what you were trying to make when the tool stopped being enough."
-        },
-        {
-          "title": "Privacy or deletion",
-          "body": "The tool keeps no files, but if you want a message you sent removed, say which one and it will be deleted."
+          "title": "A privacy request",
+          "body": "Ask for a message you sent to be deleted, or ask what the site keeps. Requests are handled through this same form; see the privacy policy for what is stored at all."
         }
       ]
     },
     {
-      "id": "what-we-cannot-help-with",
-      "title": "What we cannot help with",
-      "body": "Some questions belong elsewhere.",
+      "id": "expect",
+      "title": "What happens after you send",
+      "body": "Messages are read by the owner, not a support team. If you want a reply, include a way to reach you in the message — a return address in the form's own field works. There is no promised response time; anything billing or account related is out of scope because the site has no accounts."
+    },
+    {
+      "id": "limits",
+      "title": "What this site cannot help with",
+      "body": "",
       "items": [
         {
-          "title": "Your YouTube account or uploads",
-          "body": "A rejected upload, a strike or a sign-in problem is handled by YouTube's own support; this site has no access to your channel."
+          "title": "Recovering your images",
+          "body": "Uploaded pictures are processed in your browser and never uploaded, so nothing can be retrieved after you close the page. Keep your original file."
         },
         {
-          "title": "Your TikTok posts",
-          "body": "The same goes for TikTok Studio and TikTok accounts. This site cannot see or change anything on them."
-        },
-        {
-          "title": "Design work",
-          "body": "Messages are not answered with a finished thumbnail. The [step-by-step guide](/resize-image-for-youtube-thumbnail/) shows how to do it yourself."
+          "title": "Video performance or channel issues",
+          "body": "Thumbnail strategy, monetization questions and disputes with YouTube or TikTok are outside what this site can answer."
         }
       ]
     }
   ],
   "schema": {
     "@context": "https://schema.org",
-    "@type": "ContactPage",
+    "@type": "WebPage",
     "name": "Contact Thumbnail Resizer",
-    "url": "https://thumbnailresizer.app/contact/",
-    "publisher": {
-      "@type": "Organization",
-      "name": "Thumbnail Resizer",
-      "url": "https://thumbnailresizer.app/"
-    }
+    "url": "https://thumbnailresizer.app/contact/"
   }
 }

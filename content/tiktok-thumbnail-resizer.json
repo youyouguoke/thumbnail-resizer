@@ -1,160 +1,165 @@
 {
-  "title": "TikTok Thumbnail Resizer – Free 1080×1920, In Your Browser",
-  "description": "Free TikTok thumbnail resizer: turn any picture into a 1080 × 1920 JPG, PNG or WebP cover in your browser, with crop, pad or stretch, a live preview and no upload.",
+  "title": "TikTok Thumbnail Resizer — Resize to 1080×1920 | Thumbnail Resizer",
+  "description": "Resize any image to a 1080×1920 TikTok cover in your browser. Crop or pad to fill, see the profile-grid safe zone on the preview, and download as JPG, PNG or WebP. Free.",
   "h1": "TikTok Thumbnail Resizer",
-  "heroText": "Turn any picture into a 1080 × 1920 cover. Crop, pad or stretch, see the result, then download it as a JPG, PNG or WebP.",
+  "heroText": "Drop in an image and download a 1080×1920 cover TikTok displays cleanly — resized in your browser, nothing uploaded, free and without an account. Crop or pad to fill the tall 9:16 frame, check the profile-grid safe zone on the preview, and export as JPG, PNG or WebP.",
   "ctas": [
     {
-      "label": "Resize my image",
+      "label": "Resize my TikTok cover to 1080×1920",
       "href": "/tiktok-thumbnail-resizer/",
       "primary": true
+    },
+    {
+      "label": "Resizing for YouTube instead?",
+      "href": "/",
+      "primary": false
     }
   ],
   "sections": [
     {
-      "id": "how-to",
-      "title": "How to resize a picture for a TikTok cover",
-      "body": "The tool on this page opens with the 1080 × 1920 preset already filled in. Choose a picture or drop it onto the frame, and the preview shows it the moment it is read, before you touch anything.",
-      "items": [
-        "Choose a picture: JPG, PNG or WebP, any size.",
-        "Drag, zoom or reposition it inside the 9:16 frame.",
-        "Pick crop, pad or stretch, choose JPG, PNG or WebP, then download."
-      ]
+      "id": "official-vs-default",
+      "title": "Official TikTok specs versus this tool's default",
+      "body": "TikTok publishes upload rules for videos but no pixel size for cover images, so every cover tool works from a chosen default. Ours is 1080 × 1920 — the full 9:16 frame of the video itself.",
+      "table": {
+        "caption": "What TikTok states officially, and what this tool presets",
+        "columns": [
+          "Spec",
+          "TikTok states",
+          "This tool's preset"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Cover pixel size",
+              "Not published",
+              "1080 × 1920"
+            ],
+            "status": "working",
+            "recordKey": "tt-spec-cover",
+            "evidenceRefs": [
+              "ev_040"
+            ],
+            "observedAt": "2026-12-19",
+            "sourceUrl": "https://support.tiktok.com/en/using-tiktok/adding-videos/create-tiktoks-with-tiktok-studio"
+          },
+          {
+            "cells": [
+              "Video resolution",
+              "720 × 1280 or higher (Studio uploads)",
+              "1080 × 1920"
+            ],
+            "status": "working",
+            "recordKey": "tt-spec-resolution",
+            "evidenceRefs": [
+              "ev_040"
+            ],
+            "observedAt": "2026-12-19",
+            "sourceUrl": "https://support.tiktok.com/en/using-tiktok/adding-videos/create-tiktoks-with-tiktok-studio"
+          },
+          {
+            "cells": [
+              "Video format",
+              "MP4 or WebM",
+              "JPG, PNG or WebP image export"
+            ],
+            "status": "working",
+            "recordKey": "tt-spec-format",
+            "evidenceRefs": [
+              "ev_040"
+            ],
+            "observedAt": "2026-12-19",
+            "sourceUrl": "https://support.tiktok.com/en/using-tiktok/adding-videos/create-tiktoks-with-tiktok-studio"
+          },
+          {
+            "cells": [
+              "Video file size",
+              "Less than 10 GB (Studio uploads)",
+              "File size shown before download"
+            ],
+            "status": "working",
+            "recordKey": "tt-spec-size",
+            "evidenceRefs": [
+              "ev_040"
+            ],
+            "observedAt": "2026-12-19",
+            "sourceUrl": "https://support.tiktok.com/en/using-tiktok/adding-videos/create-tiktoks-with-tiktok-studio"
+          }
+        ],
+        "lastCheckedAt": "2026-12-19"
+      }
     },
     {
       "id": "safe-zone",
-      "title": "Keep your subject inside the safe zone",
-      "body": "On a phone the profile picture, the like and comment buttons sit along the right edge and the caption runs along the bottom. A cover that puts its subject there loses it. Move the picture toward the centre and the top in the preview before you download; the tool's frame marks the 9:16 area the cover fills.",
+      "title": "The profile-grid safe zone",
+      "body": "Your cover is seen in two places: full-screen when the video opens, and cropped to a small tile on your profile grid. The grid cut trims the edges, so faces and text placed there disappear.",
       "items": [
-        "Profile, like and comment buttons",
-        "Caption and sound"
-      ]
-    },
-    {
-      "id": "fit-options",
-      "title": "Crop, pad or stretch",
-      "body": "Crop keeps the picture's shape and cuts what falls outside 1080 × 1920: the usual choice for a phone photo taken upright. Pad fits the whole picture and fills the rest with a solid colour. Stretch fills the frame and changes the picture's shape, which only suits patterns and plain backgrounds.",
-      "items": [
-        "Crop: fills the frame, keeps the shape",
-        "Pad: whole picture, solid bars",
-        "Stretch: fills the frame, changes the shape"
-      ]
-    },
-    {
-      "id": "file-types",
-      "title": "JPG, PNG and WebP",
-      "body": "The download defaults to JPG, the smallest of the three for a photo. PNG keeps every pixel sharp and suits flat graphics and text; WebP is small and sharp, and is the choice when the file has to stay under a size limit. The tool shows the file size and the scale it applied to your picture, so you know what you are downloading.",
-      "items": [
-        "JPG: smallest for photos (default)",
-        "PNG: sharp graphics and text",
-        "WebP: small and sharp"
-      ]
-    },
-    {
-      "id": "platform",
-      "title": "About the 1080 × 1920 preset",
-      "body": "1080 × 1920 is the 9:16 size the tool uses for a TikTok cover; it is the tool's preset and the shape a phone screen shows, not a published TikTok specification. The dimensions, the profile grid crop and the safe zone are set out in [TikTok thumbnail size](/tiktok-thumbnail-size/). This site is not affiliated with TikTok. Nothing is uploaded: the picture is resized in your browser and never leaves your device.",
-      "items": [
-        "Preset: 1080 × 1920 (9:16)",
-        "Resized in your browser, no upload"
+        {
+          "title": "Keep the subject centered",
+          "body": "The grid shows roughly the middle of the frame. Place the face or product at the vertical center and nothing important lands in the cut."
+        },
+        {
+          "title": "Leave the right edge clear",
+          "body": "TikTok overlays engagement icons — likes, comments, share — on the right side of a playing video. Text or logos there are covered while the video runs."
+        },
+        {
+          "title": "Short text, big type",
+          "body": "A cover tile is tiny on a phone. Three or four words at large type survive; a sentence does not. Check the safe-zone overlay on the preview before you export."
+        }
       ]
     }
   ],
   "faq": [
     {
-      "question": "What size is a TikTok cover?",
-      "answer": "The tool uses 1080 × 1920, a 9:16 frame that fills a phone screen. It is the preset this site uses, not a published TikTok specification."
+      "question": "Is 1080×1920 an official TikTok cover size?",
+      "answer": "No — TikTok has published no pixel size for cover images, only video rules. 1080×1920 is this tool's default because it matches the 9:16 video frame exactly, so the cover fills the player edge to edge with no letterboxing."
     },
     {
-      "question": "Is the tool free?",
-      "answer": "Yes. Resizing, the preview and the download are free, with no account and no upload."
+      "question": "Why not just screenshot a video frame for the cover?",
+      "answer": "You can, but a phone screenshot lands at whatever resolution and aspect your screen gives you, and the upload crops it unpredictably. Resizing your chosen frame to 1080×1920 first decides the crop yourself, before TikTok does."
     },
     {
-      "question": "Does it upload my picture?",
-      "answer": "No. The picture is read and resized in your browser and never leaves your device."
+      "question": "Can I resize one image for both TikTok and YouTube?",
+      "answer": "Yes, but they need different files. TikTok takes a tall 1080×1920 cover here; YouTube takes a wide 1280×720 thumbnail on the [YouTube resizer](/). Resize the source once for each — the fits differ, and the preview shows you both."
     },
     {
-      "question": "Which file types can I download?",
-      "answer": "JPG, PNG or WebP. JPG is the default and the smallest for photos; PNG suits graphics and text; WebP is small and sharp."
+      "question": "What file format should the TikTok cover be?",
+      "answer": "JPG for photos — smallest file, no visible loss at this size. PNG when the cover has text or flat color blocks you want crisp. WebP if you want the smallest file of all. All three export straight from the tool."
     },
     {
-      "question": "Can I zoom and move my picture?",
-      "answer": "Yes. Use the wheel or the zoom slider, drag the picture in the frame, and use Reset view to start over."
-    },
-    {
-      "question": "Is this site affiliated with TikTok?",
-      "answer": "No. This is an independent tool; TikTok is a trademark of its owner."
+      "question": "How is this different from the TikTok size guide?",
+      "answer": "This page is the working tool, preset to 1080×1920 with the safe-zone preview. The [TikTok thumbnail size](/tiktok-thumbnail-size/) guide is the reference: every dimension figure, where the grid crop lands, and how ads and overlays change the picture. Use the guide to decide, this page to do."
     }
   ],
   "schema": {
     "@context": "https://schema.org",
     "@graph": [
       {
-        "@type": "WebSite",
-        "name": "Thumbnail Resizer",
-        "url": "https://thumbnailresizer.app"
-      },
-      {
-        "@type": "SoftwareApplication",
+        "@type": "WebApplication",
         "name": "TikTok Thumbnail Resizer",
+        "url": "https://thumbnailresizer.app/tiktok-thumbnail-resizer/",
         "applicationCategory": "MultimediaApplication",
-        "operatingSystem": "Any",
+        "operatingSystem": "Any (browser-based)",
         "offers": {
           "@type": "Offer",
           "price": "0",
           "priceCurrency": "USD"
-        }
+        },
+        "description": "Resize any image to a 1080×1920 TikTok cover in the browser, with a profile-grid safe-zone preview and JPG, PNG or WebP export."
       },
       {
-        "@type": "FAQPage",
-        "mainEntity": [
+        "@type": "BreadcrumbList",
+        "itemListElement": [
           {
-            "@type": "Question",
-            "name": "What size is a TikTok cover?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "The tool uses 1080 × 1920, a 9:16 frame that fills a phone screen. It is the preset this site uses, not a published TikTok specification."
-            }
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Thumbnail Resizer",
+            "item": "https://thumbnailresizer.app/"
           },
           {
-            "@type": "Question",
-            "name": "Is the tool free?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Yes. Resizing, the preview and the download are free, with no account and no upload."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Does it upload my picture?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "No. The picture is read and resized in your browser and never leaves your device."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Which file types can I download?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "JPG, PNG or WebP. JPG is the default and the smallest for photos; PNG suits graphics and text; WebP is small and sharp."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Can I zoom and move my picture?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Yes. Use the wheel or the zoom slider, drag the picture in the frame, and use Reset view to start over."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Is this site affiliated with TikTok?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "No. This is an independent tool; TikTok is a trademark of its owner."
-            }
+            "@type": "ListItem",
+            "position": 2,
+            "name": "TikTok Thumbnail Resizer",
+            "item": "https://thumbnailresizer.app/tiktok-thumbnail-resizer/"
           }
         ]
       }

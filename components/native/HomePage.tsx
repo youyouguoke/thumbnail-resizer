@@ -218,6 +218,7 @@ export default function HomePage({ route, content, preset = "youtube" }: Props) 
             <h1 className="tool-title text-display">{content.h1}</h1>
             <ThumbnailTool strings={t} preset={preset} />
           </div>
+          <article>
           <p className="lede tool-lede">{mdLinks(content.heroText)}</p>
           {currentPath === "/" && (content.lastModified ?? siteConfig.routes.find((page) => page.path === "/")?.lastModified) ? (
             <p className="checked">
@@ -257,6 +258,7 @@ export default function HomePage({ route, content, preset = "youtube" }: Props) 
               </p>
             </section>
           ) : null}
+          </article>
         </div>
       </main>
       <SiteFooter config={siteConfig} />

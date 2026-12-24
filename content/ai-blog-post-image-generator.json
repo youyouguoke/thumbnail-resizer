@@ -1,113 +1,98 @@
 {
-  "title": "AI Blog Post Image Generator: Make & Resize a Hero",
-  "description": "Generate a blog hero image with any AI tool, then resize it to a 1280×720 featured-image size in your browser and download a JPG, PNG or WebP.",
-  "h1": "AI Blog Post Image Generator: Resize Your Hero to Featured-Image Size",
-  "heroText": "This site does not generate images — make your blog hero with any AI image generator you like, then use the tool on this page for the second half of the job: fitting it into a 1280×720 featured-image frame in your browser and downloading a JPG, PNG or WebP. The resizing runs on this page in seconds, and your image never leaves your device.",
+  "title": "Thumbnail Resizer — AI Blog Post Image Generator Free Online",
+  "description": "Generate a hero image for your blog post from a one-line description, free and online. Describe the topic, download the image, drop it into your CMS.",
+  "h1": "AI Blog Post Image Generator",
+  "heroText": "This tool turns a post's topic into a finished hero image you can drop straight into your CMS. Describe what the article covers, generate, and download. It runs free in your browser with no sign-up. If the image needs a color from your brand palette, sample it with the [color picker from image](/color-picker-from-image/) and name that shade in your next prompt.",
   "ctas": [
     {
-      "label": "Resize your AI hero to 1280×720",
-      "href": "/ai-blog-post-image-generator/",
+      "label": "Size it for YouTube",
+      "href": "/resize-image-for-youtube-thumbnail/",
       "primary": true
+    },
+    {
+      "label": "Sample exact colors",
+      "href": "/color-picker-from-image/",
+      "primary": false
     }
   ],
   "sections": [
     {
-      "id": "no-generation-here",
-      "title": "No AI generation on this site",
-      "body": "To be honest up front: this site does not generate images. Create your blog post image with whichever AI image generator you already use, save it to your device, then bring it here. What this page covers is the second half of the job — taking that finished image and resizing it to a featured-image size with the same browser tool the site already runs. The generation happens outside this site; the resizing happens on this page.",
-      "items": [
+      "id": "how-it-works",
+      "title": "From topic to hero image",
+      "body": "The generator works from description, not templates.",
+      "steps": [
         {
-          "title": "You bring the image",
-          "body": "Any AI generator's output works — download it from your generator as a normal JPG, PNG or WebP file and drop it into the tool below."
+          "title": "Describe the article",
+          "body": "Write what the post is about and the visual you want beside it: 'a warm illustration of a small bakery counter at dawn for a post about starting a bakery'."
         },
         {
-          "title": "The tool makes it publishable",
-          "body": "It fits your image into the exact frame your blog's featured image needs, then hands you the file to upload to your CMS."
+          "title": "Generate and compare",
+          "body": "Each run returns a fresh image. Generate two or three versions and keep the one that matches the article's tone."
+        },
+        {
+          "title": "Download and upload",
+          "body": "Save the image and upload it to your CMS as the post's featured image or header graphic."
         }
       ]
     },
     {
-      "id": "target-size",
-      "title": "What size a blog hero needs",
-      "body": "A blog header or hero image works at 1280×720 pixels — a 16:9 aspect ratio — which is the default preset the site's tool already carries. An image exported at that size and ratio drops into a blog post as a featured image without stretching, letterboxing or surprise cropping. If your AI generator lets you choose an output ratio, picking 16:9 saves you a crop later; if it hands you a square or portrait picture instead, the tool on this page pads or crops it into the 1280×720 frame for you."
-    },
-    {
-      "id": "how-the-tool-works",
-      "title": "How to resize your hero here",
-      "body": "The tool on this page is the site's existing browser engine, composed for this job. These are the actual steps you will take — nothing more, nothing invented.",
+      "id": "prompt-tips",
+      "title": "Descriptions that match your article",
+      "body": "The gap between a generic result and a fitting one is usually one detail in the description.",
       "items": [
         {
-          "title": "Drag and drop",
-          "body": "Drop your generated JPG, PNG or WebP into the upload area. The tool shows you the original size and ratio straight away, so you know what you are starting from."
+          "title": "Say the setting, not the topic",
+          "body": "'a person comparing two phone plans at a kitchen table' beats 'an article about phone plans'. The model draws scenes, not concepts."
         },
         {
-          "title": "Keep the default preset",
-          "body": "The 1280×720 preset is already selected, so with a 16:9 source there is nothing to change — the preview shows the finished hero immediately."
+          "title": "Name the style",
+          "body": "Flat illustration, watercolor, photo-realistic. One style word keeps the image consistent with the rest of your blog."
+        },
+        {
+          "title": "Leave the text out",
+          "body": "Generated images handle lettering poorly. Ask for a clean visual and let your CMS overlay the headline."
         }
       ]
     },
     {
-      "id": "crop-vs-pad",
-      "title": "Crop or pad your hero",
-      "body": "The two modes answer different questions about your AI image. Crop fills the whole 16:9 frame, trimming whatever falls outside it — the hero looks seamless, but edges are gone. Pad keeps the entire AI image visible inside the frame and fills the leftover space with bars. A worked example makes the difference checkable: a 4:3 phone photo at 3024×2268 is far wider relative to its height than 1280×720, so Crop trims the top and bottom to fill the frame, while Pad shrinks the photo until all of it fits and leaves bars on the left and right. The same logic applies to a square AI output — Crop cuts top and bottom, Pad keeps the whole square with bars either side.",
-      "items": [
-        {
-          "title": "Choose Crop when",
-          "body": "Your subject sits centrally and losing the outer edges of the AI image will not hurt the composition."
-        },
-        {
-          "title": "Choose Pad when",
-          "body": "Every part of the generated image matters and you would rather have bars than lose anything."
-        }
-      ]
-    },
-    {
-      "id": "download",
-      "title": "Download the finished hero",
-      "body": "Pick your format — JPG, PNG or WebP — and export. The file name carries the size, so the file you land in your downloads folder tells you at a glance it is the 1280×720 export, and the finished file's weight is shown after export so you know what you are uploading to your blog before you do it."
-    },
-    {
-      "id": "repairs",
-      "title": "Fixing common AI-image results",
-      "body": "AI generators do not always frame for 16:9, so two results come up again and again — and both have a one-move fix in the tool.",
-      "items": [
-        {
-          "title": "Subject cut off",
-          "body": "If Crop has trimmed away part of your subject, drag the image inside the frame to reposition it, or zoom out until the whole subject sits inside the 16:9 preview."
-        },
-        {
-          "title": "Bars left and right",
-          "body": "If you exported with Pad and the preview shows bars either side of a portrait or square image, switch from Pad to Crop to fill the frame instead."
-        }
-      ]
-    },
-    {
-      "id": "before-you-resize",
-      "title": "What to check in the AI image first",
-      "body": "Before you resize, look at the image your generator produced and check two things: it should have one large subject, and it should have space where a blog title or a date badge might sit. A hero with a clear focal point and breathing room reads well behind text; a busy, evenly detailed image fights whatever you put on top. That is advice about choosing your generation — the resizing itself stays this page's job."
-    },
-    {
-      "id": "resize-yours",
-      "title": "Resize yours now",
-      "body": "Your AI hero is ready when you are — drop the image into the tool on this page, frame it at 1280×720 and download the export. Resize your hero image with the tool above and publish it as-is."
+      "id": "after-generation",
+      "title": "After the image is generated",
+      "body": "A blog hero usually lives beside text, but the same image can front a video version of the post. Video platforms each crop differently: our [resize guide](/resize-image-for-youtube-thumbnail/) walks the 1280×720 YouTube frame, and the [TikTok thumbnail size guide](/tiktok-thumbnail-size/) covers the vertical 9:16 cover and what its profile grid cuts away. For the homepage and everything else the site does, start at [Thumbnail Resizer](/)."
     }
   ],
   "faq": [
     {
-      "question": "Can this site generate the blog post image for me?",
-      "answer": "No. No AI generation happens here. Generate the image with any AI image generator, then use the tool on this page to resize it to 1280×720."
+      "question": "Is the blog post image generator free?",
+      "answer": "Yes. Generating and downloading images here is free and needs no account. Describe your article, generate and download."
     },
     {
-      "question": "My generator gave me a square image. Can I still use it as a hero?",
-      "answer": "Yes. Drop it in and use Crop to fill the 1280×720 frame by trimming the edges, or Pad to keep the whole square with bars either side."
+      "question": "Can the generator add my headline text to the image?",
+      "answer": "It is built for clean visuals, not lettering. Generate the image without text, then add the headline in your CMS or design tool, where the type stays sharp and editable."
     },
     {
-      "question": "Does my image leave my device?",
-      "answer": "No. The resizing runs entirely in your browser; the image is never uploaded to a server."
+      "question": "What size should a blog hero image be?",
+      "answer": "Blog themes vary, so check your theme's featured-image field. When the same image also fronts a video, our resize guide walks the exact 1280×720 YouTube frame step by step."
     },
     {
-      "question": "Where do I find resizing steps for other destinations?",
-      "answer": "The [YouTube thumbnail walkthrough](/resize-image-for-youtube-thumbnail/) covers that platform's frame step by step, and the [AI baby god picture page](/ai-baby-god-image-generator/) explains the same 1280×720 workflow for AI-generated portraits."
+      "question": "Do the images match my blog's style?",
+      "answer": "They match the style you name in the description. Include one style word such as flat illustration or watercolor, and reuse the same word across posts for a consistent look."
     }
-  ]
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "AI Blog Post Image Generator",
+    "applicationCategory": "MultimediaApplication",
+    "operatingSystem": "Web",
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "USD"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "Thumbnail Resizer",
+      "url": "https://thumbnailresizer.app/"
+    }
+  }
 }

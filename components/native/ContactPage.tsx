@@ -35,14 +35,14 @@ export default function ContactPage({ content }: { content: PageContent }) {
               <h2>{section.title}</h2>
               {section.body ? <p>{mdLinks(section.body)}</p> : null}
               {section.items ? (
-                <div className="cards">
+                <ul className="item-list">
                   {section.items.map((item) => (
-                    <div className="card" key={item.title}>
+                    <li key={item.title}>
                       <h3>{item.title}</h3>
                       <p>{mdLinks(item.body)}</p>
-                    </div>
+                    </li>
                   ))}
-                </div>
+                </ul>
               ) : null}
             </section>
           ))}
