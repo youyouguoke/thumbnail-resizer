@@ -382,7 +382,6 @@ export default function ThumbnailTool({ strings: t, preset = "youtube" }: { stri
                 key={f}
                 className="chip"
                 data-fit={f}
-                aria-pressed={fit === f}
               >
                 <input type="radio" name="fit" value={f} checked={fit === f} onChange={() => changeFit(f)} />
                 {f === "crop" ? t.fitCrop : f === "pad" ? t.fitPad : t.fitStretch}

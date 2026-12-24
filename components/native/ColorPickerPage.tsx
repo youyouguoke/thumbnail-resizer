@@ -58,6 +58,7 @@ export default function ColorPickerPage({ content }: { content: PageContent }) {
             <h1 className="tool-title text-display">{content.h1}</h1>
             <ColorPickerTool strings={t} />
           </div>
+          <article>
           <p className="lede tool-lede">{mdLinks(content.heroText)}</p>
           {lastModified ? (
             <p className="checked">
@@ -99,6 +100,7 @@ export default function ColorPickerPage({ content }: { content: PageContent }) {
               </p>
             </section>
           ) : null}
+          </article>
         </div>
       </main>
       <SiteFooter config={siteConfig} />

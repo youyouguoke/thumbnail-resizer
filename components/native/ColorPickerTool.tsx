@@ -209,7 +209,7 @@ export default function ColorPickerTool({ strings: t }: { strings: UiStrings }) 
     return () => window.removeEventListener("paste", onPaste);
   }, [pickFile]);
 
-  function pointAt(e: React.PointerEvent<HTMLDivElement>): Pick | null {
+  function pointAt(e: { clientX: number; clientY: number }): Pick | null {
     const el = stageRef.current;
     if (!el || !img) return null;
     const r = el.getBoundingClientRect();
@@ -250,6 +250,7 @@ export default function ColorPickerTool({ strings: t }: { strings: UiStrings }) 
         type="file"
         accept="image/*"
         className="ss-file-input"
+          aria-label="Choose an image to pick colors from"
         onChange={(e) => pickFile(e.target.files?.[0])}
       />
       <div className="cp-stage-wrap">

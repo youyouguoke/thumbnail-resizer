@@ -22,28 +22,14 @@ function AboutSection({ section }: { section: PageSection }) {
         </ol>
       ) : null}
       {items ? (
-        section.id === "three-steps" ? (
-          <ol className="steps">
-            {items.map((item, i) => (
-              <li key={item.title}>
-                <span className="n" aria-hidden="true">{i + 1}</span>
-                <div>
-                  <h3>{item.title.replace(/^\d+\.\s*/, "")}</h3>
-                  <p>{mdLinks(item.body)}</p>
-                </div>
-              </li>
-            ))}
-          </ol>
-        ) : (
-          <div className="cards">
-            {items.map((item) => (
-              <div className="card" key={item.title}>
-                <h3>{item.title}</h3>
-                <p>{mdLinks(item.body)}</p>
-              </div>
-            ))}
-          </div>
-        )
+        <ul className="item-list">
+          {items.map((item) => (
+            <li key={item.title}>
+              <h3>{item.title.replace(/^\d+\.\s*/, "")}</h3>
+              <p>{mdLinks(item.body)}</p>
+            </li>
+          ))}
+        </ul>
       ) : null}
     </section>
   );
@@ -97,8 +83,8 @@ export default function AboutPage({ content }: { content: PageContent }) {
             </section>
           ) : null}
           <p className="related">
-            Related: <Link className="btn-secondary" href="/youtube-thumbnail-size/">YouTube thumbnail size guide</Link> ·{" "}
-            <Link className="btn-secondary" href="/resize-image-for-youtube-thumbnail/">How to resize an image</Link>
+            Related: <Link href="/youtube-thumbnail-size/">YouTube thumbnail size guide</Link>,{" "}
+            <Link href="/resize-image-for-youtube-thumbnail/">how to resize an image</Link>
           </p>
         </div>
       </main>
