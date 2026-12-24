@@ -1,0 +1,100 @@
+{
+  "title": "AI Baby God Image Generator: Resize to 1280×720",
+  "description": "What size and aspect ratio an AI baby angel picture needs, and how to resize yours to 1280×720 in our free browser tool. No AI generation on this site.",
+  "h1": "AI Baby God Image Generator: What Size Your Picture Needs",
+  "heroText": "You searched for an AI baby god image generator — the picture itself is made by an AI image generator, not here. What this site does is the step after: you upload the picture you made elsewhere, and the tool on this page resizes, crops or pads it to exactly 1280×720, the size a YouTube thumbnail needs. It runs in your browser, it is free, and your image never leaves your device.",
+  "ctas": [
+    {
+      "label": "Resize your baby god picture to 1280×720",
+      "href": "/ai-baby-god-image-generator/",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "no-generation-here",
+      "title": "No AI generation on this site",
+      "body": "To be clear up front: this site does not generate AI images. Make your baby angel or baby god picture with any AI image generator you already use, save it to your device, then bring it here. What the tool here does is take that finished picture and adjust it to a target size like 1280×720 — the generation happens outside this site, and the resizing happens on this page in seconds.",
+      "items": [
+        {
+          "title": "You bring the picture",
+          "body": "Any AI generator's output works — download it as a normal image file and upload it below."
+        },
+        {
+          "title": "The tool makes it usable",
+          "body": "It resizes, crops or pads your picture to the exact frame the platform expects, then hands you the file to upload."
+        }
+      ]
+    },
+    {
+      "id": "what-size",
+      "title": "What size a baby god AI picture needs",
+      "body": "The right answer depends on where the picture is going. For a YouTube thumbnail — the most common destination for these images — the size is 1280×720 pixels at a 16:9 aspect ratio. An image exported at that size and ratio uploads directly, with no letterboxing, stretching or surprise cropping. If your AI generator lets you pick an output ratio, choosing 16:9 saves you a crop; if it gives you a square or portrait picture instead, the tool on this page pads or crops it into the 1280×720 frame for you. For other destinations, like YouTube uploads in general, the [resize guide for YouTube thumbnails](/resize-image-for-youtube-thumbnail/) walks through the same steps in more detail."
+    },
+    {
+      "id": "how-the-tool-works",
+      "title": "How to resize your picture here",
+      "body": "The tool below is the same engine the site's home page runs, composed for this page's job. These are the actual controls you will see — nothing more, nothing invented.",
+      "items": [
+        {
+          "title": "Choose file",
+          "body": "Upload the picture you generated. It is processed locally in your browser and never uploaded to a server."
+        },
+        {
+          "title": "Zoom and position",
+          "body": "Scroll the wheel or use the slider to zoom, then drag the image inside the frame until the face or halo sits where you want it."
+        },
+        {
+          "title": "Crop vs Pad",
+          "body": "Choose Crop to fill 1280×720 by trimming the edges, or Pad to fit the whole picture inside the frame with borders filling the gap."
+        },
+        {
+          "title": "Download",
+          "body": "Export as JPG, PNG or WebP, with the resulting file size shown before you save."
+        }
+      ]
+    },
+    {
+      "id": "uses",
+      "title": "What the resized picture is good for",
+      "body": "A clean 1280×720, 16:9 export is not only for YouTube. The same file drops straight into these spots without a second pass through any editor.",
+      "items": [
+        {
+          "title": "Thumbnail pictures",
+          "body": "The 1280×720 frame is the thumbnail size video platforms expect, so the export uploads as-is."
+        },
+        {
+          "title": "Social covers",
+          "body": "A wide 16:9 image sits comfortably as a cover or banner where a landscape picture is wanted."
+        },
+        {
+          "title": "Avatars",
+          "body": "Crop mode lets you center the face, so a square avatar cut from the same picture keeps the subject centered."
+        }
+      ]
+    },
+    {
+      "id": "resize-yours",
+      "title": "Resize yours now",
+      "body": "Your generated picture is ready when you are — upload it with Choose file, frame it in the 1280×720 preview and download the export. The tool on this page does the rest."
+    }
+  ],
+  "faq": [
+    {
+      "question": "Can this site generate the baby god image for me?",
+      "answer": "No. No AI generation happens here. Generate the picture with any AI image generator, then use the tool on this page to resize it to 1280×720."
+    },
+    {
+      "question": "Does my uploaded picture leave my device?",
+      "answer": "No. The resizing runs entirely in your browser; the picture is never uploaded to a server."
+    },
+    {
+      "question": "My generator gave me a square image. Can I still use it?",
+      "answer": "Yes. Upload it and use Pad to fit it into the 1280×720 frame with borders, or Crop to fill the frame by trimming the edges."
+    },
+    {
+      "question": "Where do I go for the general YouTube thumbnail steps?",
+      "answer": "The [resize walkthrough](/resize-image-for-youtube-thumbnail/) covers the flow step by step, and the [home page tool](/) offers the same resizing with the full preset set."
+    }
+  ]
+}

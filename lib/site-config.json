@@ -312,6 +312,17 @@
       "navLabel": "TikTok thumbnail size",
       "lastModified": "2026-12-21",
       "canonical": "/tiktok-thumbnail-size/"
+    },
+    {
+      "path": "/ai-baby-god-image-generator/",
+      "contentKey": "ai-baby-god-image-generator",
+      "role": "tool_adjacent",
+      "title": "AI Baby God Image Generator: Resize to 1280×720",
+      "description": "What size and aspect ratio an AI baby angel picture needs, and how to resize yours to 1280×720 in our free browser tool. No AI generation on this site.",
+      "index": true,
+      "navLabel": "AI Baby God Picture Size",
+      "lastModified": "2026-12-24",
+      "canonical": "/ai-baby-god-image-generator/"
     }
   ],
   "nav": [
@@ -347,6 +358,10 @@
         {
           "label": "TikTok Thumbnail Size",
           "href": "/tiktok-thumbnail-size/"
+        },
+        {
+          "label": "AI Baby God Picture Size",
+          "href": "/ai-baby-god-image-generator/"
         }
       ]
     }
