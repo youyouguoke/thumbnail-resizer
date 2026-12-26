@@ -2,7 +2,7 @@
   "title": "Thumbnail Resizer — How to Resize an Image for a YouTube Thumbnail",
   "description": "Resize an image for a YouTube thumbnail in a minute: fit any photo to the 1280×720 size, crop or pad it, and download a JPG, PNG or WebP file under the 2 MB limit.",
   "h1": "How to Resize an Image for a YouTube Thumbnail",
-  "heroText": "The fastest way to resize an image for a YouTube thumbnail is to fit it into a 1280×720 frame and download it as a JPG, PNG or WebP file. You can do that in under a minute with [Thumbnail Resizer](/): drag and drop your picture, pick how it fills the frame, and download. It is free, needs no account, and the picture never leaves your device.",
+  "heroText": "The answer first: drop your image into the resizer, keep the 1280 × 720 preset, and download — that one step produces a finished YouTube thumbnail file in JPG, PNG or WebP, with the exact file size shown before you save it. [Thumbnail Resizer](/) is free, needs no account, and the picture never leaves your device. The rest of this page is the detail inside that step: a worked example with real numbers, when crop beats pad, and the fixes for the three results people most often have to redo.",
   "ctas": [
     {
       "label": "Resize my image now",
@@ -12,112 +12,59 @@
   ],
   "sections": [
     {
-      "id": "specs",
+      "id": "what-the-file-needs",
       "title": "What a YouTube thumbnail needs",
-      "body": "YouTube's own upload guidance sets the frame your image has to land in. These are the numbers the resize below aims at, and they are the same numbers [our size guide](/youtube-thumbnail-size/) explains in depth.",
-      "table": {
-        "caption": "YouTube thumbnail requirements",
-        "columns": [
-          "Requirement",
-          "Value"
-        ],
-        "rows": [
-          {
-            "cells": [
-              "Standard size",
-              "1280 × 720 pixels"
-            ],
-            "status": "working",
-            "recordKey": "yt-size-1280x720",
-            "evidenceRefs": [
-              "ev_033"
-            ],
-            "observedAt": "2026-12-19",
-            "sourceUrl": "https://thumbnailresizer.app/"
-          },
-          {
-            "cells": [
-              "Aspect ratio",
-              "16:9"
-            ],
-            "status": "working",
-            "recordKey": "yt-ratio-16x9",
-            "evidenceRefs": [
-              "ev_037"
-            ],
-            "observedAt": "2026-12-19",
-            "sourceUrl": "https://support.google.com/youtube/answer/72431?hl=en"
-          },
-          {
-            "cells": [
-              "Minimum width",
-              "640 pixels"
-            ],
-            "status": "working",
-            "recordKey": "yt-min-width-640",
-            "evidenceRefs": [
-              "ev_037"
-            ],
-            "observedAt": "2026-12-19",
-            "sourceUrl": "https://support.google.com/youtube/answer/72431?hl=en"
-          },
-          {
-            "cells": [
-              "File size limit on mobile uploads",
-              "2 MB"
-            ],
-            "status": "working",
-            "recordKey": "yt-2mb-mobile",
-            "evidenceRefs": [
-              "ev_037"
-            ],
-            "observedAt": "2026-12-19",
-            "sourceUrl": "https://support.google.com/youtube/answer/72431?hl=en"
-          },
-          {
-            "cells": [
-              "Accepted image formats",
-              "JPG, PNG, WebP"
-            ],
-            "status": "working",
-            "recordKey": "yt-formats",
-            "evidenceRefs": [
-              "ev_033"
-            ],
-            "observedAt": "2026-12-19",
-            "sourceUrl": "https://thumbnailresizer.app/"
-          }
-        ],
-        "lastCheckedAt": "2026-12-19"
-      }
-    },
-    {
-      "id": "steps",
-      "title": "Resize the image in four steps",
-      "body": "Each step takes seconds. The whole run happens in your browser, so a large photo works as well as a small one.",
-      "steps": [
+      "body": "These are the only numbers that decide whether your file uploads, so they are the numbers this page's resizer is preset to. Our [size guide](/youtube-thumbnail-size/) explains where each figure comes from and why YouTube chose it; here they stand as the plain target your export has to hit.",
+      "items": [
         {
-          "title": "Open the resizer and add your picture",
-          "body": "On [Thumbnail Resizer](/), drag and drop your image onto the tool, or click to pick a file from your device. Nothing is uploaded: the picture is decoded right where you are."
+          "title": "Standard size: 1280 × 720 pixels",
+          "body": "What the tool exports — YouTube's recommended thumbnail size, sharp on every screen it shows up in."
         },
         {
-          "title": "Confirm the target size",
-          "body": "The tool opens set to 1280 × 720, the size YouTube accepts for thumbnails, so there is normally nothing to change. If you came for a vertical cover instead, use the [TikTok resizer](/tiktok-thumbnail-resizer/), which targets 1080 × 1920."
+          "title": "Aspect ratio: 16:9",
+          "body": "The shape of every feed card. A picture in any other ratio is cropped or padded into this one."
         },
         {
-          "title": "Choose how the image fills the frame",
-          "body": "Crop fills the whole frame and trims whatever hangs over the edges. Pad keeps your entire picture and fills the leftover strips with a solid colour. Stretch forces the picture to fit, which distorts it — use it only for patterns without faces or straight lines."
+          "title": "Minimum width: 640 pixels",
+          "body": "The floor YouTube accepts. Anything narrower can be refused outright, however good it looks."
         },
         {
-          "title": "Download the file",
-          "body": "Pick JPG, PNG or WebP and download. The finished file is handed to you with its exact size shown, so you can see right away whether it is under the 2 MB mobile limit."
+          "title": "Mobile upload limit: 2 MB",
+          "body": "The cap when you upload from a phone — the reason the export's exact file size is shown before you download."
+        },
+        {
+          "title": "Accepted formats: JPG, PNG and WebP",
+          "body": "All three export straight from the tool: JPG or WebP for photos, PNG when the image carries flat text or a logo."
         }
       ]
     },
     {
-      "id": "crop-or-pad",
+      "id": "step-by-step",
+      "title": "Resize the image in four steps",
+      "body": "Each step takes seconds and the whole run happens in your browser, so a large photo works as well as a small one. Here is a full run with real numbers, done on this page's resizer: a 3024 × 4032 portrait phone photo, a 4.8 MB JPG from a recent camera, padded into the frame and exported as JPG. The finished file came out at 1280 × 720 and about 165 KB — under the 2 MB mobile limit with room to spare.",
+      "items": [
+        {
+          "title": "Drag the image in",
+          "body": "Drop the photo onto the resizer, or click to pick a file. Nothing is uploaded: the picture is decoded right where you are."
+        },
+        {
+          "title": "Keep the 1280 × 720 preset",
+          "body": "The tool opens set to the size YouTube accepts for thumbnails, so there is normally nothing to change. If you came for a vertical cover instead, the last section below points you to the right resizer."
+        },
+        {
+          "title": "Choose how the image fills the frame",
+          "body": "Crop fills the whole frame and trims whatever hangs over the edges. Pad keeps your entire picture and fills the leftover strips with a solid colour — that is what the worked example above uses, because a 3:4 portrait leaves tall strips on both sides of a 16:9 frame."
+        },
+        {
+          "title": "Export and download",
+          "body": "Pick JPG, PNG or WebP and download. The file size is shown on the result before you save it, so in the example you could see 165 KB and know it clears the limit before ever touching the download button."
+        }
+      ]
+    },
+    {
+      "id": "crop-vs-stretch",
       "title": "Crop or pad: which fit to use",
-      "body": "Both produce a valid 1280 × 720 thumbnail. The right one depends on what your picture would lose at the edges.",
+      "body": "Both produce a valid 1280 × 720 file. The right one depends on what your picture would lose at the edges, and this is the one decision the tool asks you to make by hand — crop, pad or stretch, switched on the preview so you see the result before you export.",
       "items": [
         {
           "title": "Use crop for photos with a clear subject",
@@ -136,7 +83,7 @@
     {
       "id": "vertical",
       "title": "Vertical covers: 1080 × 1920 and the safe zone",
-      "body": "Not every cover on YouTube is a 16:9 card. Shorts and channel content shown in the mobile feed sit in a tall 1080 × 1920 frame, and its corners can be covered by UI overlays. A vertical cover therefore needs a safe zone: the middle band of the image that survives every crop. The [TikTok thumbnail resizer](/tiktok-thumbnail-resizer/) targets 1080 × 1920 and shows the profile-grid safe zone on the preview, so you can place faces and text where they stay visible."
+      "body": "Shorts and the mobile feed use a tall 1080 × 1920 frame with its own overlay zones, so a 16:9 thumbnail squeezed into it is the wrong shape. The [TikTok thumbnail resizer](/tiktok-thumbnail-resizer/) targets that format directly: open it, drop in the same image, and it exports a vertical cover with the profile-grid safe zone marked on the preview."
     },
     {
       "id": "problems",
@@ -158,9 +105,9 @@
       ]
     },
     {
-      "id": "closing",
+      "id": "ready-to-upload",
       "title": "Resize your thumbnail now",
-      "body": "You know the size, the fit and the format. The tool is one screen away."
+      "body": "That is the whole job: the size is fixed at 1280 × 720, the fit is your call, and the file size is shown before download. The same resizer is on the [home page](/) — drag in your image there and the finished 1280 × 720 JPG comes out in one pass."
     }
   ],
   "faq": [

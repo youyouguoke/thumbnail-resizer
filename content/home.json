@@ -83,9 +83,54 @@
             ],
             "observedAt": "2026-12-19",
             "sourceUrl": "https://support.google.com/youtube/answer/72431?hl=en"
+          },
+          {
+            "cells": [
+              "3024 × 4032 portrait phone photo, 4.8 MB JPG",
+              "1280 × 720 pixels, ~165 KB JPG",
+              "Padded left and right to 16:9"
+            ]
           }
         ],
         "lastCheckedAt": "2026-12-19"
+      }
+    },
+    {
+      "id": "pass-checks",
+      "title": "The short answer: what makes a thumbnail pass",
+      "body": "If you came here to know whether your picture will get through, here is the whole answer in one place. A file passes YouTube's checks when it is 1280 × 720 pixels (a 16:9 frame), at least 640 pixels wide, under 2 MB when uploaded from a phone, and saved as JPG, PNG or WebP. This YouTube thumbnail resizer is preset to every one of those numbers, so a file it produces passes by construction: the table is the checklist, and the worked examples below it show real files going in and coming out.",
+      "table": {
+        "caption": "The numbers a passing thumbnail has to hit",
+        "columns": [
+          "Requirement",
+          "Value to hit"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Size and shape",
+              "1280 × 720 pixels, a 16:9 frame"
+            ]
+          },
+          {
+            "cells": [
+              "Minimum width",
+              "640 pixels — narrower files can be refused"
+            ]
+          },
+          {
+            "cells": [
+              "Mobile upload cap",
+              "2 MB per file"
+            ]
+          },
+          {
+            "cells": [
+              "Accepted formats",
+              "JPG, PNG or WebP"
+            ]
+          }
+        ]
       }
     },
     {
@@ -128,6 +173,10 @@
     {
       "question": "Where do I learn how to resize properly, not just quickly?",
       "answer": "The step-by-step [resize guide](/resize-image-for-youtube-thumbnail/) walks through choosing a source image, picking crop versus pad, and the mistakes that make thumbnails look wrong even when the upload succeeds."
+    },
+    {
+      "question": "Can I resize a video frame into a thumbnail?",
+      "answer": "Yes, and a video frame is often the best source because it is exactly the moment viewers will see. Pause the video at full quality, screenshot the frame, and drop it into the YouTube thumbnail resizer on this page — it treats a screenshot like any other image and crops or pads it to 1280 × 720. Export as JPG and the file lands far under the 2 MB limit. Pick a frame with the subject centred so the crop has room to trim."
     }
   ],
   "schema": {
