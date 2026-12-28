@@ -16,6 +16,7 @@ import PrivacyPage from "./PrivacyPage";
 import ResizeForThumbnailPage from "./ResizeForThumbnailPage";
 import TermsPage from "./TermsPage";
 import TikTokThumbnailResizerPage from "./TikTokThumbnailResizerPage";
+import AddBorderToImagePage from "./AddBorderToImagePage";
 import TikTokThumbnailSizePage from "./TikTokThumbnailSizePage";
 import ThumbnailSizePage from "./ThumbnailSizePage";
 
@@ -42,6 +43,7 @@ export const nativeRoutes: Record<string, ComponentType<NativeRouteProps>> = {
   "/resize-image-for-youtube-thumbnail/": ResizeForThumbnailPage,
   "/terms/": TermsPage,
   "/tiktok-thumbnail-resizer/": TikTokThumbnailResizerPage,
+  "/add-border-to-image/": AddBorderToImagePage,
   "/tiktok-thumbnail-size/": TikTokThumbnailSizePage,
   "/youtube-thumbnail-size/": ThumbnailSizePage,
 };

@@ -2,7 +2,7 @@
   "title": "YouTube Thumbnail Size: Dimensions, Limits & Safe Zones",
   "description": "The YouTube thumbnail size is 1280×720 (16:9), minimum width 640 px, under 2 MB. Dimensions, file limits and safe zones, plus a free resizer that fits any image.",
   "h1": "YouTube thumbnail size",
-  "heroText": "Every card on YouTube draws from the same file, and the file has to match. The youtube thumbnail size that works everywhere is 1280×720 pixels in a 16:9 frame, no narrower than 640 pixels, with a 2 MB limit on uploads. This page gives the exact specs; if you already have the picture, the [YouTube Thumbnail Resizer](/) fits it to the frame in a few seconds.",
+  "heroText": "Every card on YouTube draws from the same file, and the file has to match. The youtube thumbnail size that works everywhere is 1280×720 pixels in a 16:9 frame, no narrower than 640 pixels, with a 2 MB limit on uploads. This page gives the exact specs; if you already have the picture, the [YouTube Thumbnail Resizer](/) fits it to the frame in a few seconds. When the picture is square and you want a border instead of a crop, [add a border by padding](/add-border-to-image/).",
   "ctas": [
     {
       "label": "Resize my image to 1280×720",

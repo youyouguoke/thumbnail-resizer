@@ -1,0 +1,127 @@
+{
+  "title": "Add Border to Image: Pad to 1280×720",
+  "description": "Learn how to add a border to an image by padding so the picture stays whole. A square example shows the side bands, then Pad mode exports 1280×720.",
+  "h1": "Add a Border to an Image by Padding",
+  "heroText": "Adding a border to an image means padding it. The picture stays whole, and a band of color is added around it until the frame is 1280×720, the 16:9 size a YouTube thumbnail uses. Edges are not cut. Proportions are not pulled. Do it on the [YouTube Thumbnail Resizer](/): drop the image in, choose Pad, confirm the preview still shows the whole picture, and download. Below is why that mode, how a square earns its side bands, and what Pad is meant to save.",
+  "ctas": [
+    {
+      "label": "Pad my image to 1280×720",
+      "href": "/",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "padding-versus-other-modes",
+      "title": "Crop and Stretch are not a border",
+      "body": "The opening is the definition, so it is not repeated as a new claim here. What still has to be separated is the other way the homepage can fill a thumbnail. Homepage Crop trims edges. Homepage Stretch distorts. Neither adds a border. Both are easy to leave selected from a previous try, and both produce a file, which is why they get mistaken for this task. If the subject has to remain whole and keep its shape, they are the errors to rule out, not steps you stack on top of Pad.",
+      "items": [
+        {
+          "title": "Crop trims edges",
+          "body": "Crop fills the frame by discarding what does not fit. There is no band on any side, because the cut is how the fit was made. On a vertical phone photo the loss is the top and the bottom. On a screenshot it is whatever sat at the margin: a control, a label, a name, the edge of a chart. Crop is the right homepage mode only when the subject is already centered and the discarded edges are background you can spare. It is the wrong mode when the edge itself is the content. If you came here to add a border and the preview is missing an edge, you are looking at a trim, not at padding."
+        },
+        {
+          "title": "Stretch distorts",
+          "body": "Stretch fills the frame by pulling the picture into the new proportions. A square becomes wide. Faces broaden, circles become ovals, and lines of type look strained. Nothing is removed and no band is added, so the frame looks full while the subject no longer matches the photo you uploaded. That is distortion, not a border. Use Stretch only if a changed shape is acceptable. When a face, a poster, or a screenshot has to look like itself, this mode is a miss."
+        },
+        {
+          "title": "Pick one mode from the original",
+          "body": "Do not crop, then stretch, then hope padding will repair the result. Each mode answers a different question, and a later mode only sees the file the earlier one left. Start from the original picture. If every edge matters and the proportions must stay true, choose Pad and leave the other two alone. The next section shows where the bands fall on one square, so the preview has a layout you can recognize before you download."
+        }
+      ]
+    },
+    {
+      "id": "square-size-math",
+      "title": "A 1080×1080 square, as size math",
+      "body": "Take a square that is 1080×1080 and treat the bands as arithmetic, not as a second file you save. A 16:9 frame at that same height is 1920×1080. The square already supplies the full height, so there is no border on the top or the bottom. Width is the only shortfall. This example puts 420 pixels of border on the left and 420 on the right. Add the row yourself: 420 + 1080 + 420 = 1920. Equal sides keep the square in the center. A heavier band on one side only would shove the subject off center, and that is a different layout than this example. Then scale that whole 16:9 frame, picture and bands together, to 1280×720. Because 1280 is to 1920 as 720 is to 1080, one scale covers both axes. The bands stay on the sides. They are not moved, recalculated as a fresh recipe, or written out as their own file. The end of the math is the thumbnail frame.",
+      "items": [
+        {
+          "title": "Why the height is held first",
+          "body": "Holding the square's height is what forces the bands onto the sides only. That height already matches the 16:9 frame built for the lesson, so padding the top or the bottom as well would shrink the square inside the frame, and the side figures above would no longer describe it. Side bands, none on the top, none on the bottom: that is the arrangement to recognize. After the scale, the square's content still runs from the top of the frame to the bottom, with bands only beside it. You do not measure the scaled bands. You look for that same arrangement, smaller."
+        },
+        {
+          "title": "Do not borrow the side figures",
+          "body": "If the source is already 16:9, the shortfall is zero and this math adds no band on any side. If the source is not a square, the rule is the same kind of rule — keep every pixel, pad only the axis that is short — but the side figures in this lesson belong to this square only. Copying them onto a phone photo will not describe that photo. For any other shape, the preview is the measurement. The arithmetic is here so a square's bands are understandable, not so you can pre-build a wider file in another app."
+        }
+      ]
+    },
+    {
+      "id": "pad-mode-intent",
+      "title": "What Pad is meant to save",
+      "body": "Homepage Pad mode is meant to keep the whole picture, add borders, and download JPG, PNG, or WebP at 1280×720. That is the documented intent. It is enough to act on, and it is narrower than the lesson. The square arithmetic explains where bands sit. It does not describe extra controls. Do not read this page as saying the tool saves the intermediate 1920×1080 frame, shows a 420 px readout, or lets you pick the border color. None of those three is a documented part of Pad. A live look at the homepage is the only check for a control this guide does not claim. Until you look, trust the intent sentence and the picture in the preview, not a feature you hoped to find.",
+      "items": [
+        {
+          "title": "Read the picture, not a missing label",
+          "body": "A Pad preview that matches the intent keeps the whole picture and shows borders in the leftover space, then offers the download in one of the three formats named above. It does not need to print the side-band width from the lesson. Absence of that readout is not a failed export. Absence of a color control is not a step you skipped. Judge whether the subject is intact and the leftover space is filled. That is the check this page can tell you to make."
+        },
+        {
+          "title": "If the picture disagrees with the lesson",
+          "body": "If the subject is cut, the selected mode is not doing Pad's job. If the subject is pulled out of shape, the same conclusion follows. The lesson cannot override the mode that is actually selected. Switch mode and look again. Download only when the preview keeps the whole picture and shows borders. The file will follow that preview, not the paragraph you just read."
+        }
+      ]
+    },
+    {
+      "id": "use-the-resizer",
+      "title": "Add the border on the homepage",
+      "body": "The border is Pad on the [YouTube Thumbnail Resizer](/), not a separate editor and not a file you assemble elsewhere first. When the lesson is clear, do these checks on that page, in this order. Stop as soon as the preview is wrong, and do not download in order to discover which mode you used.",
+      "items": [
+        {
+          "title": "Drop in the image you have",
+          "body": "Open the resizer and drop in the photo, screenshot, or poster as it is. Do not pre-build the wider frame from the square lesson in another app, and do not export an intermediate size to feed back in. That wider frame was a way to see the bands. The resizer's input is the original file."
+        },
+        {
+          "title": "Choose Pad",
+          "body": "Select Pad on purpose. If a previous visit left another mode selected, the preview will answer that mode's question and you will misread a correct-looking full frame. Set Pad, then look. The link in this section opens the homepage that carries the control; there is no second border tool behind it."
+        },
+        {
+          "title": "Confirm the preview",
+          "body": "The preview should keep the whole picture, with borders where the source falls short of the frame. On the square from the lesson, recognize bands on the sides and none on the top or bottom, and a subject that has not been cut. If you see a missing edge or a pulled shape, stop. Change the mode and look again. A preview you have not checked is not a finished border."
+        },
+        {
+          "title": "Download once",
+          "body": "Download from that same screen. One file. You are not also collecting the intermediate frame, and you are not measuring the bands on the download to prove the arithmetic. If the preview was right, the file you take is the bordered thumbnail. Running that download back through the resizer to thicken the border is a different request: a file that already matches the frame has no shortfall left to fill."
+        }
+      ]
+    },
+    {
+      "id": "limits-on-the-size-page",
+      "title": "Width and upload weight live elsewhere",
+      "body": "A border fixes shape. It does not fix a file the platform will refuse for a different reason. The mobile upload limit and the minimum width are stated on the [YouTube thumbnail size](/youtube-thumbnail-size/) page. This guide does not copy those figures. Read them there, once. Putting the same numbers beside the padding lesson would give you two versions to reconcile, and this page will not do that.",
+      "items": [
+        {
+          "title": "Which failure belongs where",
+          "body": "If the preview shows the whole picture and the borders, and the upload still fails or the card looks soft, you have left the border problem. The size page is where the mobile upload ceiling and the minimum width are written. Another pass of padding will not lighten an overweight file, and it will not add detail to a narrow one. Clear that limit first. Come back to Pad only if the shape is still wrong after the file can be accepted."
+        },
+        {
+          "title": "Do not mix the diagnoses",
+          "body": "A square that needs side bands can also be a heavy screenshot, and those are two jobs. Shape is decided by the preview on the resizer. Weight and minimum width are decided by the figures on the size page. Treating a rejected upload as a reason to add a more elaborate edge will not change the limit that rejected it."
+        }
+      ]
+    },
+    {
+      "id": "what-this-is-not",
+      "title": "What this border is not",
+      "body": "This is not a design border, not a crop, and not a new tool. A design border is a stroke, a shadow, or an ornamental edge chosen for look, usually on art that is already the right shape. Padding does not draw that edge. It does not trace a face, a logo, or a line of type inside the photo, and it does not place a caption in the leftover space. Crop is the trim already named above; it is not taught again here. There is no separate border product to open. Pad on the homepage resizer is the entire feature.",
+      "items": [
+        {
+          "title": "One job only",
+          "body": "The border lets a picture that is not 16:9 fill a YouTube thumbnail frame without cutting the subject. The bands are leftover space, filled so the file matches the frame. That is the success condition. A small subject inside large bands is not a failed pad: the source was far from the frame, and every pixel was kept. If you need the subject to occupy more of the card, you are asking for a cut, which is the other homepage mode, not a more decorative edge."
+        },
+        {
+          "title": "Stop when the preview is right",
+          "body": "Once the preview shows the intact subject and the bands, download and use that file. Do not carry it into a design app to finish the border. That second pass is how a plain pad becomes a stroke, a crop, or a stretched redo. None of those is the task this page described. The bands are not a surface for style. They exist so a non-matching picture can fill the thumbnail frame with the subject still in the file."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "I already cropped this file in another app. Will Pad bring the edges back?",
+      "answer": "No. Pad keeps the rectangle you drop in and adds bands only if that rectangle is not already the thumbnail shape. It cannot restore pixels another app deleted. If the lost edge still matters, pad the uncropped original instead."
+    },
+    {
+      "question": "If I upload a picture that is not 16:9, will the platform keep every edge?",
+      "answer": "YouTube usually fits a non-matching upload into the card by cropping, and you do not choose the surviving part. Padding closes that shape gap before upload, so the platform cut is not what decides the edges. Badges and how small the card appears are outside this guide."
+    }
+  ]
+}
