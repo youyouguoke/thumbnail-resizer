@@ -17,7 +17,8 @@ _(none yet)_
 - 2026-12-19 · Thumbnail Resizer 的方向定为 Viewfinder Grey：中性观察灰底（#f1f2f4）、墨色 16:9 取景框与洋红四角标记是全站唯一标志物，强调色 #c8125f，Chivo 标题、Figtree 正文；实心按钮用 var(--on-accent)。 — why: 访客要在下载前看清自己图的颜色，满屏色场会让缩略图失真；竞品都用紫色，取景框是只有本站有的物件。 (from run_56a985fd-71d-design)
 
 ## Open issues
-_(none yet)_
+- 2026-12-29 · QA keeps finding: real-use-run:yt-thumbnail-resize: no tool surface [data-capability="yt-thumbnail-resize"] on /, in Chromium — why: it blocked 2 QA rounds; fix its cause, and check an earlier fix did not bring it back [seen 2×] (from run_8720f5f7-ee3-infra-qa)
+- 2026-12-29 · QA keeps finding: real-use-regressed:yt-thumbnail-resize:run: the live version's real-use run of this tool passed and this change fails it. Put that run back. — why: it blocked 2 QA rounds; fix its cause, and check an earlier fix did not bring it back [seen 2×] (from run_8720f5f7-ee3-infra-qa)
 
 ## Lessons
 - 2026-12-24 · check_design reads the components spec (secondary button, not-ready primary, text input, select, slider states) from the prose section, not from a top-level `components` or `design_system.components` field; and tool-vari — why: Thumbnail Resizer design run: three rounds spent on the components finding (variant_defaults and two components objects all ignored) and on ai-baby-god/ai-blog-image capabilities the gate refused; prose + yt-thumbnail-resize passed clean. (from run_d0bba1b2-202-design)

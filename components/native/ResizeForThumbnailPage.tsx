@@ -94,7 +94,8 @@ export default function ResizeForThumbnailPage({ content }: { content: PageConte
             <Link className="btn-secondary" href="/">Resize a thumbnail</Link> ·{" "}
             <Link className="btn-secondary" href="/about/">About this site</Link> ·{" "}
             <Link className="btn-secondary" href="/ai-baby-god-image-generator/">AI baby god picture size</Link> ·{" "}
-            <Link className="btn-secondary" href="/ai-blog-post-image-generator/">Blog post image resizer</Link>
+            <Link className="btn-secondary" href="/ai-blog-post-image-generator/">Blog post image resizer</Link> ·{" "}
+            <Link className="btn-secondary" href="/add-border-to-image/">Add a border to an image</Link>
           </p>
             {content.lastModified ? (
               <p className="checked">

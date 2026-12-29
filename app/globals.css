@@ -193,7 +193,6 @@ figure.sample figcaption { color: var(--text-dim); font-size: 14px; margin-top: 
 .drop .pick { display: inline-flex; align-items: center; gap: 10px; font-weight: 600; }
 .drop .pick svg { color: var(--accent); }
 .drop small, .drop .drop-hint { color: var(--text-dim); font-size: 14px; }
-.drop input[type="file"] { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
 .drop .drop-choose {
   display: inline-flex; align-items: center; justify-content: center; gap: 10px;
   min-height: 44px; padding: 10px 20px; margin-top: 4px;
@@ -527,12 +526,19 @@ figure.compare img { width: 100%; height: auto; display: block; border-radius: 8
   .tool .rail .primary { min-height: 48px; padding: 10px 12px; font-size: 15px; line-height: 1.25; }
   .tool.tr-viewfinder fieldset.fit label.chip { min-height: 24px; }
   /* On a phone the choose control stays one button-high: the drop hint is hidden, the file name stays. */
-  .tool.tr-viewfinder .rail .choose { min-height: 48px; height: auto; }
-  .tool.tr-viewfinder .rail .choose .drop-hint { display: none; }
-  .tool.tr-viewfinder .rail .choose .file-name { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .tool.tr-viewfinder .rail .file-field .drop-hint { display: none; }
+  .tool.tr-viewfinder .rail .file-field .file-name { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 }
 .tool.tr-viewfinder .bench { flex-direction: column; justify-content: center; gap: 0; position: relative; }
-.tool.tr-viewfinder .bench input[type="file"] { position: absolute; width: 1px; height: 1px; min-height: 0; opacity: 0; pointer-events: none; }
+/* The one native file control lives in the rail, visible and countable. Frame and drop rules that hide file inputs do not apply to it. */
+.tool.tr-viewfinder .rail label.file-field { display: flex; flex-direction: column; align-items: stretch; gap: 6px; position: relative; }
+.tool.tr-viewfinder .rail label.file-field .file-field-label { font-weight: 600; font-size: 14px; color: #fff; }
+.tool.tr-viewfinder .rail label.file-field input[type="file"]#source {
+  position: static; display: block; inline-size: 100%; width: 100%; block-size: auto; height: auto; min-height: 44px;
+  margin: 0; padding: 8px; overflow: visible; clip: auto; clip-path: none; white-space: normal; border: 1px solid var(--line-mid); border-radius: 8px;
+  opacity: 1; pointer-events: auto; visibility: visible; background: #fff; color: var(--text); font: inherit; cursor: pointer;
+}
+.tool.tr-viewfinder .rail label.file-field .file-name { color: #c4c9d6; font-size: 13px; overflow-wrap: anywhere; }
 .tool.tr-viewfinder .crop { width: 100%; aspect-ratio: 16 / 9; border-radius: 8px; overflow: hidden; position: relative; }
 .tool.tr-viewfinder .preview { aspect-ratio: auto; height: 100%; min-height: 0; }
 .tool.tool-tall .crop { aspect-ratio: 9 / 16; width: min(100%, 180px); margin: 0 auto; }
@@ -565,16 +571,7 @@ footer.site .ss-footer-cols { padding-left: 0; }
 .tool.tr-viewfinder .preview .dims.badge { font-size: 13px; max-width: calc(100% - 16px); overflow-wrap: anywhere; color: var(--text); background: rgba(255,255,255,.92); }
 .tool.tr-viewfinder .btn-secondary { color: var(--text); }
 .tool.tr-viewfinder .rail .placeholder { color: #b9bfcd; }
-/* The file chip and the result readout keep their own ink: both sit on a light fill, not the frame. */
-.tool.tr-viewfinder .rail .choose {
-  display: flex; align-items: center; gap: 10px; width: 100%; min-height: 44px; padding: 10px 14px;
-  background: #2a3245; color: #fff; border: 1px solid #6b7386; border-radius: 10px;
-  font: inherit; font-size: 15px; text-align: left; cursor: pointer; overflow-wrap: anywhere;
-}
-.tool.tr-viewfinder .rail .choose svg { flex: none; color: #fff; }
-.tool.tr-viewfinder .rail .choose:hover { border-color: var(--accent); background: #333c52; }
-.tool.tr-viewfinder .rail .choose:active { background: #1f2739; }
-.tool.tr-viewfinder .rail .choose:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+/* The result readout keeps its own ink: it sits on a light fill, not the frame. */
 .tool.tr-viewfinder .rail .result-line, .tool.tr-viewfinder .rail p.result-line { color: var(--text); }
 .tool.tr-viewfinder .rail .result-line span:first-child { font-weight: 600; }
 .tool.tr-viewfinder .rail .result-line span[data-over] { color: var(--accent); font-weight: 600; }

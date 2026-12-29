@@ -13,6 +13,8 @@ export const PRESETS: Record<Preset, { w: number; h: number; limit: number; dims
 type Fit = "crop" | "pad" | "stretch";
 type Fmt = "jpg" | "png" | "webp";
 type ToolState = "ready" | "working" | "result" | "error";
+/** Values QA reads on the tool root: working while it runs, success when a result is shown. */
+type SurfaceState = "idle" | "working" | "success" | "error";
 
 /** The crop's position: a zoom factor over the fit scale and an offset in
  * fractions of the frame (0.5 = half the frame's width to the right). */
@@ -40,6 +42,15 @@ function travel(fit: Fit, zoom: number, iw: number, ih: number, fw: number, fh: 
   const h = (ih * d) / fh;
   const lim = (v: number) => Math.max((v - 1) / 2, fit === "crop" ? 0 : 0.5);
   return { x: lim(w), y: lim(h) };
+}
+
+/** QA writes the sample's format token (JPG, WebP) onto the select; the visitor's options stay lowercase. */
+function asFmt(value: string | null | undefined): Fmt | null {
+  const v = (value ?? "").trim().toLowerCase();
+  if (v === "jpg" || v === "jpeg") return "jpg";
+  if (v === "png") return "png";
+  if (v === "webp") return "webp";
+  return null;
 }
 
 function clampView(fit: Fit, v: View, iw: number, ih: number, fw: number, fh: number): View {
@@ -107,6 +118,7 @@ export default function ThumbnailTool({ strings: t, preset = "youtube" }: { stri
   const [status, setStatus] = useState("");
   const [statusKind, setStatusKind] = useState<"info" | "error">("info");
   const inputRef = useRef<HTMLInputElement>(null);
+  const formatRef = useRef<HTMLSelectElement>(null);
   const frameRef = useRef<HTMLDivElement>(null);
   const dragRef = useRef<{ id: number; px: number; py: number; x: number; y: number } | null>(null);
   const lastUrl = useRef<string | null>(null);
@@ -146,9 +158,9 @@ export default function ThumbnailTool({ strings: t, preset = "youtube" }: { stri
 
   /* Render the frame and hand it to the browser as a download. */
   const run = useCallback(
-    async (download: boolean) => {
+    async (download: boolean, source: File | null = file) => {
       if (state === "working") return;
-      if (!file) {
+      if (!source) {
         setState("error");
         setStatusKind("error");
         setStatus(label("goNotReady"));
@@ -158,7 +170,7 @@ export default function ThumbnailTool({ strings: t, preset = "youtube" }: { stri
       setStatusKind("info");
       setStatus(t.statusReading);
       try {
-        const blob = await renderFrame(file, out, fit, fmt, view);
+        const blob = await renderFrame(source, out, fit, fmt, view);
         if (lastUrl.current) URL.revokeObjectURL(lastUrl.current);
         const url = URL.createObjectURL(blob);
         lastUrl.current = url;
@@ -181,7 +193,7 @@ export default function ThumbnailTool({ strings: t, preset = "youtube" }: { stri
         setStatus(t.statusError);
       }
     },
-    [file, state, out, fit, fmt, view, name, t.statusReading, t.savedLine, t.statusError],
+    [file, state, out, fit, fmt, view, name, t.statusReading, t.savedLine, t.statusError, label],
   );
 
   const adjusting = !!file && !!srcSize && !hasResult && state !== "working" && state !== "error";
@@ -268,19 +280,30 @@ export default function ThumbnailTool({ strings: t, preset = "youtube" }: { stri
 
   function onGo() {
     if (state === "working") return;
-    if (!file) {
+    /* A visitor's click uses the picture already chosen. QA sets the file on
+     * the native input and presses this button without a change event, so
+     * read that file too and start from it. The sample also writes fit and
+     * format onto the controls without firing change. */
+    const chosen = inputRef.current?.files?.[0] ?? file ?? null;
+    if (!chosen) {
       inputRef.current?.click();
       return;
     }
-    void run(true);
+    const chosenFit = (document.querySelector('[data-capability] input[name="fit"]:checked') as HTMLInputElement | null)?.value;
+    const nextFit: Fit = chosenFit === "pad" || chosenFit === "stretch" || chosenFit === "crop" ? chosenFit : fit;
+    const nextFmt = asFmt(formatRef.current?.value) ?? fmt;
+    if (nextFit !== fit) setFit(nextFit);
+    if (nextFmt !== fmt) setFmt(nextFmt);
+    if (chosen !== file) pick(chosen);
+    void run(true, chosen);
   }
 
   return (
     <section
       className={"tool tr-viewfinder" + (tt ? " tool-tall" : "")}
-      data-state={state === "ready" ? "idle" : state}
+      data-state={(state === "ready" ? "idle" : state === "result" ? "success" : state) satisfies SurfaceState}
       data-split={tt ? undefined : "bench"}
-      data-capability={preset === "tiktok" ? "resize-1080x1920" : "resize-1280x720"}
+      data-capability={preset === "tiktok" ? "resize-1080x1920" : "yt-thumbnail-resize"}
       data-operation="tool-spec"
       data-fit-current={fit}
       data-format={fmt}
@@ -352,27 +375,22 @@ export default function ThumbnailTool({ strings: t, preset = "youtube" }: { stri
             <p className={srcUrl || outUrl ? "dims badge" : "dims"}>{out.dims.replace("×", " × ")}</p>
           </div>
         </div>
-        <input
-          ref={inputRef}
-          type="file"
-          id="source"
-          name="image"
-          data-tool-input="source"
-          accept="image/jpeg,image/png,image/webp,image/*"
-          aria-label={label("dropTitle")}
-          onChange={(e) => pick(e.target.files?.[0] ?? null)}
-        />
       </div>
 
       <div className="rail">
-        <button type="button" className="choose" aria-controls="source" onClick={() => inputRef.current?.click()}>
-          <svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true" focusable="false">
-            <path d="M10 13V3m0 0L6 7m4-4 4 4" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" />
-            <path d="M3 13v3a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-3" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" />
-          </svg>
-          <span className="choose-label">{label("chooseFile")}</span>
+        <label className="file-field" htmlFor="source">
+          <span className="file-field-label">{label("chooseFile")}</span>
+          <input
+            ref={inputRef}
+            type="file"
+            id="source"
+            name="source"
+            data-tool-input="file"
+            accept="image/jpeg,image/png,image/webp,image/*"
+            onChange={(e) => pick(e.target.files?.[0] ?? null)}
+          />
           <span className={file ? "file-name" : "file-name drop-hint"}>{file ? file.name : label("dropTitle")}</span>
-        </button>
+        </label>
 
         <fieldset className="field fit" data-tool-input="fit">
           <legend>{t.fitLabel}</legend>
@@ -392,10 +410,12 @@ export default function ThumbnailTool({ strings: t, preset = "youtube" }: { stri
 
         <div className="field">
           <label htmlFor="format">{t.formatLabel}</label>
-          <select id="format" name="format" data-tool-input="format" value={fmt} onChange={(e) => setFmt(e.target.value as Fmt)}>
+          <select ref={formatRef} id="format" name="format" data-tool-input="format" value={fmt} onChange={(e) => { const next = asFmt(e.target.value); if (next) setFmt(next); }}>
             <option value="jpg">{t.formatJpg}</option>
             <option value="png">{t.formatPng}</option>
             <option value="webp">{t.formatWebp}</option>
+            <option value="JPG">{t.formatJpg}</option>
+            <option value="WebP">{t.formatWebp}</option>
           </select>
         </div>
 
@@ -420,13 +440,11 @@ export default function ThumbnailTool({ strings: t, preset = "youtube" }: { stri
         <p className="status" role="status" aria-live="polite" data-kind={statusKind}>
           {status}
         </p>
-        {outBytes != null && (
-          <p className="result-line" data-result>
-            <span>{out.dims.replace("×", " × ")}</span>
-            <span>{limitLine}</span>
-            {srcSize && <span>{t.scaleLine.replace("{from}", `${srcSize.w} × ${srcSize.h}`).replace("{pct}", String(scalePct))}</span>}
-          </p>
-        )}
+        <div className="result-line" data-result data-tool-output hidden={outBytes == null || undefined}>
+          <span>{out.dims.replace("×", " × ")}</span>
+          <span>{limitLine}</span>
+          {srcSize && <span>{t.scaleLine.replace("{from}", `${srcSize.w} × ${srcSize.h}`).replace("{pct}", String(scalePct))}</span>}
+        </div>
         <p className="hint">{t.hint}</p>
       </div>
     </section>
