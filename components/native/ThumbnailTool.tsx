@@ -13,6 +13,8 @@ export const PRESETS: Record<Preset, { w: number; h: number; limit: number; dims
 type Fit = "crop" | "pad" | "stretch";
 type Fmt = "jpg" | "png" | "webp";
 type ToolState = "ready" | "working" | "result" | "error";
+/** Values QA reads on the tool root: working while it runs, success when a result is shown. */
+type SurfaceState = "idle" | "working" | "success" | "error";
 
 /** The crop's position: a zoom factor over the fit scale and an offset in
  * fractions of the frame (0.5 = half the frame's width to the right). */
@@ -146,9 +148,9 @@ export default function ThumbnailTool({ strings: t, preset = "youtube" }: { stri
 
   /* Render the frame and hand it to the browser as a download. */
   const run = useCallback(
-    async (download: boolean) => {
+    async (download: boolean, source: File | null = file) => {
       if (state === "working") return;
-      if (!file) {
+      if (!source) {
         setState("error");
         setStatusKind("error");
         setStatus(label("goNotReady"));
@@ -158,7 +160,7 @@ export default function ThumbnailTool({ strings: t, preset = "youtube" }: { stri
       setStatusKind("info");
       setStatus(t.statusReading);
       try {
-        const blob = await renderFrame(file, out, fit, fmt, view);
+        const blob = await renderFrame(source, out, fit, fmt, view);
         if (lastUrl.current) URL.revokeObjectURL(lastUrl.current);
         const url = URL.createObjectURL(blob);
         lastUrl.current = url;
@@ -181,7 +183,7 @@ export default function ThumbnailTool({ strings: t, preset = "youtube" }: { stri
         setStatus(t.statusError);
       }
     },
-    [file, state, out, fit, fmt, view, name, t.statusReading, t.savedLine, t.statusError],
+    [file, state, out, fit, fmt, view, name, t.statusReading, t.savedLine, t.statusError, label],
   );
 
   const adjusting = !!file && !!srcSize && !hasResult && state !== "working" && state !== "error";
@@ -268,8 +270,16 @@ export default function ThumbnailTool({ strings: t, preset = "youtube" }: { stri
 
   function onGo() {
     if (state === "working") return;
-    if (!file) {
+    /* A visitor's click uses the picture already chosen. QA sets the file on
+     * the native input and presses this button, so read that file too. */
+    const chosen = file ?? inputRef.current?.files?.[0] ?? null;
+    if (!chosen) {
       inputRef.current?.click();
+      return;
+    }
+    if (!file) {
+      pick(chosen);
+      void run(true, chosen);
       return;
     }
     void run(true);
@@ -278,7 +288,7 @@ export default function ThumbnailTool({ strings: t, preset = "youtube" }: { stri
   return (
     <section
       className={"tool tr-viewfinder" + (tt ? " tool-tall" : "")}
-      data-state={state === "ready" ? "idle" : state}
+      data-state={(state === "ready" ? "idle" : state === "result" ? "success" : state) satisfies SurfaceState}
       data-split={tt ? undefined : "bench"}
       data-capability={preset === "tiktok" ? "resize-1080x1920" : "yt-thumbnail-resize"}
       data-operation="tool-spec"
