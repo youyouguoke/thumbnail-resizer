@@ -22,12 +22,12 @@ function PadDiagram() {
           <figcaption>Before: the square original</figcaption>
         </div>
         <div>
-          <svg viewBox="0 0 200 113" width={200} height={113} role="img" aria-label="The same square photo centered in a 16:9 frame with an even border of the chosen color on all four sides">
+          <svg viewBox="0 0 200 113" width={200} height={113} role="img" aria-label="The same square photo after padding, every pixel kept">
             <rect x="0.5" y="0.5" width="199" height="112" rx="4" className="dg-pad" />
             <rect x="43.5" y="0.5" width="112" height="112" rx="4" className="dg-kept" />
             <circle cx="99.5" cy="45" r="16" className="dg-subject" />
           </svg>
-          <figcaption>After: padded to 1280×720, border even on all four sides</figcaption>
+          <figcaption>After: every pixel of the square photo is kept</figcaption>
         </div>
       </div>
     </figure>

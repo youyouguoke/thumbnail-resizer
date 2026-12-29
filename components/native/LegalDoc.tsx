@@ -13,6 +13,11 @@ export default function LegalDoc({ route, content }: { route: string; content: P
           <div className="page-head">
             <h1>{content.h1}</h1>
             <p className="lede">{mdLinks(content.heroText)}</p>
+            {route === "/privacy/" && content.lastModified ? (
+              <p className="checked">
+                Last updated <time dateTime={content.lastModified}>{content.lastModified}</time>
+              </p>
+            ) : null}
           </div>
           <div className="doc">
             {content.sections.map((section) => (

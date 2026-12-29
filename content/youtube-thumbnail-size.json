@@ -37,7 +37,7 @@
             "cells": [
               "Standard video thumbnail",
               "1280×720 px",
-              "16:9; the standard size every video card uses"
+              "720p (HD) in the 16:9 encode list every video card uses"
             ],
             "status": "working",
             "recordKey": "yt-size-1280x720",
@@ -45,7 +45,7 @@
               "ev_037"
             ],
             "observedAt": "2026-12-19",
-            "sourceUrl": "https://support.google.com/youtube/answer/72431"
+            "sourceUrl": "https://support.google.com/youtube/answer/6375112?hl=en"
           },
           {
             "cells": [
@@ -59,13 +59,13 @@
               "ev_037"
             ],
             "observedAt": "2026-12-19",
-            "sourceUrl": "https://support.google.com/youtube/answer/72431"
+            "sourceUrl": "https://support.google.com/youtube/answer/72431?hl=en"
           },
           {
             "cells": [
               "Highest-quality upload",
               "3840×2160 px",
-              "YouTube downscales it to the 1280×720 card"
+              "YouTube downscales it to the standard video card"
             ],
             "status": "working",
             "recordKey": "yt-size-max-3840",
@@ -73,7 +73,7 @@
               "ev_037"
             ],
             "observedAt": "2026-12-19",
-            "sourceUrl": "https://support.google.com/youtube/answer/72431"
+            "sourceUrl": "https://support.google.com/youtube/answer/72431?hl=en"
           }
         ],
         "lastCheckedAt": "2026-12-19"

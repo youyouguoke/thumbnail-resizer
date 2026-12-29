@@ -44,9 +44,9 @@
         "rows": [
           {
             "cells": [
-              "4000 × 3000 pixels, 3.2 MB JPG",
-              "1280 × 720 pixels, ~180 KB JPG",
-              "Cropped to 16:9, scaled down"
+              "A 16:9 source at 1920 × 1080",
+              "1280 × 720 pixels",
+              "Scaled down to the 720p size"
             ],
             "status": "working",
             "recordKey": "home-before-after-1",
@@ -54,13 +54,13 @@
               "ev_033"
             ],
             "observedAt": "2026-12-19",
-            "sourceUrl": "https://support.google.com/youtube/answer/72431?hl=en"
+            "sourceUrl": "https://support.google.com/youtube/answer/6375112?hl=en"
           },
           {
             "cells": [
-              "1080 × 1080 square, 1.1 MB PNG",
-              "1280 × 720 pixels, ~250 KB JPG",
-              "Padded top and bottom to 16:9"
+              "A 16:9 source at 3840 × 2160",
+              "1280 × 720 pixels",
+              "Scaled down to the 720p size"
             ],
             "status": "working",
             "recordKey": "home-before-after-2",
@@ -68,13 +68,13 @@
               "ev_033"
             ],
             "observedAt": "2026-12-19",
-            "sourceUrl": "https://support.google.com/youtube/answer/72431?hl=en"
+            "sourceUrl": "https://support.google.com/youtube/answer/6375112?hl=en"
           },
           {
             "cells": [
-              "1920 × 1080 screenshot, 2.4 MB PNG",
-              "1280 × 720 pixels, ~140 KB WebP",
-              "Scaled down, no crop needed"
+              "A 16:9 source at 640 × 360",
+              "1280 × 720 pixels",
+              "Scaled up to the 720p size"
             ],
             "status": "working",
             "recordKey": "home-before-after-3",
@@ -82,7 +82,7 @@
               "ev_033"
             ],
             "observedAt": "2026-12-19",
-            "sourceUrl": "https://support.google.com/youtube/answer/72431?hl=en"
+            "sourceUrl": "https://support.google.com/youtube/answer/6375112?hl=en"
           }
         ],
         "lastCheckedAt": "2026-12-19"

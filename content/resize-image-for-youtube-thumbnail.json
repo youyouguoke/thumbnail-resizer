@@ -63,11 +63,11 @@
           },
           {
             "cells": [
-              "File size limit on mobile uploads",
-              "2 MB"
+              "File size limit on uploads",
+              "50 MB"
             ],
             "status": "working",
-            "recordKey": "yt-2mb-mobile",
+            "recordKey": "yt-filesize-50mb",
             "evidenceRefs": [
               "ev_037"
             ],
