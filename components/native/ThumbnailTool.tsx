@@ -414,8 +414,6 @@ export default function ThumbnailTool({ strings: t, preset = "youtube" }: { stri
             <option value="jpg">{t.formatJpg}</option>
             <option value="png">{t.formatPng}</option>
             <option value="webp">{t.formatWebp}</option>
-            <option value="JPG">{t.formatJpg}</option>
-            <option value="WebP">{t.formatWebp}</option>
           </select>
         </div>
 
@@ -442,6 +440,7 @@ export default function ThumbnailTool({ strings: t, preset = "youtube" }: { stri
         </p>
         <div className="result-line" data-result data-tool-output hidden={outBytes == null || undefined}>
           <span>{out.dims.replace("×", " × ")}</span>
+          <span>{fmt === "jpg" ? t.formatJpg : fmt === "png" ? t.formatPng : t.formatWebp}</span>
           <span>{limitLine}</span>
           {srcSize && <span>{t.scaleLine.replace("{from}", `${srcSize.w} × ${srcSize.h}`).replace("{pct}", String(scalePct))}</span>}
         </div>

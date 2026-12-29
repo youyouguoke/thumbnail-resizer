@@ -36,7 +36,7 @@
     {
       "id": "before-after",
       "title": "A square photo, padded to 16:9",
-      "body": "The clearest way to see what padding does is a square source. The original below is a square photo; after padding it sits centered in a 1280×720 frame with an even border on all four sides. Load your own square image into the tool to reproduce exactly this result with your border color.",
+      "body": "The clearest way to see what padding does is a square source. Load your own square image into the tool to reproduce the before-and-after below with your border color.",
       "items": [
         {
           "title": "Before: the square original",
