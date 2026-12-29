@@ -6,6 +6,7 @@ import type { PageContent } from "../../lib/content";
 
 import HomePage from "./HomePage";
 import AboutPage from "./AboutPage";
+import AddBorderPage from "./AddBorderPage";
 import AiBabyGodPage from "./AiBabyGodPage";
 import AiBlogPostImagePage from "./AiBlogPostImagePage";
 import ColorPickerPage from "./ColorPickerPage";
@@ -32,6 +33,7 @@ export type NativeRouteProps = {
 export const nativeRoutes: Record<string, ComponentType<NativeRouteProps>> = {
   "/": HomePage,
   "/about/": AboutPage,
+  "/add-border-to-image/": AddBorderPage,
   "/ai-baby-god-image-generator/": AiBabyGodPage,
   "/ai-blog-post-image-generator/": AiBlogPostImagePage,
   "/color-picker-from-image/": ColorPickerPage,
