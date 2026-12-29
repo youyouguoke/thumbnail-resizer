@@ -352,27 +352,22 @@ export default function ThumbnailTool({ strings: t, preset = "youtube" }: { stri
             <p className={srcUrl || outUrl ? "dims badge" : "dims"}>{out.dims.replace("×", " × ")}</p>
           </div>
         </div>
-        <input
-          ref={inputRef}
-          type="file"
-          id="source"
-          name="image"
-          data-tool-input="source"
-          accept="image/jpeg,image/png,image/webp,image/*"
-          aria-label={label("dropTitle")}
-          onChange={(e) => pick(e.target.files?.[0] ?? null)}
-        />
       </div>
 
       <div className="rail">
-        <button type="button" className="choose" aria-controls="source" onClick={() => inputRef.current?.click()}>
-          <svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true" focusable="false">
-            <path d="M10 13V3m0 0L6 7m4-4 4 4" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" />
-            <path d="M3 13v3a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-3" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" />
-          </svg>
-          <span className="choose-label">{label("chooseFile")}</span>
+        <label className="file-field" htmlFor="source">
+          <span className="file-field-label">{label("chooseFile")}</span>
+          <input
+            ref={inputRef}
+            type="file"
+            id="source"
+            name="source"
+            data-tool-input="file"
+            accept="image/jpeg,image/png,image/webp,image/*"
+            onChange={(e) => pick(e.target.files?.[0] ?? null)}
+          />
           <span className={file ? "file-name" : "file-name drop-hint"}>{file ? file.name : label("dropTitle")}</span>
-        </button>
+        </label>
 
         <fieldset className="field fit" data-tool-input="fit">
           <legend>{t.fitLabel}</legend>
