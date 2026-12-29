@@ -407,6 +407,17 @@
       "copyContractRef": "copy:83a219458f91a3344da0c820e3b7f48d824856e9abb8abaccb5ed57f6506163e",
       "verdict": "not_applicable",
       "lastModified": "2026-12-24"
+    },
+    {
+      "path": "/add-border-to-image/",
+      "contentKey": "add-border-to-image",
+      "role": "tool_variant",
+      "title": "Add Border to Image Online — Pad to 1280×720 | Thumbnail Resizer",
+      "description": "Add a border around your image in the browser: pick a color, pad all four sides without cropping, see the file size, and check it clears 640 px and 2 MB before download.",
+      "index": true,
+      "navLabel": "Add Border",
+      "lastModified": "2026-12-29",
+      "canonical": "/add-border-to-image/"
     }
   ],
   "nav": [
@@ -430,6 +441,10 @@
         {
           "label": "Thumbnail Size",
           "href": "/youtube-thumbnail-size/"
+        },
+        {
+          "label": "Add Border",
+          "href": "/add-border-to-image/"
         }
       ]
     }
