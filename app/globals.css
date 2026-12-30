@@ -398,7 +398,7 @@ figure.compare img { width: 100%; height: auto; display: block; border-radius: 8
 }
 .fit-fig { display: block; width: 100%; height: auto; margin: 0 0 12px; border: 1px solid var(--line-mid); border-radius: 8px; background: var(--surface-2); }
 .card h3 { margin: 0 0 8px; }
-/* on a narrow screen an awards row stacks: the label above its result on the full row width, so its words stay on one line; the two column names share a line above */
+/* on a narrow screen a data row stacks: the label above its value on the full row width, so its words stay on one line; the two column names share a line above */
 @media (max-width: 640px) {
   .ss-scroll table, .ss-scroll tbody, .ss-scroll tr, .ss-scroll th, .ss-scroll td { display: block; }
   .ss-scroll thead th { display: inline-block; width: 50%; }

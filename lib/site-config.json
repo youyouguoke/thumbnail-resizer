@@ -185,34 +185,6 @@
       "lastModified": "2026-12-24"
     },
     {
-      "path": "/gta-vi-game-awards/",
-      "contentKey": "gta-vi-game-awards",
-      "title": "Thumbnail Resizer — GTA 6 Game Awards Record & Every Win",
-      "description": "GTA 6's full Game Awards record: Most Anticipated wins in 2024 and 2025, then eight awards at the 2026 show, including Game of the Year. Every result, sourced.",
-      "index": true,
-      "canonical": "/gta-vi-game-awards/",
-      "navLabel": "GTA VI Awards",
-      "role": "article",
-      "routeArchetype": "article_guide",
-      "indexPolicy": "index",
-      "publicExposure": true,
-      "routeCompositionRequired": true,
-      "compositionIdOrTemplateFamily": "route:/gta-vi-game-awards/",
-      "coverageMode": "inherited_template",
-      "representativeScreenId": null,
-      "designIrHash": "9627fa9ea8b728a36b1303ae3ec0a3613d1afec6018fa15cca0ba7781e050cb2",
-      "requiredStates": [
-        "ready"
-      ],
-      "requiredActions": [
-        "navigate_context",
-        "follow_contextual_cta"
-      ],
-      "copyContractRef": "copy:1bca54caffd2c484e9a510dd99da77fc2a9f9e6a5237a0f83a5d97120d9d2ee2",
-      "verdict": "not_applicable",
-      "lastModified": "2026-12-24"
-    },
-    {
       "path": "/contact/",
       "contentKey": "contact",
       "title": "Contact Thumbnail Resizer — Write to the Site's Owner",
@@ -833,39 +805,6 @@
         ]
       }
     },
-    "/gta-vi-game-awards/": {
-      "root": {
-        "type": "shell",
-        "children": [
-          {
-            "type": "nav"
-          },
-          {
-            "type": "prose",
-            "source": "road-to-2026",
-            "span": 8
-          },
-          {
-            "type": "timeline",
-            "source": "2026-results",
-            "span": 8
-          },
-          {
-            "type": "prose",
-            "source": "records",
-            "span": 8
-          },
-          {
-            "type": "prose",
-            "source": "context",
-            "span": 8
-          },
-          {
-            "type": "footer"
-          }
-        ]
-      }
-    },
     "/": {
       "root": {
         "type": "shell",
@@ -1449,150 +1388,6 @@
       "fallbackQuery": null
     },
     {
-      "path": "/images/entities/tga2026-goty.svg",
-      "subject": "Game of the Year",
-      "purpose": "",
-      "alt": "Game of the Year",
-      "source": "ai-generated-original",
-      "sourcePage": null,
-      "license": "ai-generated-original",
-      "attribution": "",
-      "kind": "decorative",
-      "role": "entity-icon",
-      "route": null,
-      "sectionId": null,
-      "recordKey": "tga2026-goty",
-      "generatedSvg": null,
-      "generationPrompt": null,
-      "fallbackQuery": null
-    },
-    {
-      "path": "/images/entities/tga2026-direction.svg",
-      "subject": "Best Game Direction",
-      "purpose": "",
-      "alt": "Best Game Direction",
-      "source": "ai-generated-original",
-      "sourcePage": null,
-      "license": "ai-generated-original",
-      "attribution": "",
-      "kind": "decorative",
-      "role": "entity-icon",
-      "route": null,
-      "sectionId": null,
-      "recordKey": "tga2026-direction",
-      "generatedSvg": null,
-      "generationPrompt": null,
-      "fallbackQuery": null
-    },
-    {
-      "path": "/images/entities/tga2026-narrative.svg",
-      "subject": "Best Narrative",
-      "purpose": "",
-      "alt": "Best Narrative",
-      "source": "ai-generated-original",
-      "sourcePage": null,
-      "license": "ai-generated-original",
-      "attribution": "",
-      "kind": "decorative",
-      "role": "entity-icon",
-      "route": null,
-      "sectionId": null,
-      "recordKey": "tga2026-narrative",
-      "generatedSvg": null,
-      "generationPrompt": null,
-      "fallbackQuery": null
-    },
-    {
-      "path": "/images/entities/tga2026-score.svg",
-      "subject": "Best Score and Music",
-      "purpose": "",
-      "alt": "Best Score and Music",
-      "source": "ai-generated-original",
-      "sourcePage": null,
-      "license": "ai-generated-original",
-      "attribution": "",
-      "kind": "decorative",
-      "role": "entity-icon",
-      "route": null,
-      "sectionId": null,
-      "recordKey": "tga2026-score",
-      "generatedSvg": null,
-      "generationPrompt": null,
-      "fallbackQuery": null
-    },
-    {
-      "path": "/images/entities/tga2026-audio.svg",
-      "subject": "Best Audio Design",
-      "purpose": "",
-      "alt": "Best Audio Design",
-      "source": "ai-generated-original",
-      "sourcePage": null,
-      "license": "ai-generated-original",
-      "attribution": "",
-      "kind": "decorative",
-      "role": "entity-icon",
-      "route": null,
-      "sectionId": null,
-      "recordKey": "tga2026-audio",
-      "generatedSvg": null,
-      "generationPrompt": null,
-      "fallbackQuery": null
-    },
-    {
-      "path": "/images/entities/tga2026-performance.svg",
-      "subject": "Best Performance — Manni L. Perez as Lucia Caminos",
-      "purpose": "",
-      "alt": "Best Performance — Manni L. Perez as Lucia Caminos",
-      "source": "ai-generated-original",
-      "sourcePage": null,
-      "license": "ai-generated-original",
-      "attribution": "",
-      "kind": "decorative",
-      "role": "entity-icon",
-      "route": null,
-      "sectionId": null,
-      "recordKey": "tga2026-performance",
-      "generatedSvg": null,
-      "generationPrompt": null,
-      "fallbackQuery": null
-    },
-    {
-      "path": "/images/entities/tga2026-players-voice.svg",
-      "subject": "Players' Voice",
-      "purpose": "",
-      "alt": "Players' Voice",
-      "source": "ai-generated-original",
-      "sourcePage": null,
-      "license": "ai-generated-original",
-      "attribution": "",
-      "kind": "decorative",
-      "role": "entity-icon",
-      "route": null,
-      "sectionId": null,
-      "recordKey": "tga2026-players-voice",
-      "generatedSvg": null,
-      "generationPrompt": null,
-      "fallbackQuery": null
-    },
-    {
-      "path": "/images/entities/tga2026-art-direction.svg",
-      "subject": "Best Art Direction",
-      "purpose": "",
-      "alt": "Best Art Direction",
-      "source": "ai-generated-original",
-      "sourcePage": null,
-      "license": "ai-generated-original",
-      "attribution": "",
-      "kind": "decorative",
-      "role": "entity-icon",
-      "route": null,
-      "sectionId": null,
-      "recordKey": "tga2026-art-direction",
-      "generatedSvg": null,
-      "generationPrompt": null,
-      "fallbackQuery": null
-    },
-    {
       "path": "/images/entities/tt-cover-size.svg",
       "subject": "Cover file",
       "purpose": "",
@@ -1723,10 +1518,6 @@
         {
           "label": "TikTok Thumbnail Size",
           "href": "/tiktok-thumbnail-size/"
-        },
-        {
-          "label": "GTA VI Awards",
-          "href": "/gta-vi-game-awards/"
         }
       ]
     },

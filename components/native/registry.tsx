@@ -12,7 +12,6 @@ import AiBlogPostImagePage from "./AiBlogPostImagePage";
 import ColorPickerPage from "./ColorPickerPage";
 import ContactPage from "./ContactPage";
 import CookiesPage from "./CookiesPage";
-import GameAwardsPage from "./GameAwardsPage";
 import PrivacyPage from "./PrivacyPage";
 import ResizeForThumbnailPage from "./ResizeForThumbnailPage";
 import TermsPage from "./TermsPage";
@@ -39,7 +38,6 @@ export const nativeRoutes: Record<string, ComponentType<NativeRouteProps>> = {
   "/color-picker-from-image/": ColorPickerPage,
   "/contact/": ContactPage,
   "/cookies/": CookiesPage,
-  "/gta-vi-game-awards/": GameAwardsPage,
   "/privacy/": PrivacyPage,
   "/resize-image-for-youtube-thumbnail/": ResizeForThumbnailPage,
   "/terms/": TermsPage,

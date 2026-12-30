@@ -165,7 +165,7 @@ async function run() {
     }
 
     // every other page opens, overflows nothing, contact form works
-    for (const route of ["/youtube-thumbnail-size/", "/resize-image-for-youtube-thumbnail/", "/about/", "/gta-vi-game-awards/", "/contact/", "/privacy/", "/terms/", "/cookies/"]) {
+    for (const route of ["/youtube-thumbnail-size/", "/resize-image-for-youtube-thumbnail/", "/about/", "/contact/", "/privacy/", "/terms/", "/cookies/"]) {
       await page.goto(URL_ + route, { waitUntil: "load" });
       const sw = await page.evaluate(() => [document.documentElement.scrollWidth, window.innerWidth]);
       if (sw[0] > sw[1]) overflow.push(`${route} 1440 ${sw[0]}>${sw[1]}`);
@@ -197,7 +197,7 @@ async function run() {
         ok(`${label} 390 picker and start on the first screen`, geo.pick <= geo.inner && geo.start <= geo.inner, JSON.stringify(geo));
         if (geo.sw > geo.iw) overflow.push(`${route} 390 ${geo.sw}>${geo.iw}`);
       }
-      for (const route of ["/youtube-thumbnail-size/", "/resize-image-for-youtube-thumbnail/", "/about/", "/gta-vi-game-awards/", "/contact/", "/privacy/", "/terms/", "/cookies/", "/tiktok-thumbnail-resizer/"]) {
+      for (const route of ["/youtube-thumbnail-size/", "/resize-image-for-youtube-thumbnail/", "/about/", "/contact/", "/privacy/", "/terms/", "/cookies/", "/tiktok-thumbnail-resizer/"]) {
         await m.goto(URL_ + route, { waitUntil: "load" });
         const sw = await m.evaluate(() => [document.documentElement.scrollWidth, window.innerWidth]);
         if (sw[0] > sw[1]) overflow.push(`${route} 390 ${sw[0]}>${sw[1]}`);
