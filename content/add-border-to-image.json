@@ -1,0 +1,110 @@
+{
+  "title": "Add Border to Image Online — Pad to 1280×720 | Thumbnail Resizer",
+  "description": "Add a border around your image in the browser: pick a color, pad all four sides without cropping, see the file size, and check it clears 640 px and 2 MB before download.",
+  "h1": "Add a Border to Any Image Online",
+  "heroText": "Pick a border color and the [thumbnail resizer](/) pads all four sides of your image without cropping. The preview updates live and shows the export file size, so you can confirm the border, the 1280×720 result and the file size in one pass, then download. Nothing uploads — everything runs in your browser, and there is no watermark.",
+  "ctas": [
+    {
+      "label": "See the full size rules",
+      "href": "/youtube-thumbnail-size/"
+    }
+  ],
+  "sections": [
+    {
+      "id": "how-it-works",
+      "title": "How to add a border in four steps",
+      "body": "The border is made with the tool's pad mode: instead of stretching your photo to fill the frame, it centers the original and fills the leftover space on all four sides with one flat color. Drop your image into the thumbnail resizer, switch fill mode to pad, choose a border color (white is the common choice), and the tool fills the difference to 1280×720 evenly on all four sides.",
+      "items": [
+        {
+          "title": "1. Drop your image in",
+          "body": "Open the tool on this page and drag your photo in, or pick it from your device. It never leaves your browser."
+        },
+        {
+          "title": "2. Switch fill mode to pad",
+          "body": "Pad keeps your image at its original size and fills the remaining frame with your border color instead of stretching or cropping it."
+        },
+        {
+          "title": "3. Pick a border color",
+          "body": "Choose any color for the padding — white is the usual pick for a clean frame around screenshots and product shots."
+        },
+        {
+          "title": "4. Download",
+          "body": "Check the live preview and the export file size shown next to it, then download the bordered 1280×720 file."
+        }
+      ]
+    },
+    {
+      "id": "before-after",
+      "title": "A square photo, padded to 16:9",
+      "body": "The clearest way to see what padding does is a square source. The original below is a square photo; after padding it sits centered in a 1280×720 frame with an even border on all four sides. Load your own square image into the tool to reproduce exactly this result with your border color.",
+      "items": [
+        {
+          "title": "Before: the square original",
+          "body": "A 1:1 photo. Too tall for a YouTube thumbnail, so filling a 16:9 frame with it directly would mean cutting off the top and bottom."
+        },
+        {
+          "title": "After: padded to 1280×720",
+          "body": "The full square photo, untouched, centered in the 16:9 frame with matching borders left and right. Every pixel of the original survives."
+        }
+      ]
+    },
+    {
+      "id": "padding-vs-cropping",
+      "title": "When padding beats cropping",
+      "body": "Cropping fits the frame by trimming the edges; padding fits it by adding to them. Which one is right depends on what your source photo would lose.",
+      "items": [
+        {
+          "title": "Square and portrait sources",
+          "body": "For a square or portrait photo, cropping to 16:9 slices off a large share of the image — often a face or the top of the subject. Padding keeps the whole subject in frame."
+        },
+        {
+          "title": "Compositions with edge detail",
+          "body": "Text, logos or products sitting near the edges of your image get cut by a crop. A border leaves them exactly where you placed them."
+        },
+        {
+          "title": "Already-wide images",
+          "body": "If your image is close to 16:9 already, the crop barely removes anything and needs no border. Fill mode handles that case with no padding at all."
+        }
+      ]
+    },
+    {
+      "id": "border-color",
+      "title": "Border color that survives the thumbnail shrink",
+      "body": "Your thumbnail is rarely seen at full size — in the player, on mobile and in search results it shrinks to a fraction of 1280×720. The border has to stay readable at that scale.",
+      "items": [
+        {
+          "title": "High contrast holds up",
+          "body": "A high-contrast border — white around a dark image, dark around a light one — keeps a visible frame even when the thumbnail is tiny. A border close in tone to the image edges disappears in the shrink."
+        },
+        {
+          "title": "Test it in the preview",
+          "body": "Judge the border in the tool's preview at a glance rather than at full zoom: if the frame reads clearly small, it will read clearly in the player."
+        }
+      ]
+    },
+    {
+      "id": "youtube-checks",
+      "title": "Passing YouTube's two checks",
+      "body": "A bordered export still has to clear YouTube's thumbnail requirements, and the tool shows you what you need to confirm both: thumbnails need at least 640 pixels wide, and mobile uploads are capped at 2 MB. The 1280×720 export clears the width check with room to spare, and the file size shown next to the preview lets you confirm the 2 MB cap before you download — the [full size rules](/youtube-thumbnail-size/) spell out both requirements, and the [resize walkthrough](/resize-image-for-youtube-thumbnail/) covers the crop route if you would rather fill the frame than frame it."
+    },
+    {
+      "id": "try-it",
+      "title": "Add your border now",
+      "body": "Drop your image into the tool above, switch to pad, pick your border color and download the bordered 1280×720 file — nothing uploads, and the preview and file size tell you it is right before you do."
+    }
+  ],
+  "faq": [
+    {
+      "question": "Does the border change how the thumbnail displays on YouTube?",
+      "answer": "No. YouTube shows the image file as it is; the border is simply part of your 1280×720 image and appears the same everywhere the thumbnail appears."
+    },
+    {
+      "question": "Why pad instead of stretch?",
+      "answer": "Stretching distorts your image to force it into 16:9, which warps faces and products. Padding keeps the original proportions untouched and fills the leftover space with your border color instead."
+    },
+    {
+      "question": "What border color works best?",
+      "answer": "White is the common choice because it reads as a clean frame against most video pages, but the deciding factor is contrast with your image's edges: pick a color clearly different from them so the frame survives the thumbnail shrink."
+    }
+  ]
+}

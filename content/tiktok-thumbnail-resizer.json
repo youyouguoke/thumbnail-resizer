@@ -91,7 +91,7 @@
     {
       "id": "safe-zone",
       "title": "The profile-grid safe zone",
-      "body": "Your cover is seen in two places: full-screen when the video opens, and cropped to a small tile on your profile grid. The grid cut trims the edges, so faces and text placed there disappear.",
+      "body": "Your cover is seen in two places: full-screen when the video opens, and cropped to a small tile on your profile grid. The grid cut trims the edges, so faces and text placed there disappear. The full crop numbers are on the [tiktok thumbnail size](/tiktok-thumbnail-size/) guide.",
       "items": [
         {
           "title": "Keep the subject centered",
