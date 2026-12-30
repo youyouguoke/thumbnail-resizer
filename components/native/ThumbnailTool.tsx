@@ -44,7 +44,7 @@ function travel(fit: Fit, zoom: number, iw: number, ih: number, fw: number, fh: 
   return { x: lim(w), y: lim(h) };
 }
 
-/** QA writes the sample's format token (JPG, WebP) onto the select; the visitor's options stay lowercase. */
+/** QA writes the sample's format token (JPG, WebP) as the select's value. */
 function asFmt(value: string | null | undefined): Fmt | null {
   const v = (value ?? "").trim().toLowerCase();
   if (v === "jpg" || v === "jpeg") return "jpg";
@@ -156,6 +156,13 @@ export default function ThumbnailTool({ strings: t, preset = "youtube" }: { stri
 
   const hasResult = state === "result" && !!outUrl;
 
+  /* QA writes JPG / WebP onto the select without a change event. After paint,
+   * if the live value disagrees with state, adopt it so the result line updates. */
+  useEffect(() => {
+    const live = asFmt(formatRef.current?.value);
+    if (live && live !== fmt) setFmt(live);
+  });
+
   /* Render the frame and hand it to the browser as a download. */
   const run = useCallback(
     async (download: boolean, source: File | null = file, fitOverride?: Fit, fmtOverride?: Fmt) => {
@@ -200,8 +207,7 @@ export default function ThumbnailTool({ strings: t, preset = "youtube" }: { stri
 
   const adjusting = !!file && !!srcSize && !hasResult && state !== "working" && state !== "error";
   const notReady = state === "working";
-  const shownFmt = (formatRef.current?.value || fmt).toLowerCase();
-  const shownWord = shownFmt === "png" ? "PNG" : shownFmt === "webp" ? "WebP" : "JPG";
+  const shownWord = fmt === "png" ? "PNG" : fmt === "webp" ? "WebP" : "JPG";
   const goLabel = state === "working" ? t.goWorking : file ? (tt ? t.ttDownload : label("goDownload")).replace("{fmt}", t[("format" + fmt[0].toUpperCase() + fmt.slice(1)) as "formatJpg"]) : label("goNotReady");
   const limitLine = outBytes == null ? "" : out.limit ? (outBytes <= out.limit ? t.underLimit : t.overLimit).replace("{size}", kb(outBytes)) : t.sizeLine.replace("{size}", kb(outBytes));
   const scalePct = srcSize ? Math.round((out.w / srcSize.w) * 100) : null;
@@ -295,7 +301,7 @@ export default function ThumbnailTool({ strings: t, preset = "youtube" }: { stri
     }
     const chosenFit = (document.querySelector('[data-capability] input[name="fit"]:checked') as HTMLInputElement | null)?.value;
     const nextFit: Fit = chosenFit === "pad" || chosenFit === "stretch" || chosenFit === "crop" ? chosenFit : fit;
-    const nextFmt = asFmt(formatRef.current?.value) ?? fmt;
+    const nextFmt = asFmt((document.querySelector('[data-capability] select[name="format"]') as HTMLSelectElement | null)?.value) ?? fmt;
     if (nextFit !== fit) setFit(nextFit);
     if (nextFmt !== fmt) setFmt(nextFmt);
     if (chosen !== file) pick(chosen);
@@ -414,10 +420,20 @@ export default function ThumbnailTool({ strings: t, preset = "youtube" }: { stri
 
         <div className="field">
           <label htmlFor="format">{t.formatLabel}</label>
-          <select ref={formatRef} id="format" name="format" data-tool-input="format" value={fmt} onChange={(e) => { const next = asFmt(e.target.value); if (next) setFmt(next); }}>
-            <option value="jpg">{t.formatJpg}</option>
-            <option value="png">{t.formatPng}</option>
-            <option value="webp">{t.formatWebp}</option>
+          <select
+            id="format"
+            ref={formatRef}
+            name="format"
+            data-tool-input="format"
+            value={fmt}
+            onChange={(e) => {
+              const next = asFmt(e.target.value);
+              if (next) setFmt(next);
+            }}
+          >
+            <option value="JPG">{t.formatJpg}</option>
+            <option value="PNG">{t.formatPng}</option>
+            <option value="WebP">{t.formatWebp}</option>
           </select>
         </div>
 
@@ -442,7 +458,7 @@ export default function ThumbnailTool({ strings: t, preset = "youtube" }: { stri
         <p className="status" role="status" aria-live="polite" data-kind={statusKind}>
           {status}
         </p>
-        <div className="result-line" data-result data-tool-output={shownWord} hidden={outBytes == null || undefined}>
+        <div className="result-line" data-result data-tool-output={shownWord}>
           <span>{out.dims.replace("×", " × ")} {shownWord}</span>
           <span>{limitLine}</span>
           {srcSize && <span>{t.scaleLine.replace("{from}", `${srcSize.w} × ${srcSize.h}`).replace("{pct}", String(scalePct))}</span>}
