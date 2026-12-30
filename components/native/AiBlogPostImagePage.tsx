@@ -2,9 +2,7 @@ import Link from "next/link";
 
 import type { PageContent, PageSection } from "../../lib/content";
 import { siteConfig } from "../../lib/site-config";
-import { uiStringsFor } from "../../lib/ui-strings";
 import { SiteHeader, SiteFooter } from "../site/SiteChrome";
-import ThumbnailTool from "./ThumbnailTool";
 import { mdLinks } from "./HomePage";
 
 function SectionBlock({ section }: { section: PageSection }) {
@@ -28,7 +26,6 @@ function SectionBlock({ section }: { section: PageSection }) {
 }
 
 export default function AiBlogPostImagePage({ content }: { content: PageContent }) {
-  const t = uiStringsFor(siteConfig.language);
   const closing = content.sections.find((s) => s.id === "resize-yours");
   const lastModified = content.lastModified ?? siteConfig.routes.find((page) => page.path === "/ai-blog-post-image-generator/")?.lastModified;
   return (
@@ -38,7 +35,11 @@ export default function AiBlogPostImagePage({ content }: { content: PageContent 
         <div className="ss-container">
           <div className="tool-page" id="tool">
             <h1 className="tool-title text-display">{content.h1}</h1>
-            <ThumbnailTool strings={t} preset="youtube" />
+            <p>
+              <Link className="primary" href="/">
+                {content.ctas[0]?.label ?? "Size it for YouTube"}
+              </Link>
+            </p>
           </div>
           <p className="lede tool-lede">{mdLinks(content.heroText)}</p>
           {lastModified ? (

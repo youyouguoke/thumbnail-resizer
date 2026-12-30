@@ -2,9 +2,7 @@ import Link from "next/link";
 
 import type { PageContent, PageSection } from "@/lib/content";
 import { siteConfig } from "@/lib/site-config";
-import { uiStringsFor } from "@/lib/ui-strings";
 import { SiteHeader, SiteFooter } from "@/components/site/SiteChrome";
-import ThumbnailTool from "./ThumbnailTool";
 import { mdLinks } from "./HomePage";
 
 const CURRENT_PATH = "/add-border-to-image/";
@@ -57,7 +55,6 @@ function SectionBlock({ section }: { section: PageSection }) {
 
 export default function AddBorderPage({ route, content }: { route: unknown; content: PageContent }) {
   void route;
-  const t = uiStringsFor(siteConfig.language);
   const tryIt = content.sections.find((s) => s.id === "try-it");
   return (
     <>
@@ -66,7 +63,11 @@ export default function AddBorderPage({ route, content }: { route: unknown; cont
         <div className="ss-container">
           <div className="tool-page" id="tool">
             <h1 className="tool-title text-display">{content.h1}</h1>
-            <ThumbnailTool strings={t} preset="youtube" />
+            <p>
+              <Link className="primary" href="/">
+                {content.ctas[0]?.label ?? "Open the thumbnail resizer"}
+              </Link>
+            </p>
           </div>
           <article>
             <p className="lede tool-lede">{mdLinks(content.heroText)}</p>

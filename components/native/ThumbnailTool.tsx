@@ -325,62 +325,10 @@ export default function ThumbnailTool({ strings: t, preset = "youtube" }: { stri
         pick(e.dataTransfer.files?.[0] ?? null);
       }}
     >
-      <div className="bench">
-        <div className={"crop" + (dragOver ? " over" : "")}>
-          <i className="corner tl" />
-          <i className="corner tr" />
-          <i className="corner bl" />
-          <i className="corner br" />
-          <div
-            ref={frameRef}
-            className={adjusting ? "preview stage" : "preview"}
-            data-state={state === "error" ? "error" : file ? "ready" : "empty"}
-            data-tool-output={shownWord}
-            data-zoom={adjusting ? view.zoom.toFixed(2) : undefined}
-            onPointerDown={onPointerDown}
-            onPointerMove={onPointerMove}
-            onPointerUp={onPointerUp}
-            onPointerCancel={onPointerUp}
-            onClick={() => {
-              if (!file) inputRef.current?.click();
-            }}
-          >
-            {srcUrl || outUrl ? (
-              <img
-                src={outUrl ?? srcUrl ?? ""}
-                className={adjusting ? (fit === "stretch" ? "stretch" : "placed") : undefined}
-                style={adjusting && fit !== "stretch" ? previewStyle() : undefined}
-                draggable={false}
-                alt={hasResult ? label("altResult") : label("altReady")}
-                onLoad={(e) => {
-                  if (hasResult) return;
-                  const el = e.currentTarget;
-                  const size = { w: el.naturalWidth, h: el.naturalHeight };
-                  setSrcSize(size);
-                  applyView(FIT_VIEW, fit, size);
-                }}
-              />
-            ) : (
-              <button
-                type="button"
-                className={"placeholder" + (state === "error" ? " placeholder-error" : "")}
-                onClick={() => inputRef.current?.click()}
-                data-kind={state === "error" ? "error" : undefined}
-              >
-                {state === "error" && status ? status : t.previewEmpty}
-              </button>
-            )}
-            {tt && adjusting && (
-              <div className="safe" aria-hidden="true">
-                <span className="safe-side">{label("ttSafeSide")}</span>
-                <span className="safe-bottom">{label("ttSafeBottom")}</span>
-              </div>
-            )}
-            <p className={srcUrl || outUrl ? "dims badge" : "dims"}>{out.dims.replace("×", " × ")} {shownWord}</p>
-          </div>
-        </div>
-      </div>
-
+      {/* The rail is first in the document so a phone reads the tool in the
+          order it is used: inputs, start, then the result and its controls.
+          The bench stays on the left at the desktop width by the shared
+          split rule, which places the first child on the right. */}
       <div className="rail">
         <label className="file-field" htmlFor="source">
           <span className="file-field-label">{label("chooseFile")}</span>
@@ -448,6 +396,62 @@ export default function ThumbnailTool({ strings: t, preset = "youtube" }: { stri
           {srcSize && <span>{t.scaleLine.replace("{from}", `${srcSize.w} × ${srcSize.h}`).replace("{pct}", String(scalePct))}</span>}
         </div>
         <p className="hint">{t.hint}</p>
+      </div>
+
+      <div className="bench">
+        <div className={"crop" + (dragOver ? " over" : "")}>
+          <i className="corner tl" />
+          <i className="corner tr" />
+          <i className="corner bl" />
+          <i className="corner br" />
+          <div
+            ref={frameRef}
+            className={adjusting ? "preview stage" : "preview"}
+            data-state={state === "error" ? "error" : file ? "ready" : "empty"}
+            data-tool-output={shownWord}
+            data-zoom={adjusting ? view.zoom.toFixed(2) : undefined}
+            onPointerDown={onPointerDown}
+            onPointerMove={onPointerMove}
+            onPointerUp={onPointerUp}
+            onPointerCancel={onPointerUp}
+            onClick={() => {
+              if (!file) inputRef.current?.click();
+            }}
+          >
+            {srcUrl || outUrl ? (
+              <img
+                src={outUrl ?? srcUrl ?? ""}
+                className={adjusting ? (fit === "stretch" ? "stretch" : "placed") : undefined}
+                style={adjusting && fit !== "stretch" ? previewStyle() : undefined}
+                draggable={false}
+                alt={hasResult ? label("altResult") : label("altReady")}
+                onLoad={(e) => {
+                  if (hasResult) return;
+                  const el = e.currentTarget;
+                  const size = { w: el.naturalWidth, h: el.naturalHeight };
+                  setSrcSize(size);
+                  applyView(FIT_VIEW, fit, size);
+                }}
+              />
+            ) : (
+              <button
+                type="button"
+                className={"placeholder" + (state === "error" ? " placeholder-error" : "")}
+                onClick={() => inputRef.current?.click()}
+                data-kind={state === "error" ? "error" : undefined}
+              >
+                {state === "error" && status ? status : t.previewEmpty}
+              </button>
+            )}
+            {tt && adjusting && (
+              <div className="safe" aria-hidden="true">
+                <span className="safe-side">{label("ttSafeSide")}</span>
+                <span className="safe-bottom">{label("ttSafeBottom")}</span>
+              </div>
+            )}
+            <p className={srcUrl || outUrl ? "dims badge" : "dims"}>{out.dims.replace("×", " × ")} {shownWord}</p>
+          </div>
+        </div>
       </div>
     </section>
   );

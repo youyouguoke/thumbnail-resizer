@@ -8,7 +8,7 @@ One line per entry: `- date · what — why: reason (from where)`.
 An owner decision that relays your words reads `- date · intent — owner's words: "…" — examples, not rules: … — why: …`: your words kept verbatim, the intent in one sentence, and what you named only as an example.
 
 ## Owner decisions
-_(none yet)_
+- 2026-12-30 · Do not recreate any GTA VI / Game Awards page or related copy. — owner's words: "删掉网站中和gta-vi-game-awards相关的页面和内容" — why: Owner asked to delete it from the site. (from dijiang:turn_030685e2d30d43469505)
 
 ## Never do
 _(none yet)_
