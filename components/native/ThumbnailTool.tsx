@@ -117,6 +117,8 @@ export default function ThumbnailTool({ strings: t, preset = "youtube" }: { stri
   const [dragOver, setDragOver] = useState(false);
   const [status, setStatus] = useState("");
   const [statusKind, setStatusKind] = useState<"info" | "error">("info");
+  /** Format of the file the last run wrote, so the result line names that file. */
+  const [outFmt, setOutFmt] = useState<Fmt | null>(null);
   const inputRef = useRef<HTMLInputElement>(null);
   const formatRef = useRef<HTMLSelectElement>(null);
   const frameRef = useRef<HTMLDivElement>(null);
@@ -134,6 +136,7 @@ export default function ThumbnailTool({ strings: t, preset = "youtube" }: { stri
         setOutUrl(null);
         setSrcSize(null);
         setOutBytes(null);
+        setOutFmt(null);
         setState("error");
         setStatusKind("error");
         setStatus(t.statusError);
@@ -145,6 +148,7 @@ export default function ThumbnailTool({ strings: t, preset = "youtube" }: { stri
       setSrcUrl(URL.createObjectURL(picked));
       setOutUrl(null);
       setOutBytes(null);
+      setOutFmt(null);
       setSrcSize(null);
       setView(FIT_VIEW);
       setState("ready");
@@ -178,6 +182,7 @@ export default function ThumbnailTool({ strings: t, preset = "youtube" }: { stri
         lastUrl.current = url;
         setOutUrl(url);
         setOutBytes(blob.size);
+        setOutFmt(useFmt);
         setState("result");
         setStatusKind("info");
         setStatus(download ? t.savedLine : "");
@@ -200,7 +205,7 @@ export default function ThumbnailTool({ strings: t, preset = "youtube" }: { stri
 
   const adjusting = !!file && !!srcSize && !hasResult && state !== "working" && state !== "error";
   const notReady = state === "working";
-  const shownFmt = (formatRef.current?.value || fmt).toLowerCase();
+  const shownFmt = outFmt ?? fmt;
   const shownWord = shownFmt === "png" ? "PNG" : shownFmt === "webp" ? "WebP" : "JPG";
   const goLabel = state === "working" ? t.goWorking : file ? (tt ? t.ttDownload : label("goDownload")).replace("{fmt}", t[("format" + fmt[0].toUpperCase() + fmt.slice(1)) as "formatJpg"]) : label("goNotReady");
   const limitLine = outBytes == null ? "" : out.limit ? (outBytes <= out.limit ? t.underLimit : t.overLimit).replace("{size}", kb(outBytes)) : t.sizeLine.replace("{size}", kb(outBytes));
