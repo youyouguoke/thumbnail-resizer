@@ -1,6 +1,6 @@
 {
-  "title": "YouTube Thumbnail Size: Dimensions, Limits & Safe Zones",
-  "description": "The YouTube thumbnail size is 1280×720 (16:9), minimum width 640 px, under 2 MB. Dimensions, file limits and safe zones, plus a free resizer that fits any image.",
+  "title": "YouTube Thumbnail Size: 1280×720, 2 MB Limit & How to Resize",
+  "description": "YouTube thumbnail size is 1280×720 (16:9), at least 640 px wide, under 2 MB. Resize an image for a YouTube thumbnail free — crop or pad, then download the exact file.",
   "h1": "YouTube thumbnail size",
   "heroText": "Every card on YouTube draws from the same file, and the file has to match. The youtube thumbnail size that works everywhere is 1280×720 pixels in a 16:9 frame, no narrower than 640 pixels, with a 2 MB limit on uploads. This page gives the exact specs; if you already have the picture, the [YouTube Thumbnail Resizer](/) fits it to the frame in a few seconds.",
   "ctas": [
@@ -154,6 +154,14 @@
     {
       "question": "What is the TikTok thumbnail size if I cross-post?",
       "answer": "TikTok covers are vertical — 1080×1920 in a 9:16 frame — and TikTok Studio lets you pick the cover frame after upload. Our [TikTok thumbnail size guide](/tiktok-thumbnail-size/) lists the full specs and the grid-crop rules."
+    },
+    {
+      "question": "How do I resize an image for a YouTube thumbnail?",
+      "answer": "The target is 1280×720 pixels in a 16:9 frame, at least 640 pixels wide, and under 2 MB. Drop the picture into the [YouTube Thumbnail Resizer](/) and choose crop or pad; the finished size is shown before you download. The step-by-step is on [resize image for a YouTube thumbnail](/resize-image-for-youtube-thumbnail/)."
+    },
+    {
+      "question": "How do I make an image YouTube thumbnail size?",
+      "answer": "Make the file 1280×720 (16:9). A vertical phone photo will not fit until you crop the top and bottom or pad the sides. The [resizer](/) does either and reports the file size so you can stay under 2 MB."
     }
   ],
   "schema": {

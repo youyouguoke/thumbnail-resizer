@@ -103,8 +103,8 @@
     {
       "path": "/youtube-thumbnail-size/",
       "contentKey": "youtube-thumbnail-size",
-      "title": "YouTube Thumbnail Size: Dimensions, Limits & Safe Zones",
-      "description": "The YouTube thumbnail size is 1280×720 (16:9), minimum width 640 px, under 2 MB. Dimensions, file limits and safe zones, plus a free resizer that fits any image.",
+      "title": "YouTube Thumbnail Size: 1280×720, 2 MB Limit & How to Resize",
+      "description": "YouTube thumbnail size is 1280×720 (16:9), at least 640 px wide, under 2 MB. Resize an image for a YouTube thumbnail free — crop or pad, then download the exact file.",
       "index": true,
       "canonical": "/youtube-thumbnail-size/",
       "navLabel": "YouTube Thumbnail Size",
