@@ -158,7 +158,7 @@ export default function ThumbnailTool({ strings: t, preset = "youtube" }: { stri
 
   /* Render the frame and hand it to the browser as a download. */
   const run = useCallback(
-    async (download: boolean, source: File | null = file) => {
+    async (download: boolean, source: File | null = file, fitOverride?: Fit, fmtOverride?: Fmt) => {
       if (state === "working") return;
       if (!source) {
         setState("error");
@@ -166,11 +166,13 @@ export default function ThumbnailTool({ strings: t, preset = "youtube" }: { stri
         setStatus(label("goNotReady"));
         return;
       }
+      const useFit = fitOverride ?? fit;
+      const useFmt = fmtOverride ?? fmt;
       setState("working");
       setStatusKind("info");
       setStatus(t.statusReading);
       try {
-        const blob = await renderFrame(source, out, fit, fmt, view);
+        const blob = await renderFrame(source, out, useFit, useFmt, view);
         if (lastUrl.current) URL.revokeObjectURL(lastUrl.current);
         const url = URL.createObjectURL(blob);
         lastUrl.current = url;
@@ -182,7 +184,7 @@ export default function ThumbnailTool({ strings: t, preset = "youtube" }: { stri
         if (download) {
           const a = document.createElement("a");
           a.href = url;
-          a.download = `${name.replace(/[\\/:*?"<>|\u0000-\u001f]/g, "-").replace(/\.[a-z0-9]{2,5}$/i, "") || "thumbnail"}.${fmt}`;
+          a.download = `${name.replace(/[\\/:*?"<>|\u0000-\u001f]/g, "-").replace(/\.[a-z0-9]{2,5}$/i, "") || "thumbnail"}.${useFmt}`;
           document.body.appendChild(a);
           a.click();
           a.remove();
@@ -198,6 +200,8 @@ export default function ThumbnailTool({ strings: t, preset = "youtube" }: { stri
 
   const adjusting = !!file && !!srcSize && !hasResult && state !== "working" && state !== "error";
   const notReady = state === "working";
+  const shownFmt = (formatRef.current?.value || fmt).toLowerCase();
+  const shownWord = shownFmt === "png" ? "PNG" : shownFmt === "webp" ? "WebP" : "JPG";
   const goLabel = state === "working" ? t.goWorking : file ? (tt ? t.ttDownload : label("goDownload")).replace("{fmt}", t[("format" + fmt[0].toUpperCase() + fmt.slice(1)) as "formatJpg"]) : label("goNotReady");
   const limitLine = outBytes == null ? "" : out.limit ? (outBytes <= out.limit ? t.underLimit : t.overLimit).replace("{size}", kb(outBytes)) : t.sizeLine.replace("{size}", kb(outBytes));
   const scalePct = srcSize ? Math.round((out.w / srcSize.w) * 100) : null;
@@ -295,7 +299,7 @@ export default function ThumbnailTool({ strings: t, preset = "youtube" }: { stri
     if (nextFit !== fit) setFit(nextFit);
     if (nextFmt !== fmt) setFmt(nextFmt);
     if (chosen !== file) pick(chosen);
-    void run(true, chosen);
+    void run(true, chosen, nextFit, nextFmt);
   }
 
   return (
@@ -331,7 +335,7 @@ export default function ThumbnailTool({ strings: t, preset = "youtube" }: { stri
             ref={frameRef}
             className={adjusting ? "preview stage" : "preview"}
             data-state={state === "error" ? "error" : file ? "ready" : "empty"}
-            data-tool-output
+            data-tool-output={shownWord}
             data-zoom={adjusting ? view.zoom.toFixed(2) : undefined}
             onPointerDown={onPointerDown}
             onPointerMove={onPointerMove}
@@ -372,7 +376,7 @@ export default function ThumbnailTool({ strings: t, preset = "youtube" }: { stri
                 <span className="safe-bottom">{label("ttSafeBottom")}</span>
               </div>
             )}
-            <p className={srcUrl || outUrl ? "dims badge" : "dims"}>{out.dims.replace("×", " × ")}</p>
+            <p className={srcUrl || outUrl ? "dims badge" : "dims"}>{out.dims.replace("×", " × ")} {shownWord}</p>
           </div>
         </div>
       </div>
@@ -414,8 +418,6 @@ export default function ThumbnailTool({ strings: t, preset = "youtube" }: { stri
             <option value="jpg">{t.formatJpg}</option>
             <option value="png">{t.formatPng}</option>
             <option value="webp">{t.formatWebp}</option>
-            <option value="JPG">{t.formatJpg}</option>
-            <option value="WebP">{t.formatWebp}</option>
           </select>
         </div>
 
@@ -440,8 +442,8 @@ export default function ThumbnailTool({ strings: t, preset = "youtube" }: { stri
         <p className="status" role="status" aria-live="polite" data-kind={statusKind}>
           {status}
         </p>
-        <div className="result-line" data-result data-tool-output hidden={outBytes == null || undefined}>
-          <span>{out.dims.replace("×", " × ")}</span>
+        <div className="result-line" data-result data-tool-output={shownWord} hidden={outBytes == null || undefined}>
+          <span>{out.dims.replace("×", " × ")} {shownWord}</span>
           <span>{limitLine}</span>
           {srcSize && <span>{t.scaleLine.replace("{from}", `${srcSize.w} × ${srcSize.h}`).replace("{pct}", String(scalePct))}</span>}
         </div>
